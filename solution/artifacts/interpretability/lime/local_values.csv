@@ -1,0 +1,936 @@
+model,puzzle_id,move,feature,feature_value,condition,categorical,lime_weight,abs_rank
+base,4R9vF,b7b8,check_evasions,1.0,check_evasions > -1.00,0,1.4911941905651551,1
+base,4R9vF,b7b8,pinned_threat,0.0,pinned_threat <= 0.00,0,-1.4253624278953128,2
+base,4R9vF,b7b8,captured_piece,0.0,captured_piece=0,1,-1.4110542916188236,3
+base,4R9vF,b7b8,checkers,1.0,checkers=1,1,1.2709836735540614,4
+base,4R9vF,b7b8,heuristic_gap,0.0,heuristic_gap <= 1.36,0,0.9896278281595436,5
+base,4R9vF,b7b8,heuristic,1.8250000476837158,heuristic > 0.04,0,-0.9640050304813192,6
+base,4R9vF,b7b8,discovered_check,0.0,discovered_check=0,1,0.8530998314731577,7
+base,4R9vF,b7b8,king_escape_squares,0.0,king_escape_squares <= 1.00,0,0.8362818718573309,8
+base,4R9vF,b7b8,promotion,0.0,promotion=0,1,0.7206419704751679,9
+base,4R9vF,b7b8,to_rank,7.0,to_rank=7,1,0.5930536640008617,10
+base,4R9vF,b7b8,exchange_net,0.0,-3.20 < exchange_net <= 0.00,0,0.49516568806258343,11
+base,4R9vF,b7b8,king_ring_hits,1.0,king_ring_hits=1,1,0.44981221034458485,12
+base,4R9vF,b7b8,second_threat,0.0,second_threat <= 0.00,0,0.3744309891562195,13
+base,4R9vF,b7b8,best_threat,0.0,best_threat <= 0.00,0,-0.338852043163748,14
+base,4R9vF,b7b8,captured_king_guard_squares,0.0,captured_king_guard_squares=0,1,-0.32778706464605917,15
+base,4R9vF,b7b8,to_king_distance,6.0,to_king_distance=6,1,-0.3161979392561665,16
+base,4R9vF,b7b8,from_rank,6.0,from_rank=6,1,-0.2549820345279358,17
+base,4R9vF,b7b8,piece,4.0,piece=4,1,0.16013774926686108,18
+base,4R9vF,b7b8,to_file,1.0,to_file=1,1,-0.15940775982046598,19
+base,4R9vF,b7b8,target_defenders,0.0,target_defenders=0,1,-0.15189364575291758,20
+base,4R9vF,b7b8,material_edge,-5.800000190734863,material_edge <= -3.20,0,-0.13526395078613604,21
+base,4R9vF,b7b8,legal_count,28.0,legal_count <= 32.00,0,-0.11712333363029433,22
+base,4R9vF,b7b8,targets_attacked,0.0,targets_attacked=0,1,-0.11286571503880598,23
+base,4R9vF,b7b8,target_attackers_before,0.0,target_attackers_before=0,1,-0.10842962617015675,24
+base,4R9vF,b7b8,queen_attacked,0.0,queen_attacked=0,1,-0.10491131502719574,25
+base,4R9vF,b7b8,move_length,1.0,move_length=1,1,-0.08354921177975881,26
+base,4R9vF,b7b8,mate,0.0,mate=0,1,-0.0727581533021643,27
+base,4R9vF,b7b8,material_total,32.20000076293945,material_total <= 42.20,0,0.0727019778575047,28
+base,4R9vF,b7b8,source_exchange_risk,5.0,source_exchange_risk > 0.00,0,-0.060259999839216684,29
+base,4R9vF,b7b8,castle,0.0,castle=0,1,0.060002924746577105,30
+base,4R9vF,b7b8,exchange_loss,0.0,exchange_loss <= 0.00,0,-0.05561909618664348,31
+base,4R9vF,b7b8,rook_attacked,0.0,rook_attacked=0,1,-0.05455275642116417,32
+base,4R9vF,b7b8,from_king_distance,6.0,from_king_distance=6,1,0.052951930226039313,33
+base,4R9vF,b7b8,side_in_check,0.0,side_in_check=0,1,-0.036050653906318446,34
+base,4R9vF,b7b8,center_distance,3.0,center_distance=3,1,0.034003498840931005,35
+base,4R9vF,b7b8,from_file,1.0,from_file=1,1,-0.015386759802914327,36
+base,4R9vF,b7b8,target_attackers,0.0,target_attackers=0,1,0.012529766774095438,37
+base,FIhzg,e6c4,captured_piece,2.0,captured_piece=2,1,2.1138432702489536,1
+base,FIhzg,e6c4,check_evasions,-1.0,check_evasions <= -1.00,0,-1.339093430995713,2
+base,FIhzg,e6c4,checkers,0.0,checkers=0,1,-1.3187318279903348,3
+base,FIhzg,e6c4,pinned_threat,0.0,pinned_threat <= 0.00,0,-1.1831013171921647,4
+base,FIhzg,e6c4,heuristic_gap,0.0,heuristic_gap <= 1.36,0,1.0916183881609092,5
+base,FIhzg,e6c4,heuristic,2.2049999237060547,heuristic > 0.04,0,-1.0005046409134133,6
+base,FIhzg,e6c4,discovered_check,0.0,discovered_check=0,1,0.9925574358312296,7
+base,FIhzg,e6c4,promotion,0.0,promotion=0,1,0.6590231486322118,8
+base,FIhzg,e6c4,to_rank,4.0,to_rank=4,1,0.5510762923296608,9
+base,FIhzg,e6c4,king_ring_hits,0.0,king_ring_hits=0,1,-0.5306197915538091,10
+base,FIhzg,e6c4,exchange_net,-0.10000000149011612,-3.20 < exchange_net <= 0.00,0,0.4812043916773749,11
+base,FIhzg,e6c4,to_king_distance,3.0,to_king_distance=3,1,0.40306190815402887,12
+base,FIhzg,e6c4,best_threat,9.0,best_threat > 0.00,0,0.2628599193501193,13
+base,FIhzg,e6c4,second_threat,1.0,second_threat > 0.00,0,-0.2561467467330045,14
+base,FIhzg,e6c4,piece,3.0,piece=3,1,0.24166436477947362,15
+base,FIhzg,e6c4,king_escape_squares,2.0,1.00 < king_escape_squares <= 2.00,0,-0.21164675965975488,16
+base,FIhzg,e6c4,side_in_check,0.0,side_in_check=0,1,-0.1961320926445322,17
+base,FIhzg,e6c4,mate,0.0,mate=0,1,-0.19079707944614027,18
+base,FIhzg,e6c4,queen_attacked,1.0,queen_attacked=1,1,0.16219967075966232,19
+base,FIhzg,e6c4,to_file,2.0,to_file=2,1,-0.16169339204418226,20
+base,FIhzg,e6c4,from_rank,2.0,from_rank=2,1,0.13826223092595458,21
+base,FIhzg,e6c4,target_defenders,0.0,target_defenders=0,1,-0.13058220057557038,22
+base,FIhzg,e6c4,castle,0.0,castle=0,1,0.1134162833983258,23
+base,FIhzg,e6c4,from_king_distance,5.0,from_king_distance=5,1,0.09418831865665131,24
+base,FIhzg,e6c4,exchange_loss,3.299999952316284,0.00 < exchange_loss <= 3.30,0,0.08210750661571348,25
+base,FIhzg,e6c4,target_attackers_before,1.0,target_attackers_before=1,1,0.07579810339876344,26
+base,FIhzg,e6c4,captured_king_guard_squares,2.0,captured_king_guard_squares=2,1,0.0713869318039981,27
+base,FIhzg,e6c4,material_edge,-0.20000000298023224,material_edge > -0.90,0,0.06670764650360421,28
+base,FIhzg,e6c4,material_total,56.20000076293945,53.00 < material_total <= 62.00,0,-0.062248403127109435,29
+base,FIhzg,e6c4,rook_attacked,0.0,rook_attacked=0,1,-0.06058072611916321,30
+base,FIhzg,e6c4,center_distance,1.0,center_distance=1,1,-0.044928949797612694,31
+base,FIhzg,e6c4,targets_attacked,2.0,targets_attacked=2,1,0.03809238307018761,32
+base,FIhzg,e6c4,source_exchange_risk,0.0,source_exchange_risk <= 0.00,0,0.03690220371859682,33
+base,FIhzg,e6c4,target_attackers,1.0,target_attackers=1,1,0.024930501317840338,34
+base,FIhzg,e6c4,legal_count,40.0,37.00 < legal_count <= 42.00,0,-0.013469878016523948,35
+base,FIhzg,e6c4,move_length,2.0,move_length=2,1,-0.012693891915176326,36
+base,FIhzg,e6c4,from_file,4.0,from_file=4,1,0.010981292320065915,37
+base,FIhsX,e6g5,captured_piece,2.0,captured_piece=2,1,2.2898911379688456,1
+base,FIhsX,e6g5,pinned_threat,0.0,pinned_threat <= 0.00,0,-1.7887458717112514,2
+base,FIhsX,e6g5,check_evasions,-1.0,check_evasions <= -1.00,0,-1.391537548284155,3
+base,FIhsX,e6g5,checkers,0.0,checkers=0,1,-1.1833735242332275,4
+base,FIhsX,e6g5,heuristic_gap,0.17499999701976776,heuristic_gap <= 1.36,0,1.0424626849638272,5
+base,FIhsX,e6g5,heuristic,1.7300000190734863,heuristic > 0.04,0,-0.9806680080933527,6
+base,FIhsX,e6g5,king_escape_squares,0.0,king_escape_squares <= 1.00,0,0.8572730471881794,7
+base,FIhsX,e6g5,to_rank,4.0,to_rank=4,1,0.5402457648945084,8
+base,FIhsX,e6g5,to_king_distance,3.0,to_king_distance=3,1,0.42289463419158374,9
+base,FIhsX,e6g5,king_ring_hits,1.0,king_ring_hits=1,1,0.4205853223296169,10
+base,FIhsX,e6g5,castle,0.0,castle=0,1,0.3029569221328936,11
+base,FIhsX,e6g5,second_threat,0.0,second_threat <= 0.00,0,0.2796612213568287,12
+base,FIhsX,e6g5,best_threat,5.0,best_threat > 0.00,0,0.23652657859248,13
+base,FIhsX,e6g5,to_file,6.0,to_file=6,1,0.21625488463665085,14
+base,FIhsX,e6g5,from_king_distance,3.0,from_king_distance=3,1,-0.19509409259434096,15
+base,FIhsX,e6g5,discovered_check,0.0,discovered_check=0,1,0.17366967516163845,16
+base,FIhsX,e6g5,captured_king_guard_squares,1.0,captured_king_guard_squares=1,1,0.1671010526027132,17
+base,FIhsX,e6g5,piece,2.0,piece=2,1,0.15752328387046982,18
+base,FIhsX,e6g5,queen_attacked,0.0,queen_attacked=0,1,-0.13296021330662128,19
+base,FIhsX,e6g5,target_attackers_before,1.0,target_attackers_before=1,1,0.1279803179790417,20
+base,FIhsX,e6g5,rook_attacked,1.0,rook_attacked=1,1,0.10618489083706023,21
+base,FIhsX,e6g5,legal_count,17.0,legal_count <= 32.00,0,-0.10551490232035003,22
+base,FIhsX,e6g5,mate,0.0,mate=0,1,-0.0952831487433644,23
+base,FIhsX,e6g5,side_in_check,0.0,side_in_check=0,1,-0.0939554843830293,24
+base,FIhsX,e6g5,exchange_net,1.0,exchange_net > 0.00,0,0.0914210808483713,25
+base,FIhsX,e6g5,target_defenders,1.0,target_defenders=1,1,0.06054476522641906,26
+base,FIhsX,e6g5,move_length,2.0,move_length=2,1,-0.04828903705752541,27
+base,FIhsX,e6g5,promotion,0.0,promotion=0,1,-0.04290639038035912,28
+base,FIhsX,e6g5,exchange_loss,2.200000047683716,0.00 < exchange_loss <= 3.30,0,0.042551958888534414,29
+base,FIhsX,e6g5,source_exchange_risk,0.0,source_exchange_risk <= 0.00,0,0.03868959843262468,30
+base,FIhsX,e6g5,target_attackers,1.0,target_attackers=1,1,0.03642531597419909,31
+base,FIhsX,e6g5,material_total,19.399999618530273,material_total <= 42.20,0,0.030090026840929263,32
+base,FIhsX,e6g5,material_edge,-1.0,-1.80 < material_edge <= -0.90,0,0.02555309565556243,33
+base,FIhsX,e6g5,from_rank,5.0,from_rank=5,1,-0.02196379032070879,34
+base,FIhsX,e6g5,targets_attacked,1.0,targets_attacked=1,1,0.00985069470898996,35
+base,FIhsX,e6g5,from_file,4.0,from_file=4,1,0.009698537355294632,36
+base,FIhsX,e6g5,center_distance,2.0,center_distance=2,1,-0.001989975010088038,37
+base,8TBSP,e3e2,captured_piece,0.0,captured_piece=0,1,-1.4591399960811515,1
+base,8TBSP,e3e2,promotion,0.0,promotion=0,1,1.4086715024203673,2
+base,8TBSP,e3e2,check_evasions,-1.0,check_evasions <= -1.00,0,-1.3982481463657368,3
+base,8TBSP,e3e2,checkers,0.0,checkers=0,1,-1.3448649861408897,4
+base,8TBSP,e3e2,pinned_threat,0.0,pinned_threat <= 0.00,0,-1.2833162962982119,5
+base,8TBSP,e3e2,heuristic_gap,0.8899999856948853,heuristic_gap <= 1.36,0,1.0313322113939498,6
+base,8TBSP,e3e2,to_king_distance,1.0,to_king_distance=1,1,0.6554856012968477,7
+base,8TBSP,e3e2,to_rank,6.0,to_rank=6,1,0.5770806000029169,8
+base,8TBSP,e3e2,exchange_net,0.0,-3.20 < exchange_net <= 0.00,0,0.5344704956960943,9
+base,8TBSP,e3e2,king_ring_hits,2.0,king_ring_hits=2,1,0.4329196793834368,10
+base,8TBSP,e3e2,discovered_check,0.0,discovered_check=0,1,0.4329048159805789,11
+base,8TBSP,e3e2,best_threat,0.0,best_threat <= 0.00,0,-0.3022987285347314,12
+base,8TBSP,e3e2,from_king_distance,2.0,from_king_distance=2,1,-0.2727041283169729,13
+base,8TBSP,e3e2,king_escape_squares,2.0,1.00 < king_escape_squares <= 2.00,0,-0.2619647135418234,14
+base,8TBSP,e3e2,captured_king_guard_squares,0.0,captured_king_guard_squares=0,1,-0.21218739966702704,15
+base,8TBSP,e3e2,heuristic,0.004999999888241291,-0.10 < heuristic <= 0.04,0,-0.18768716726261142,16
+base,8TBSP,e3e2,target_defenders,1.0,target_defenders=1,1,0.14904088175917468,17
+base,8TBSP,e3e2,second_threat,0.0,second_threat <= 0.00,0,0.13972717804130802,18
+base,8TBSP,e3e2,target_attackers,2.0,target_attackers=2,1,-0.12494777193739946,19
+base,8TBSP,e3e2,mate,0.0,mate=0,1,-0.11613671693858056,20
+base,8TBSP,e3e2,targets_attacked,0.0,targets_attacked=0,1,-0.11125210595584005,21
+base,8TBSP,e3e2,target_attackers_before,2.0,target_attackers_before=2,1,0.10536359862431302,22
+base,8TBSP,e3e2,source_exchange_risk,0.0,source_exchange_risk <= 0.00,0,0.1031227598887209,23
+base,8TBSP,e3e2,to_file,4.0,to_file=4,1,-0.09857565623122155,24
+base,8TBSP,e3e2,side_in_check,0.0,side_in_check=0,1,0.09807979840926898,25
+base,8TBSP,e3e2,material_total,6.300000190734863,material_total <= 42.20,0,0.09181202661994203,26
+base,8TBSP,e3e2,legal_count,8.0,legal_count <= 32.00,0,-0.08136772356384565,27
+base,8TBSP,e3e2,rook_attacked,0.0,rook_attacked=0,1,-0.08083758094242814,28
+base,8TBSP,e3e2,piece,1.0,piece=1,1,-0.08057888773891765,29
+base,8TBSP,e3e2,exchange_loss,0.0,exchange_loss <= 0.00,0,-0.07399026126392763,30
+base,8TBSP,e3e2,from_rank,5.0,from_rank=5,1,-0.06167484289871314,31
+base,8TBSP,e3e2,move_length,1.0,move_length=1,1,-0.058572615187597744,32
+base,8TBSP,e3e2,material_edge,-0.30000001192092896,material_edge > -0.90,0,0.027056207492847126,33
+base,8TBSP,e3e2,center_distance,2.0,center_distance=2,1,0.025212732568315993,34
+base,8TBSP,e3e2,queen_attacked,0.0,queen_attacked=0,1,-0.014703754910287506,35
+base,8TBSP,e3e2,from_file,4.0,from_file=4,1,0.012159721365685518,36
+base,8TBSP,e3e2,castle,0.0,castle=0,1,0.0100025295407813,37
+base,owK9Z,b6b3,check_evasions,-1.0,check_evasions <= -1.00,0,-1.5122239795814185,1
+base,owK9Z,b6b3,captured_piece,0.0,captured_piece=0,1,-1.4693559453932847,2
+base,owK9Z,b6b3,checkers,0.0,checkers=0,1,-1.2642996517186549,3
+base,owK9Z,b6b3,promotion,0.0,promotion=0,1,1.175914693300122,4
+base,owK9Z,b6b3,pinned_threat,5.0,pinned_threat > 0.00,0,1.060818145799157,5
+base,owK9Z,b6b3,heuristic_gap,0.0,heuristic_gap <= 1.36,0,1.0204567529842756,6
+base,owK9Z,b6b3,heuristic,0.7300000190734863,heuristic > 0.04,0,-0.9361837005407572,7
+base,owK9Z,b6b3,discovered_check,0.0,discovered_check=0,1,0.7745237242814588,8
+base,owK9Z,b6b3,to_rank,5.0,to_rank=5,1,0.6373323739288888,9
+base,owK9Z,b6b3,king_escape_squares,5.0,king_escape_squares > 3.00,0,-0.5378461906215389,10
+base,owK9Z,b6b3,castle,0.0,castle=0,1,0.507839505565881,11
+base,owK9Z,b6b3,exchange_net,0.0,-3.20 < exchange_net <= 0.00,0,0.5063519444540936,12
+base,owK9Z,b6b3,king_ring_hits,0.0,king_ring_hits=0,1,-0.486906940107948,13
+base,owK9Z,b6b3,to_king_distance,3.0,to_king_distance=3,1,0.40890998332163553,14
+base,owK9Z,b6b3,best_threat,5.0,best_threat > 0.00,0,0.27688172078538015,15
+base,owK9Z,b6b3,captured_king_guard_squares,0.0,captured_king_guard_squares=0,1,-0.26909229578373167,16
+base,owK9Z,b6b3,rook_attacked,1.0,rook_attacked=1,1,0.23546493080234984,17
+base,owK9Z,b6b3,piece,4.0,piece=4,1,0.18769429312234587,18
+base,owK9Z,b6b3,from_king_distance,3.0,from_king_distance=3,1,-0.17817419827986145,19
+base,owK9Z,b6b3,side_in_check,0.0,side_in_check=0,1,-0.16300966219468516,20
+base,owK9Z,b6b3,second_threat,0.0,second_threat <= 0.00,0,0.14501236314388796,21
+base,owK9Z,b6b3,mate,0.0,mate=0,1,0.13292978811192271,22
+base,owK9Z,b6b3,queen_attacked,0.0,queen_attacked=0,1,-0.1325345823266271,23
+base,owK9Z,b6b3,target_defenders,1.0,target_defenders=1,1,0.12051559509712448,24
+base,owK9Z,b6b3,move_length,3.0,move_length=3,1,0.11783952088251803,25
+base,owK9Z,b6b3,target_attackers_before,1.0,target_attackers_before=1,1,0.11042087104720337,26
+base,owK9Z,b6b3,material_total,16.0,material_total <= 42.20,0,0.10992088067002226,27
+base,owK9Z,b6b3,from_file,1.0,from_file=1,1,0.10176451856319836,28
+base,owK9Z,b6b3,to_file,1.0,to_file=1,1,-0.09252114661526024,29
+base,owK9Z,b6b3,exchange_loss,0.0,exchange_loss <= 0.00,0,-0.08083204154019537,30
+base,owK9Z,b6b3,legal_count,18.0,legal_count <= 32.00,0,-0.06564463549607444,31
+base,owK9Z,b6b3,center_distance,2.0,center_distance=2,1,0.041704088203643755,32
+base,owK9Z,b6b3,targets_attacked,1.0,targets_attacked=1,1,0.04017466826495463,33
+base,owK9Z,b6b3,source_exchange_risk,0.0,source_exchange_risk <= 0.00,0,0.021350992578981494,34
+base,owK9Z,b6b3,material_edge,0.0,material_edge > -0.90,0,0.006303798752802264,35
+base,owK9Z,b6b3,from_rank,2.0,from_rank=2,1,-0.005781106858138531,36
+base,owK9Z,b6b3,target_attackers,1.0,target_attackers=1,1,-0.0008392345511608228,37
+s1,4R9vF,b7b8,la_mate3,1.0,la_mate3=1,1,5.051592987132137,1
+s1,4R9vF,b7b8,la_gap,0.0,la_gap <= 4.04,0,2.838189680063805,2
+s1,4R9vF,b7b8,la_mate_reply_fraction,1.0,la_mate_reply_fraction > 0.04,0,1.881293798663203,3
+s1,4R9vF,b7b8,promotion,0.0,promotion=0,1,1.30334276400417,4
+s1,4R9vF,b7b8,pinned_threat,0.0,pinned_threat <= 0.00,0,-0.834194036367725,5
+s1,4R9vF,b7b8,reply_count,1.0,reply_count <= 29.00,0,0.7973200763873887,6
+s1,4R9vF,b7b8,la_rank,1.0,la_rank <= 8.00,0,-0.7565339140622845,7
+s1,4R9vF,b7b8,la_swing,305.3500061035156,la_swing > 0.03,0,0.5964225442452371,8
+s1,4R9vF,b7b8,king_escape_squares,0.0,king_escape_squares <= 1.00,0,0.44947229398881233,9
+s1,4R9vF,b7b8,heuristic,1.8250000476837158,heuristic > 0.04,0,-0.4429278060517567,10
+s1,4R9vF,b7b8,forced_mate_in_two,1.0,forced_mate_in_two=1,1,0.41991547505027443,11
+s1,4R9vF,b7b8,to_rank,7.0,to_rank=7,1,0.41656744871649604,12
+s1,4R9vF,b7b8,la_mate2,1.0,la_mate2=1,1,-0.4025253077271024,13
+s1,4R9vF,b7b8,captured_piece,0.0,captured_piece=0,1,-0.3700852383379264,14
+s1,4R9vF,b7b8,best_threat,0.0,best_threat <= 0.00,0,-0.36231231438040506,15
+s1,4R9vF,b7b8,checkers,1.0,checkers=1,1,0.30321158154306727,16
+s1,4R9vF,b7b8,la_score,299.9700012207031,la_score > -1.54,0,0.2693073180278911,17
+s1,4R9vF,b7b8,to_king_distance,6.0,to_king_distance=6,1,-0.2583541747087901,18
+s1,4R9vF,b7b8,piece,4.0,piece=4,1,0.25622385832779665,19
+s1,4R9vF,b7b8,king_ring_hits,1.0,king_ring_hits=1,1,0.23558749562810152,20
+s1,4R9vF,b7b8,castle,0.0,castle=0,1,0.22023769612435584,21
+s1,4R9vF,b7b8,to_file,1.0,to_file=1,1,-0.2042089813672609,22
+s1,4R9vF,b7b8,from_rank,6.0,from_rank=6,1,-0.19176236464347024,23
+s1,4R9vF,b7b8,target_defenders,0.0,target_defenders=0,1,-0.17211231682488526,24
+s1,4R9vF,b7b8,reply_capture_count,0.0,reply_capture_count <= 2.00,0,0.17071873698658227,25
+s1,4R9vF,b7b8,discovered_check,0.0,discovered_check=0,1,0.16766015085905364,26
+s1,4R9vF,b7b8,side_in_check,0.0,side_in_check=0,1,0.14509692612450717,27
+s1,4R9vF,b7b8,reply_best_gain,0.0,reply_best_gain <= 0.00,0,-0.12234588106981825,28
+s1,4R9vF,b7b8,queen_attacked,0.0,queen_attacked=0,1,-0.1124118314735879,29
+s1,4R9vF,b7b8,exchange_net,0.0,-3.20 < exchange_net <= 0.00,0,0.10424631477024594,30
+s1,4R9vF,b7b8,mate,0.0,mate=0,1,0.10227365934811988,31
+s1,4R9vF,b7b8,la_static,-5.5,la_static <= -3.20,0,-0.08693300506597217,32
+s1,4R9vF,b7b8,rook_attacked,0.0,rook_attacked=0,1,0.08354711272419052,33
+s1,4R9vF,b7b8,target_attackers,0.0,target_attackers=0,1,-0.07989111098884971,34
+s1,4R9vF,b7b8,exchange_loss,0.0,exchange_loss <= 0.00,0,-0.07945660606283467,35
+s1,4R9vF,b7b8,legal_count,28.0,legal_count <= 32.00,0,-0.07749026743070352,36
+s1,4R9vF,b7b8,targets_attacked,0.0,targets_attacked=0,1,-0.07728846339798719,37
+s1,4R9vF,b7b8,material_edge,-5.800000190734863,material_edge <= -3.20,0,-0.06613840444763229,38
+s1,4R9vF,b7b8,from_file,1.0,from_file=1,1,0.06557513730203922,39
+s1,4R9vF,b7b8,move_length,1.0,move_length=1,1,0.057523739146365514,40
+s1,4R9vF,b7b8,check_evasions,1.0,check_evasions > -1.00,0,0.05709612292228875,41
+s1,4R9vF,b7b8,from_king_distance,6.0,from_king_distance=6,1,-0.050777738796775426,42
+s1,4R9vF,b7b8,center_distance,3.0,center_distance=3,1,0.04000667690654587,43
+s1,4R9vF,b7b8,second_threat,0.0,second_threat <= 0.00,0,-0.036320517277027925,44
+s1,4R9vF,b7b8,target_attackers_before,0.0,target_attackers_before=0,1,0.032986527017891135,45
+s1,4R9vF,b7b8,heuristic_gap,0.0,heuristic_gap <= 1.36,0,-0.029797203846072717,46
+s1,4R9vF,b7b8,material_total,32.20000076293945,material_total <= 42.20,0,-0.01932324938701047,47
+s1,4R9vF,b7b8,source_exchange_risk,5.0,source_exchange_risk > 0.00,0,-0.008111595348673204,48
+s1,4R9vF,b7b8,captured_king_guard_squares,0.0,captured_king_guard_squares=0,1,-0.0027397245329751348,49
+s1,4R9vF,b7b8,reply_other_gain,0.0,reply_other_gain <= 0.00,0,-0.0026182985095264334,50
+s1,4R9vF,b7b8,is_stalemate,0.0,is_stalemate=0,1,0.0,51
+s1,FIhzg,e6c4,la_mate3,0.0,la_mate3=0,1,-4.549267751955836,1
+s1,FIhzg,e6c4,la_gap,0.17000000178813934,la_gap <= 4.04,0,2.8773903726429797,2
+s1,FIhzg,e6c4,la_mate_reply_fraction,0.0,la_mate_reply_fraction <= 0.00,0,-1.6436795307667211,3
+s1,FIhzg,e6c4,promotion,0.0,promotion=0,1,1.122960149729657,4
+s1,FIhzg,e6c4,pinned_threat,0.0,pinned_threat <= 0.00,0,-1.069499658685458,5
+s1,FIhzg,e6c4,captured_piece,2.0,captured_piece=2,1,0.8905259597437284,6
+s1,FIhzg,e6c4,la_rank,3.0,la_rank <= 8.00,0,-0.814016136466819,7
+s1,FIhzg,e6c4,la_swing,0.05999999865889549,la_swing > 0.03,0,0.5912027293738034,8
+s1,FIhzg,e6c4,captured_king_guard_squares,2.0,captured_king_guard_squares=2,1,0.5894421076589064,9
+s1,FIhzg,e6c4,heuristic,2.2049999237060547,heuristic > 0.04,0,-0.5021204456118158,10
+s1,FIhzg,e6c4,la_score,-0.2199999988079071,la_score > -1.54,0,0.39676383137133925,11
+s1,FIhzg,e6c4,to_rank,4.0,to_rank=4,1,0.38864308710580203,12
+s1,FIhzg,e6c4,discovered_check,0.0,discovered_check=0,1,-0.3782951287044808,13
+s1,FIhzg,e6c4,best_threat,9.0,best_threat > 0.00,0,0.3714983070995957,14
+s1,FIhzg,e6c4,checkers,0.0,checkers=0,1,-0.3477279775285569,15
+s1,FIhzg,e6c4,to_king_distance,3.0,to_king_distance=3,1,0.33336380351193257,16
+s1,FIhzg,e6c4,king_ring_hits,0.0,king_ring_hits=0,1,-0.30086533740444266,17
+s1,FIhzg,e6c4,reply_count,42.0,36.00 < reply_count <= 42.00,0,-0.2670949782607541,18
+s1,FIhzg,e6c4,forced_mate_in_two,0.0,forced_mate_in_two=0,1,-0.24339188303657927,19
+s1,FIhzg,e6c4,piece,3.0,piece=3,1,0.23488467243928782,20
+s1,FIhzg,e6c4,target_defenders,0.0,target_defenders=0,1,-0.2012252305163157,21
+s1,FIhzg,e6c4,reply_best_gain,3.299999952316284,3.20 < reply_best_gain <= 5.00,0,0.1823942739119025,22
+s1,FIhzg,e6c4,queen_attacked,1.0,queen_attacked=1,1,0.17964350594934392,23
+s1,FIhzg,e6c4,reply_capture_count,5.0,reply_capture_count > 4.00,0,-0.14596327570552495,24
+s1,FIhzg,e6c4,la_static,3.319999933242798,la_static > -0.63,0,0.13686345927335763,25
+s1,FIhzg,e6c4,target_attackers,1.0,target_attackers=1,1,0.11555274406957743,26
+s1,FIhzg,e6c4,exchange_loss,3.299999952316284,0.00 < exchange_loss <= 3.30,0,0.10769368097859854,27
+s1,FIhzg,e6c4,to_file,2.0,to_file=2,1,-0.09209860024636586,28
+s1,FIhzg,e6c4,side_in_check,0.0,side_in_check=0,1,0.08614603239047555,29
+s1,FIhzg,e6c4,material_total,56.20000076293945,53.00 < material_total <= 62.00,0,0.07314036183220535,30
+s1,FIhzg,e6c4,source_exchange_risk,0.0,source_exchange_risk <= 0.00,0,0.07149942416331942,31
+s1,FIhzg,e6c4,from_rank,2.0,from_rank=2,1,-0.06296809663204338,32
+s1,FIhzg,e6c4,from_file,4.0,from_file=4,1,-0.06108694109360467,33
+s1,FIhzg,e6c4,second_threat,1.0,second_threat > 0.00,0,-0.05981770349918176,34
+s1,FIhzg,e6c4,king_escape_squares,2.0,1.00 < king_escape_squares <= 2.00,0,0.05230029026170634,35
+s1,FIhzg,e6c4,reply_other_gain,0.0,reply_other_gain <= 0.00,0,0.047539994464985934,36
+s1,FIhzg,e6c4,move_length,2.0,move_length=2,1,-0.043689096253743724,37
+s1,FIhzg,e6c4,rook_attacked,0.0,rook_attacked=0,1,-0.04099960194457635,38
+s1,FIhzg,e6c4,mate,0.0,mate=0,1,0.03856663059556319,39
+s1,FIhzg,e6c4,check_evasions,-1.0,check_evasions <= -1.00,0,0.033057407429176455,40
+s1,FIhzg,e6c4,exchange_net,-0.10000000149011612,-3.20 < exchange_net <= 0.00,0,0.02765460076566515,41
+s1,FIhzg,e6c4,center_distance,1.0,center_distance=1,1,0.024147653839677735,42
+s1,FIhzg,e6c4,castle,0.0,castle=0,1,0.019810018945584797,43
+s1,FIhzg,e6c4,heuristic_gap,0.0,heuristic_gap <= 1.36,0,0.019767498791528112,44
+s1,FIhzg,e6c4,material_edge,-0.20000000298023224,material_edge > -0.90,0,-0.018341922404637796,45
+s1,FIhzg,e6c4,legal_count,40.0,37.00 < legal_count <= 42.00,0,-0.01780399765852448,46
+s1,FIhzg,e6c4,targets_attacked,2.0,targets_attacked=2,1,0.01732278479677152,47
+s1,FIhzg,e6c4,target_attackers_before,1.0,target_attackers_before=1,1,-0.0024609750939003023,48
+s1,FIhzg,e6c4,from_king_distance,5.0,from_king_distance=5,1,0.0018303354530354503,49
+s1,FIhzg,e6c4,la_mate2,0.0,la_mate2=0,1,-0.0011267878965201608,50
+s1,FIhzg,e6c4,is_stalemate,0.0,is_stalemate=0,1,0.0,51
+s1,FIhsX,e6g5,la_mate3,0.0,la_mate3=0,1,-5.027759812426113,1
+s1,FIhsX,e6g5,la_gap,0.3799999952316284,la_gap <= 4.04,0,2.8499306957177657,2
+s1,FIhsX,e6g5,la_mate_reply_fraction,0.0,la_mate_reply_fraction <= 0.00,0,-1.5933714717666905,3
+s1,FIhsX,e6g5,promotion,0.0,promotion=0,1,1.3890953662991643,4
+s1,FIhsX,e6g5,pinned_threat,0.0,pinned_threat <= 0.00,0,-0.9163655185635168,5
+s1,FIhsX,e6g5,la_rank,2.0,la_rank <= 8.00,0,-0.7732854493888831,6
+s1,FIhsX,e6g5,la_swing,0.9800000190734863,la_swing > 0.03,0,0.730990231989769,7
+s1,FIhsX,e6g5,reply_count,12.0,reply_count <= 29.00,0,0.6524558178602591,8
+s1,FIhsX,e6g5,captured_piece,2.0,captured_piece=2,1,0.5263790889139209,9
+s1,FIhsX,e6g5,heuristic,1.7300000190734863,heuristic > 0.04,0,-0.45530057467559,10
+s1,FIhsX,e6g5,king_escape_squares,0.0,king_escape_squares <= 1.00,0,0.4529235551752088,11
+s1,FIhsX,e6g5,side_in_check,0.0,side_in_check=0,1,0.3713057807122077,12
+s1,FIhsX,e6g5,checkers,0.0,checkers=0,1,-0.3538602452389191,13
+s1,FIhsX,e6g5,to_rank,4.0,to_rank=4,1,0.3510476579387201,14
+s1,FIhsX,e6g5,best_threat,5.0,best_threat > 0.00,0,0.3305676522195306,15
+s1,FIhsX,e6g5,captured_king_guard_squares,1.0,captured_king_guard_squares=1,1,0.3040636288375506,16
+s1,FIhsX,e6g5,la_score,0.1899999976158142,la_score > -1.54,0,0.30017454868691384,17
+s1,FIhsX,e6g5,to_file,6.0,to_file=6,1,0.24774095905800655,18
+s1,FIhsX,e6g5,exchange_net,1.0,exchange_net > 0.00,0,0.22571094721192578,19
+s1,FIhsX,e6g5,to_king_distance,3.0,to_king_distance=3,1,0.22061563759402764,20
+s1,FIhsX,e6g5,queen_attacked,0.0,queen_attacked=0,1,-0.19697101389824737,21
+s1,FIhsX,e6g5,reply_capture_count,2.0,reply_capture_count <= 2.00,0,0.17706922468811723,22
+s1,FIhsX,e6g5,target_defenders,1.0,target_defenders=1,1,0.16635850066994012,23
+s1,FIhsX,e6g5,king_ring_hits,1.0,king_ring_hits=1,1,0.15431021711922868,24
+s1,FIhsX,e6g5,la_static,2.6500000953674316,la_static > -0.63,0,0.15318167091337875,25
+s1,FIhsX,e6g5,forced_mate_in_two,0.0,forced_mate_in_two=0,1,-0.13111263710273952,26
+s1,FIhsX,e6g5,target_attackers_before,1.0,target_attackers_before=1,1,0.13040105686119222,27
+s1,FIhsX,e6g5,from_rank,5.0,from_rank=5,1,-0.11367151484477842,28
+s1,FIhsX,e6g5,piece,2.0,piece=2,1,0.0968699706073705,29
+s1,FIhsX,e6g5,la_mate2,0.0,la_mate2=0,1,-0.08793124431022073,30
+s1,FIhsX,e6g5,discovered_check,0.0,discovered_check=0,1,-0.08757161423309746,31
+s1,FIhsX,e6g5,reply_best_gain,2.200000047683716,0.00 < reply_best_gain <= 3.20,0,-0.08730249861761208,32
+s1,FIhsX,e6g5,exchange_loss,2.200000047683716,0.00 < exchange_loss <= 3.30,0,0.08725049593172475,33
+s1,FIhsX,e6g5,check_evasions,-1.0,check_evasions <= -1.00,0,0.07714501146376794,34
+s1,FIhsX,e6g5,target_attackers,1.0,target_attackers=1,1,0.06974144076271245,35
+s1,FIhsX,e6g5,heuristic_gap,0.17499999701976776,heuristic_gap <= 1.36,0,0.06397873117092517,36
+s1,FIhsX,e6g5,from_file,4.0,from_file=4,1,0.04618817133099273,37
+s1,FIhsX,e6g5,castle,0.0,castle=0,1,-0.035948522311190056,38
+s1,FIhsX,e6g5,targets_attacked,1.0,targets_attacked=1,1,-0.03485929444538375,39
+s1,FIhsX,e6g5,second_threat,0.0,second_threat <= 0.00,0,0.03327135943134563,40
+s1,FIhsX,e6g5,rook_attacked,1.0,rook_attacked=1,1,0.029777108842783628,41
+s1,FIhsX,e6g5,from_king_distance,3.0,from_king_distance=3,1,0.026256863139261885,42
+s1,FIhsX,e6g5,legal_count,17.0,legal_count <= 32.00,0,-0.021154341615659635,43
+s1,FIhsX,e6g5,source_exchange_risk,0.0,source_exchange_risk <= 0.00,0,0.020972651810843547,44
+s1,FIhsX,e6g5,move_length,2.0,move_length=2,1,0.019038268609370256,45
+s1,FIhsX,e6g5,center_distance,2.0,center_distance=2,1,-0.01858145724712105,46
+s1,FIhsX,e6g5,mate,0.0,mate=0,1,-0.011063819061061724,47
+s1,FIhsX,e6g5,material_edge,-1.0,-1.80 < material_edge <= -0.90,0,-0.009811696104097599,48
+s1,FIhsX,e6g5,reply_other_gain,1.0,0.00 < reply_other_gain <= 1.00,0,-0.00893833018326828,49
+s1,FIhsX,e6g5,material_total,19.399999618530273,material_total <= 42.20,0,0.0058195390416440045,50
+s1,FIhsX,e6g5,is_stalemate,0.0,is_stalemate=0,1,0.0,51
+s1,8TBSP,e3e2,la_mate3,0.0,la_mate3=0,1,-4.888743696280046,1
+s1,8TBSP,e3e2,la_gap,0.0,la_gap <= 4.04,0,2.8427723717258337,2
+s1,8TBSP,e3e2,la_mate_reply_fraction,0.0,la_mate_reply_fraction <= 0.00,0,-1.6297676267476662,3
+s1,8TBSP,e3e2,pinned_threat,0.0,pinned_threat <= 0.00,0,-1.2530513397447356,4
+s1,8TBSP,e3e2,la_rank,1.0,la_rank <= 8.00,0,-0.7645396994612629,5
+s1,8TBSP,e3e2,reply_count,8.0,reply_count <= 29.00,0,0.6813514330243706,6
+s1,8TBSP,e3e2,promotion,0.0,promotion=0,1,0.5815331530747329,7
+s1,8TBSP,e3e2,to_rank,6.0,to_rank=6,1,0.5636276328400762,8
+s1,8TBSP,e3e2,la_swing,0.3499999940395355,la_swing > 0.03,0,0.5175260704465084,9
+s1,8TBSP,e3e2,to_king_distance,1.0,to_king_distance=1,1,0.4398393245075262,10
+s1,8TBSP,e3e2,captured_piece,0.0,captured_piece=0,1,-0.3872223364330661,11
+s1,8TBSP,e3e2,castle,0.0,castle=0,1,-0.36844278636404665,12
+s1,8TBSP,e3e2,king_ring_hits,2.0,king_ring_hits=2,1,0.3551464006772995,13
+s1,8TBSP,e3e2,la_mate2,0.0,la_mate2=0,1,0.3398929580067635,14
+s1,8TBSP,e3e2,checkers,0.0,checkers=0,1,-0.3396935285528544,15
+s1,8TBSP,e3e2,best_threat,0.0,best_threat <= 0.00,0,-0.3362246155223594,16
+s1,8TBSP,e3e2,la_score,1.2400000095367432,la_score > -1.54,0,0.25058863896020955,17
+s1,8TBSP,e3e2,piece,1.0,piece=1,1,-0.24818692054168145,18
+s1,8TBSP,e3e2,second_threat,0.0,second_threat <= 0.00,0,0.210502236964572,19
+s1,8TBSP,e3e2,mate,0.0,mate=0,1,-0.18795872610035147,20
+s1,8TBSP,e3e2,la_static,1.2599999904632568,la_static > -0.63,0,0.17879571706639946,21
+s1,8TBSP,e3e2,discovered_check,0.0,discovered_check=0,1,-0.14940659204981427,22
+s1,8TBSP,e3e2,reply_capture_count,1.0,reply_capture_count <= 2.00,0,0.14345361584609623,23
+s1,8TBSP,e3e2,queen_attacked,0.0,queen_attacked=0,1,-0.1420460954855192,24
+s1,8TBSP,e3e2,reply_best_gain,0.0,reply_best_gain <= 0.00,0,-0.12826091317690083,25
+s1,8TBSP,e3e2,from_file,4.0,from_file=4,1,0.12156554100238488,26
+s1,8TBSP,e3e2,target_defenders,1.0,target_defenders=1,1,0.1199048111893964,27
+s1,8TBSP,e3e2,captured_king_guard_squares,0.0,captured_king_guard_squares=0,1,0.11385188596338024,28
+s1,8TBSP,e3e2,exchange_loss,0.0,exchange_loss <= 0.00,0,-0.11075523723507048,29
+s1,8TBSP,e3e2,exchange_net,0.0,-3.20 < exchange_net <= 0.00,0,0.10672728261691876,30
+s1,8TBSP,e3e2,from_rank,5.0,from_rank=5,1,-0.09278117665105257,31
+s1,8TBSP,e3e2,material_total,6.300000190734863,material_total <= 42.20,0,0.0664806101952545,32
+s1,8TBSP,e3e2,legal_count,8.0,legal_count <= 32.00,0,-0.06577554194228916,33
+s1,8TBSP,e3e2,move_length,1.0,move_length=1,1,0.06116318310587506,34
+s1,8TBSP,e3e2,targets_attacked,0.0,targets_attacked=0,1,-0.05480070311665369,35
+s1,8TBSP,e3e2,forced_mate_in_two,0.0,forced_mate_in_two=0,1,-0.0477648671909989,36
+s1,8TBSP,e3e2,side_in_check,0.0,side_in_check=0,1,0.042471366433414016,37
+s1,8TBSP,e3e2,center_distance,2.0,center_distance=2,1,-0.04201206074133071,38
+s1,8TBSP,e3e2,to_file,4.0,to_file=4,1,-0.03815131306786439,39
+s1,8TBSP,e3e2,reply_other_gain,0.0,reply_other_gain <= 0.00,0,0.02921411605031961,40
+s1,8TBSP,e3e2,heuristic,0.004999999888241291,-0.10 < heuristic <= 0.04,0,0.022622558686534112,41
+s1,8TBSP,e3e2,from_king_distance,2.0,from_king_distance=2,1,-0.0208127274935684,42
+s1,8TBSP,e3e2,check_evasions,-1.0,check_evasions <= -1.00,0,0.020222448102332997,43
+s1,8TBSP,e3e2,king_escape_squares,2.0,1.00 < king_escape_squares <= 2.00,0,-0.018252928593453205,44
+s1,8TBSP,e3e2,source_exchange_risk,0.0,source_exchange_risk <= 0.00,0,-0.016381975853432238,45
+s1,8TBSP,e3e2,target_attackers_before,2.0,target_attackers_before=2,1,0.013006500424763381,46
+s1,8TBSP,e3e2,rook_attacked,0.0,rook_attacked=0,1,-0.0080401872717174,47
+s1,8TBSP,e3e2,target_attackers,2.0,target_attackers=2,1,-0.00799701051998838,48
+s1,8TBSP,e3e2,material_edge,-0.30000001192092896,material_edge > -0.90,0,0.007202875489840806,49
+s1,8TBSP,e3e2,heuristic_gap,0.8899999856948853,heuristic_gap <= 1.36,0,0.007036441157591674,50
+s1,8TBSP,e3e2,is_stalemate,0.0,is_stalemate=0,1,0.0,51
+s1,owK9Z,b6b3,la_mate3,0.0,la_mate3=0,1,-4.69754893957035,1
+s1,owK9Z,b6b3,la_gap,0.0,la_gap <= 4.04,0,2.818368035589157,2
+s1,owK9Z,b6b3,la_mate_reply_fraction,0.0,la_mate_reply_fraction <= 0.00,0,-1.5815231930723017,3
+s1,owK9Z,b6b3,pinned_threat,5.0,pinned_threat > 0.00,0,1.0492672578414524,4
+s1,owK9Z,b6b3,promotion,0.0,promotion=0,1,0.9865225293692989,5
+s1,owK9Z,b6b3,la_rank,1.0,la_rank <= 8.00,0,-0.748038991850351,6
+s1,owK9Z,b6b3,reply_count,10.0,reply_count <= 29.00,0,0.7110027705602019,7
+s1,owK9Z,b6b3,to_rank,5.0,to_rank=5,1,0.6046993907757654,8
+s1,owK9Z,b6b3,la_swing,0.10000000149011612,la_swing > 0.03,0,0.5711688730658979,9
+s1,owK9Z,b6b3,king_escape_squares,5.0,king_escape_squares > 3.00,0,-0.5188154751541814,10
+s1,owK9Z,b6b3,castle,0.0,castle=0,1,0.4686221484026954,11
+s1,owK9Z,b6b3,captured_piece,0.0,captured_piece=0,1,-0.40581716197394135,12
+s1,owK9Z,b6b3,la_score,0.20999999344348907,la_score > -1.54,0,0.3922422225382832,13
+s1,owK9Z,b6b3,heuristic,0.7300000190734863,heuristic > 0.04,0,-0.39008814814332504,14
+s1,owK9Z,b6b3,discovered_check,0.0,discovered_check=0,1,-0.36739744578538414,15
+s1,owK9Z,b6b3,to_king_distance,3.0,to_king_distance=3,1,0.35074883813401725,16
+s1,owK9Z,b6b3,checkers,0.0,checkers=0,1,-0.3457718093872207,17
+s1,owK9Z,b6b3,king_ring_hits,0.0,king_ring_hits=0,1,-0.3295225747443569,18
+s1,owK9Z,b6b3,best_threat,5.0,best_threat > 0.00,0,0.3222809175913437,19
+s1,owK9Z,b6b3,piece,4.0,piece=4,1,0.29550907289970807,20
+s1,owK9Z,b6b3,captured_king_guard_squares,0.0,captured_king_guard_squares=0,1,0.2604740531288876,21
+s1,owK9Z,b6b3,exchange_loss,0.0,exchange_loss <= 0.00,0,-0.2521511538848767,22
+s1,owK9Z,b6b3,queen_attacked,0.0,queen_attacked=0,1,-0.2173876279245748,23
+s1,owK9Z,b6b3,reply_capture_count,1.0,reply_capture_count <= 2.00,0,0.19813578293901032,24
+s1,owK9Z,b6b3,to_file,1.0,to_file=1,1,-0.18630094939845954,25
+s1,owK9Z,b6b3,la_mate2,0.0,la_mate2=0,1,-0.17878429678334948,26
+s1,owK9Z,b6b3,reply_best_gain,0.0,reply_best_gain <= 0.00,0,-0.1750932035508174,27
+s1,owK9Z,b6b3,forced_mate_in_two,0.0,forced_mate_in_two=0,1,-0.1424448355099503,28
+s1,owK9Z,b6b3,mate,0.0,mate=0,1,0.1381179101332695,29
+s1,owK9Z,b6b3,from_king_distance,3.0,from_king_distance=3,1,0.13107843498340804,30
+s1,owK9Z,b6b3,side_in_check,0.0,side_in_check=0,1,-0.11369286182106761,31
+s1,owK9Z,b6b3,targets_attacked,1.0,targets_attacked=1,1,0.11278928328923314,32
+s1,owK9Z,b6b3,la_static,0.17000000178813934,la_static > -0.63,0,0.10916020605713488,33
+s1,owK9Z,b6b3,target_defenders,1.0,target_defenders=1,1,0.07864811666820765,34
+s1,owK9Z,b6b3,check_evasions,-1.0,check_evasions <= -1.00,0,0.07496295624784026,35
+s1,owK9Z,b6b3,reply_other_gain,0.0,reply_other_gain <= 0.00,0,0.06937815123753055,36
+s1,owK9Z,b6b3,move_length,3.0,move_length=3,1,-0.06619190177393688,37
+s1,owK9Z,b6b3,second_threat,0.0,second_threat <= 0.00,0,-0.0647130424994261,38
+s1,owK9Z,b6b3,legal_count,18.0,legal_count <= 32.00,0,-0.048084672060502785,39
+s1,owK9Z,b6b3,heuristic_gap,0.0,heuristic_gap <= 1.36,0,0.04784451780803961,40
+s1,owK9Z,b6b3,from_rank,2.0,from_rank=2,1,-0.04536485991627389,41
+s1,owK9Z,b6b3,exchange_net,0.0,-3.20 < exchange_net <= 0.00,0,0.04281610708282896,42
+s1,owK9Z,b6b3,material_total,16.0,material_total <= 42.20,0,-0.033777701727888985,43
+s1,owK9Z,b6b3,target_attackers,1.0,target_attackers=1,1,0.03111050979890336,44
+s1,owK9Z,b6b3,center_distance,2.0,center_distance=2,1,0.02996913636054844,45
+s1,owK9Z,b6b3,source_exchange_risk,0.0,source_exchange_risk <= 0.00,0,-0.028602559531693727,46
+s1,owK9Z,b6b3,from_file,1.0,from_file=1,1,0.023850748914831202,47
+s1,owK9Z,b6b3,material_edge,0.0,material_edge > -0.90,0,0.02000035638114506,48
+s1,owK9Z,b6b3,rook_attacked,1.0,rook_attacked=1,1,-0.012500972510570984,49
+s1,owK9Z,b6b3,target_attackers_before,1.0,target_attackers_before=1,1,0.0011406278217239475,50
+s1,owK9Z,b6b3,is_stalemate,0.0,is_stalemate=0,1,0.0,51
+s2,4R9vF,b7b8,tree_continuation_search_min,299.989990234375,tree_continuation_search_min > 0.00,0,2.6142809245539427,1
+s2,4R9vF,b7b8,root_policy_gap,0.0,root_policy_gap <= 1.05,0,2.3936207476992712,2
+s2,4R9vF,b7b8,tree_continuation_search_mean,299.989990234375,tree_continuation_search_mean > 1.29,0,1.3782043971828877,3
+s2,4R9vF,b7b8,discovered_check,0.0,discovered_check=0,1,-0.6389915734003566,4
+s2,4R9vF,b7b8,root_policy_rank,1.0,root_policy_rank=1,1,0.6165885652049583,5
+s2,4R9vF,b7b8,la_rank,1.0,la_rank <= 2.00,0,0.4507595473132893,6
+s2,4R9vF,b7b8,tree_min_continuation_margin,9.774528503417969,tree_min_continuation_margin > 1.80,0,0.413265327730192,7
+s2,4R9vF,b7b8,root_policy_score,10.305699348449707,root_policy_score > 3.79,0,0.39663711972981447,8
+s2,4R9vF,b7b8,pinned_threat,0.0,pinned_threat <= 0.00,0,0.3302573105826968,9
+s2,4R9vF,b7b8,tree_selected_reply_mate2,0.0,tree_selected_reply_mate2=0,1,0.32074029339148863,10
+s2,4R9vF,b7b8,la_mate3,1.0,la_mate3=1,1,0.25641312261502447,11
+s2,4R9vF,b7b8,tree_continuation_mate2_fraction,1.0,tree_continuation_mate2_fraction > 0.00,0,0.25052054920153793,12
+s2,4R9vF,b7b8,la_gap,0.0,la_gap <= 0.20,0,-0.24858254585115314,13
+s2,4R9vF,b7b8,root_policy_margin,9.415413856506348,root_policy_margin > 8.54,0,-0.21698475814863522,14
+s2,4R9vF,b7b8,reply_count,1.0,reply_count <= 5.00,0,0.20736267032976183,15
+s2,4R9vF,b7b8,heuristic_gap,0.0,heuristic_gap <= 0.47,0,0.20495858994093413,16
+s2,4R9vF,b7b8,tree_opponent_mate_fraction,0.0,tree_opponent_mate_fraction <= 0.00,0,0.17596912156791372,17
+s2,4R9vF,b7b8,tree_expanded_replies,1.0,tree_expanded_replies=1,1,0.17106263565170218,18
+s2,4R9vF,b7b8,reply_best_gain,0.0,reply_best_gain <= 0.00,0,-0.16848615404899658,19
+s2,4R9vF,b7b8,heuristic,1.8250000476837158,heuristic > 0.89,0,0.1628921718390766,20
+s2,4R9vF,b7b8,side_in_check,0.0,side_in_check=0,1,-0.14421533071243828,21
+s2,4R9vF,b7b8,tree_legal_replies,1.0,tree_legal_replies <= 5.00,0,0.1435285798390554,22
+s2,4R9vF,b7b8,from_rank,6.0,from_rank=6,1,0.13328376666725006,23
+s2,4R9vF,b7b8,to_rank,7.0,to_rank=7,1,-0.1318698618701892,24
+s2,4R9vF,b7b8,gr_them_risk2,0.0,gr_them_risk2 <= 0.84,0,-0.12566978257475786,25
+s2,4R9vF,b7b8,la_mate_reply_fraction,1.0,la_mate_reply_fraction > 0.20,0,0.12426838238666427,26
+s2,4R9vF,b7b8,la_swing,305.3500061035156,la_swing > 1.21,0,0.12163932519417384,27
+s2,4R9vF,b7b8,material_edge,-5.800000190734863,material_edge <= -3.10,0,0.11582224182791591,28
+s2,4R9vF,b7b8,gr_them_king_ring,0.5,0.33 < gr_them_king_ring <= 0.50,0,-0.11287401250443369,29
+s2,4R9vF,b7b8,mate,0.0,mate=0,1,0.10914975484216774,30
+s2,4R9vF,b7b8,tree_reply_margin,0.0,tree_reply_margin <= 0.31,0,-0.10757226306168857,31
+s2,4R9vF,b7b8,tree_selected_reply_exchange_max,-5.0,tree_selected_reply_exchange_max <= 0.00,0,-0.10706980417071044,32
+s2,4R9vF,b7b8,tree_min_legal_continuations,28.0,19.00 < tree_min_legal_continuations <= 32.00,0,-0.10327549457975628,33
+s2,4R9vF,b7b8,gr_them_guard_stress,0.0,gr_them_guard_stress <= 0.00,0,-0.1008322282722228,34
+s2,4R9vF,b7b8,to_king_distance,6.0,to_king_distance=6,1,0.09752049681146722,35
+s2,4R9vF,b7b8,gr_moved_risk2,0.0,gr_moved_risk2 <= 0.00,0,0.0899539313022428,36
+s2,4R9vF,b7b8,tree_line_material_mean,5.0,tree_line_material_mean > 2.50,0,0.08816681507139255,37
+s2,4R9vF,b7b8,gr_them_loose,0.0,gr_them_loose <= 0.00,0,-0.08539514171033795,38
+s2,4R9vF,b7b8,la_mate2,1.0,la_mate2=1,1,0.0841216169040209,39
+s2,4R9vF,b7b8,checkers,1.0,checkers=1,1,0.07527248645146394,40
+s2,4R9vF,b7b8,second_threat,0.0,second_threat <= 0.00,0,0.07054885652098598,41
+s2,4R9vF,b7b8,tree_line_secure_mean,5.0,tree_line_secure_mean > 0.50,0,0.06815731015988118,42
+s2,4R9vF,b7b8,gr_victim_max_risk2,0.0,gr_victim_max_risk2 <= 0.00,0,-0.06555029107798056,43
+s2,4R9vF,b7b8,captured_king_guard_squares,0.0,captured_king_guard_squares=0,1,-0.06173381220328174,44
+s2,4R9vF,b7b8,tree_continuation_check_fraction,1.0,tree_continuation_check_fraction > 0.50,0,0.05807631468596795,45
+s2,4R9vF,b7b8,gr_them_guard_excess,0.0,gr_them_guard_excess=0,1,-0.05660268892680805,46
+s2,4R9vF,b7b8,material_total,32.20000076293945,material_total <= 34.20,0,0.05617635591823574,47
+s2,4R9vF,b7b8,to_file,1.0,to_file=1,1,0.05166108854977743,48
+s2,4R9vF,b7b8,gr_us_guard_excess,0.0,gr_us_guard_excess=0,1,-0.051085701231759116,49
+s2,4R9vF,b7b8,tree_continuation_exchange_min,5.0,tree_continuation_exchange_min > 0.00,0,-0.05034741151379342,50
+s2,4R9vF,b7b8,gr_us_guard_stress,0.0,gr_us_guard_stress <= 0.00,0,0.04890995721732436,51
+s2,4R9vF,b7b8,tree_continuation_mate_fraction,1.0,tree_continuation_mate_fraction > 0.00,0,0.04737367463005655,52
+s2,4R9vF,b7b8,king_escape_squares,0.0,king_escape_squares <= 1.00,0,0.044164579612666344,53
+s2,4R9vF,b7b8,targets_attacked,0.0,targets_attacked=0,1,-0.04407064892857846,54
+s2,4R9vF,b7b8,tree_selected_reply_check_fraction,0.0,tree_selected_reply_check_fraction <= 0.00,0,0.042445808632446555,55
+s2,4R9vF,b7b8,from_king_distance,6.0,from_king_distance=6,1,-0.04237696242512639,56
+s2,4R9vF,b7b8,gr_them_attacker_cover,0.0,gr_them_attacker_cover <= 0.00,0,-0.04053371140320137,57
+s2,4R9vF,b7b8,forced_mate_in_two,1.0,forced_mate_in_two=1,1,0.03879520051707937,58
+s2,4R9vF,b7b8,queen_attacked,0.0,queen_attacked=0,1,-0.03825782667535003,59
+s2,4R9vF,b7b8,la_score,299.9700012207031,la_score > 0.04,0,-0.03811561322058124,60
+s2,4R9vF,b7b8,rook_attacked,0.0,rook_attacked=0,1,-0.037775349153621435,61
+s2,4R9vF,b7b8,exchange_loss,0.0,exchange_loss <= 0.00,0,-0.03610086620535415,62
+s2,4R9vF,b7b8,gr_us_king_ring,0.0,gr_us_king_ring <= 0.00,0,0.036093345541181224,63
+s2,4R9vF,b7b8,move_length,1.0,move_length=1,1,0.03580847818729126,64
+s2,4R9vF,b7b8,tree_best_reply_exchange,-5.0,tree_best_reply_exchange <= 0.00,0,-0.03520733819288324,65
+s2,4R9vF,b7b8,captured_piece,0.0,captured_piece=0,1,-0.03428822023866563,66
+s2,4R9vF,b7b8,gr_loose_balance_gain,5.0,gr_loose_balance_gain > 1.00,0,-0.0331020343378291,67
+s2,4R9vF,b7b8,tree_line_secure_spread,0.0,tree_line_secure_spread <= 0.00,0,-0.03299181760226354,68
+s2,4R9vF,b7b8,tree_best_reply_check,0.0,tree_best_reply_check=0,1,-0.03155305594215812,69
+s2,4R9vF,b7b8,tree_leaf_best_capture_max,0.0,tree_leaf_best_capture_max <= 0.00,0,0.031112185651318913,70
+s2,4R9vF,b7b8,gr_us_attacker_cover,1.5,0.33 < gr_us_attacker_cover <= 1.60,0,-0.030038520438689962,71
+s2,4R9vF,b7b8,gr_us_loose,2.0,1.00 < gr_us_loose <= 5.00,0,0.02986069184944169,72
+s2,4R9vF,b7b8,legal_count,28.0,25.00 < legal_count <= 35.00,0,-0.028015291814479867,73
+s2,4R9vF,b7b8,gr_risk_balance_gain,1.1904761791229248,gr_risk_balance_gain > 0.93,0,0.026443059529868522,74
+s2,4R9vF,b7b8,target_attackers_before,0.0,target_attackers_before=0,1,0.025340051229853045,75
+s2,4R9vF,b7b8,king_ring_hits,1.0,king_ring_hits=1,1,-0.022184022940549133,76
+s2,4R9vF,b7b8,tree_line_secure_min,5.0,tree_line_secure_min > 0.00,0,-0.018830145480167367,77
+s2,4R9vF,b7b8,tree_best_reply_capture,0.0,tree_best_reply_capture <= 0.00,0,0.018108062968417847,78
+s2,4R9vF,b7b8,tree_root_mate,0.0,tree_root_mate=0,1,0.018071577213397656,79
+s2,4R9vF,b7b8,target_attackers,0.0,target_attackers=0,1,0.018019817410688685,80
+s2,4R9vF,b7b8,check_evasions,1.0,check_evasions > 0.00,0,-0.017496458607464804,81
+s2,4R9vF,b7b8,source_exchange_risk,5.0,source_exchange_risk > 0.00,0,-0.016635759440541114,82
+s2,4R9vF,b7b8,target_defenders,0.0,target_defenders=0,1,0.011765502733441888,83
+s2,4R9vF,b7b8,tree_line_material_min,5.0,tree_line_material_min > 0.10,0,0.009845682495497542,84
+s2,4R9vF,b7b8,best_threat,0.0,best_threat <= 0.00,0,-0.008645372443040856,85
+s2,4R9vF,b7b8,reply_capture_count,0.0,reply_capture_count <= 1.00,0,0.008208561028469431,86
+s2,4R9vF,b7b8,la_static,-5.5,la_static <= -2.68,0,0.007750267055206677,87
+s2,4R9vF,b7b8,from_file,1.0,from_file=1,1,0.007505776311176489,88
+s2,4R9vF,b7b8,exchange_net,0.0,-3.30 < exchange_net <= 0.00,0,-0.007465240493752564,89
+s2,4R9vF,b7b8,piece,4.0,piece=4,1,0.0043658196590946104,90
+s2,4R9vF,b7b8,tree_any_reply_mate,0.0,tree_any_reply_mate=0,1,-0.0032851669854737364,91
+s2,4R9vF,b7b8,center_distance,3.0,center_distance=3,1,0.001459314772998763,92
+s2,4R9vF,b7b8,gr_us_risk2,1.6285715103149414,1.37 < gr_us_risk2 <= 2.98,0,-0.0007925945473231413,93
+s2,4R9vF,b7b8,reply_other_gain,0.0,reply_other_gain <= 0.00,0,-2.7771844522917444e-05,94
+s2,4R9vF,b7b8,castle,0.0,castle=0,1,0.0,95
+s2,4R9vF,b7b8,is_stalemate,0.0,is_stalemate=0,1,0.0,96
+s2,4R9vF,b7b8,promotion,0.0,promotion=0,1,0.0,97
+s2,4R9vF,b7b8,tree_draw_fraction,0.0,tree_draw_fraction=0,1,0.0,98
+s2,4R9vF,b7b8,tree_root_draw,0.0,tree_root_draw=0,1,0.0,99
+s2,FIhzg,e6c4,tree_continuation_search_min,3.3399999141693115,tree_continuation_search_min > 0.00,0,2.6443506339259266,1
+s2,FIhzg,e6c4,tree_continuation_search_mean,4.204999923706055,tree_continuation_search_mean > 1.29,0,1.444028384094118,2
+s2,FIhzg,e6c4,discovered_check,0.0,discovered_check=0,1,0.7163910813734315,3
+s2,FIhzg,e6c4,tree_selected_reply_mate2,0.0,tree_selected_reply_mate2=0,1,0.5012058303968415,4
+s2,FIhzg,e6c4,pinned_threat,0.0,pinned_threat <= 0.00,0,-0.4217095919446078,5
+s2,FIhzg,e6c4,tree_min_continuation_margin,4.3090033531188965,tree_min_continuation_margin > 1.80,0,0.3839082598064469,6
+s2,FIhzg,e6c4,root_policy_score,4.599124431610107,root_policy_score > 3.79,0,0.316565679577535,7
+s2,FIhzg,e6c4,captured_king_guard_squares,2.0,captured_king_guard_squares=2,1,0.2831095159093127,8
+s2,FIhzg,e6c4,heuristic,2.2049999237060547,heuristic > 0.89,0,0.27294479877706335,9
+s2,FIhzg,e6c4,root_policy_margin,1.094323992729187,root_policy_margin <= 1.80,0,0.254058388214493,10
+s2,FIhzg,e6c4,root_policy_rank,2.0,root_policy_rank=2,1,0.2255893783668586,11
+s2,FIhzg,e6c4,la_gap,0.17000000178813934,la_gap <= 0.20,0,-0.22307312036941418,12
+s2,FIhzg,e6c4,heuristic_gap,0.0,heuristic_gap <= 0.47,0,0.20223494467440406,13
+s2,FIhzg,e6c4,gr_us_guard_excess,0.0,gr_us_guard_excess=0,1,-0.19326987322121597,14
+s2,FIhzg,e6c4,tree_continuation_mate2_fraction,0.0,tree_continuation_mate2_fraction <= 0.00,0,-0.1780646806272276,15
+s2,FIhzg,e6c4,tree_legal_replies,42.0,tree_legal_replies > 37.50,0,-0.17607321078124555,16
+s2,FIhzg,e6c4,tree_expanded_replies,2.0,tree_expanded_replies=2,1,-0.15397005806159525,17
+s2,FIhzg,e6c4,tree_leaf_best_capture_max,3.299999952316284,3.20 < tree_leaf_best_capture_max <= 5.00,0,0.14379178983591967,18
+s2,FIhzg,e6c4,mate,0.0,mate=0,1,-0.13737732497292873,19
+s2,FIhzg,e6c4,queen_attacked,1.0,queen_attacked=1,1,-0.12979198396546696,20
+s2,FIhzg,e6c4,captured_piece,2.0,captured_piece=2,1,-0.1236982482830813,21
+s2,FIhzg,e6c4,la_mate3,0.0,la_mate3=0,1,-0.12266739931783308,22
+s2,FIhzg,e6c4,tree_line_secure_mean,-0.10000000149011612,-0.70 < tree_line_secure_mean <= 0.50,0,0.12153278980364135,23
+s2,FIhzg,e6c4,reply_count,42.0,reply_count > 37.50,0,-0.11896573301199406,24
+s2,FIhzg,e6c4,from_rank,2.0,from_rank=2,1,0.1174778533344453,25
+s2,FIhzg,e6c4,check_evasions,-1.0,check_evasions <= -1.00,0,-0.11265287606440844,26
+s2,FIhzg,e6c4,tree_opponent_mate_fraction,0.0,tree_opponent_mate_fraction <= 0.00,0,-0.11018888283612255,27
+s2,FIhzg,e6c4,la_mate_reply_fraction,0.0,la_mate_reply_fraction <= 0.00,0,0.10552989334192776,28
+s2,FIhzg,e6c4,tree_best_reply_exchange,3.299999952316284,2.20 < tree_best_reply_exchange <= 5.00,0,0.10399405459606822,29
+s2,FIhzg,e6c4,best_threat,9.0,best_threat > 1.70,0,0.10151882640326712,30
+s2,FIhzg,e6c4,checkers,0.0,checkers=0,1,-0.09955921797082908,31
+s2,FIhzg,e6c4,gr_loose_balance_gain,6.699999809265137,gr_loose_balance_gain > 1.00,0,-0.09452538114846301,32
+s2,FIhzg,e6c4,gr_them_king_ring,0.40000003576278687,0.33 < gr_them_king_ring <= 0.50,0,-0.091963857116478,33
+s2,FIhzg,e6c4,la_static,3.319999933242798,la_static > -0.01,0,0.09062263517928154,34
+s2,FIhzg,e6c4,gr_us_loose,3.299999952316284,1.00 < gr_us_loose <= 5.00,0,0.08572975535464922,35
+s2,FIhzg,e6c4,reply_capture_count,5.0,reply_capture_count > 4.00,0,0.08547753214803398,36
+s2,FIhzg,e6c4,gr_them_guard_stress,0.0,gr_them_guard_stress <= 0.00,0,-0.08239402452432949,37
+s2,FIhzg,e6c4,material_edge,-0.20000000298023224,material_edge > -0.80,0,-0.08207935260645566,38
+s2,FIhzg,e6c4,reply_best_gain,3.299999952316284,2.20 < reply_best_gain <= 5.00,0,0.07879304309306256,39
+s2,FIhzg,e6c4,source_exchange_risk,0.0,source_exchange_risk <= 0.00,0,0.07849569273846865,40
+s2,FIhzg,e6c4,material_total,56.20000076293945,48.40 < material_total <= 60.80,0,-0.0770293874824111,41
+s2,FIhzg,e6c4,gr_us_king_ring,0.6000000238418579,gr_us_king_ring > 0.33,0,-0.07490885633159844,42
+s2,FIhzg,e6c4,tree_line_material_mean,1.5499999523162842,0.00 < tree_line_material_mean <= 2.50,0,-0.07358580694894451,43
+s2,FIhzg,e6c4,gr_them_loose,10.0,gr_them_loose > 3.20,0,0.0731880552412953,44
+s2,FIhzg,e6c4,tree_reply_margin,2.5731723308563232,1.15 < tree_reply_margin <= 2.84,0,0.07181304946683208,45
+s2,FIhzg,e6c4,rook_attacked,0.0,rook_attacked=0,1,0.07078256743700823,46
+s2,FIhzg,e6c4,tree_line_secure_min,-0.10000000149011612,-2.20 < tree_line_secure_min <= 0.00,0,0.06810422144312538,47
+s2,FIhzg,e6c4,tree_best_reply_capture,5.0,1.00 < tree_best_reply_capture <= 5.00,0,-0.06324856383151571,48
+s2,FIhzg,e6c4,to_king_distance,3.0,to_king_distance=3,1,-0.06073780768021065,49
+s2,FIhzg,e6c4,exchange_loss,3.299999952316284,0.00 < exchange_loss <= 3.30,0,0.05996553398483738,50
+s2,FIhzg,e6c4,la_rank,3.0,2.00 < la_rank <= 7.00,0,0.05643980552908731,51
+s2,FIhzg,e6c4,second_threat,1.0,second_threat > 0.00,0,0.05448099678420023,52
+s2,FIhzg,e6c4,to_file,2.0,to_file=2,1,0.05408912889527813,53
+s2,FIhzg,e6c4,tree_continuation_mate_fraction,0.0,tree_continuation_mate_fraction <= 0.00,0,-0.05294409855852849,54
+s2,FIhzg,e6c4,forced_mate_in_two,0.0,forced_mate_in_two=0,1,0.05031285122621105,55
+s2,FIhzg,e6c4,side_in_check,0.0,side_in_check=0,1,-0.04834536367965535,56
+s2,FIhzg,e6c4,gr_risk_balance_gain,2.0510993003845215,gr_risk_balance_gain > 0.93,0,0.04780988915314157,57
+s2,FIhzg,e6c4,tree_selected_reply_exchange_max,3.299999952316284,1.00 < tree_selected_reply_exchange_max <= 5.00,0,0.04518397400031343,58
+s2,FIhzg,e6c4,tree_continuation_check_fraction,0.5,0.00 < tree_continuation_check_fraction <= 0.50,0,0.045015497315961,59
+s2,FIhzg,e6c4,gr_victim_max_risk2,4.5,gr_victim_max_risk2 > 1.90,0,0.044243744106836895,60
+s2,FIhzg,e6c4,gr_us_guard_stress,0.0,gr_us_guard_stress <= 0.00,0,0.04210986907333875,61
+s2,FIhzg,e6c4,la_mate2,0.0,la_mate2=0,1,-0.041177888732797964,62
+s2,FIhzg,e6c4,from_file,4.0,from_file=4,1,-0.03930754441548675,63
+s2,FIhzg,e6c4,tree_line_secure_spread,0.0,tree_line_secure_spread <= 0.00,0,-0.03790754946766617,64
+s2,FIhzg,e6c4,tree_line_material_min,-0.10000000149011612,-3.20 < tree_line_material_min <= 0.00,0,-0.03735874600749765,65
+s2,FIhzg,e6c4,tree_best_reply_check,1.0,tree_best_reply_check=1,1,0.0371182973450953,66
+s2,FIhzg,e6c4,gr_them_attacker_cover,1.6666667461395264,0.67 < gr_them_attacker_cover <= 2.25,0,0.0343437480828358,67
+s2,FIhzg,e6c4,tree_min_legal_continuations,4.0,3.00 < tree_min_legal_continuations <= 19.00,0,-0.03427305814323093,68
+s2,FIhzg,e6c4,from_king_distance,5.0,from_king_distance=5,1,0.033840111589609936,69
+s2,FIhzg,e6c4,tree_any_reply_mate,0.0,tree_any_reply_mate=0,1,-0.030455227760217026,70
+s2,FIhzg,e6c4,king_ring_hits,0.0,king_ring_hits=0,1,0.029241170766617176,71
+s2,FIhzg,e6c4,center_distance,1.0,center_distance=1,1,0.028632725810606153,72
+s2,FIhzg,e6c4,to_rank,4.0,to_rank=4,1,-0.02645631224429035,73
+s2,FIhzg,e6c4,target_defenders,0.0,target_defenders=0,1,-0.024567546426364207,74
+s2,FIhzg,e6c4,king_escape_squares,2.0,1.00 < king_escape_squares <= 2.00,0,-0.023504599830342577,75
+s2,FIhzg,e6c4,tree_selected_reply_check_fraction,0.5,0.00 < tree_selected_reply_check_fraction <= 0.50,0,-0.02237335209758815,76
+s2,FIhzg,e6c4,target_attackers_before,1.0,target_attackers_before=1,1,0.020893400853648735,77
+s2,FIhzg,e6c4,gr_us_attacker_cover,1.6666667461395264,1.60 < gr_us_attacker_cover <= 3.13,0,0.020285198486494807,78
+s2,FIhzg,e6c4,gr_moved_risk2,1.649999976158142,1.60 < gr_moved_risk2 <= 2.50,0,0.01978005363355791,79
+s2,FIhzg,e6c4,piece,3.0,piece=3,1,-0.015845589317532417,80
+s2,FIhzg,e6c4,move_length,2.0,move_length=2,1,0.013712484448899564,81
+s2,FIhzg,e6c4,gr_them_guard_excess,0.0,gr_them_guard_excess=0,1,0.012973605988325476,82
+s2,FIhzg,e6c4,reply_other_gain,0.0,reply_other_gain <= 0.00,0,0.012859423445536389,83
+s2,FIhzg,e6c4,gr_them_risk2,7.0,gr_them_risk2 > 3.98,0,0.012044004782489235,84
+s2,FIhzg,e6c4,tree_continuation_exchange_min,0.0,-0.10 < tree_continuation_exchange_min <= 0.00,0,-0.01066571511147054,85
+s2,FIhzg,e6c4,legal_count,40.0,35.00 < legal_count <= 40.00,0,-0.008716665391980384,86
+s2,FIhzg,e6c4,target_attackers,1.0,target_attackers=1,1,0.006715188967245879,87
+s2,FIhzg,e6c4,la_score,-0.2199999988079071,-2.10 < la_score <= 0.04,0,0.006398827071489395,88
+s2,FIhzg,e6c4,la_swing,0.05999999865889549,-0.04 < la_swing <= 1.21,0,0.005888331815734901,89
+s2,FIhzg,e6c4,root_policy_gap,1.094323992729187,1.05 < root_policy_gap <= 4.30,0,0.004583930865804837,90
+s2,FIhzg,e6c4,gr_us_risk2,6.016666412353516,gr_us_risk2 > 5.07,0,-0.004441021642217205,91
+s2,FIhzg,e6c4,tree_root_mate,0.0,tree_root_mate=0,1,0.0037062906192257164,92
+s2,FIhzg,e6c4,targets_attacked,2.0,targets_attacked=2,1,0.0009998510941066029,93
+s2,FIhzg,e6c4,exchange_net,-0.10000000149011612,-3.30 < exchange_net <= 0.00,0,0.000589767558715195,94
+s2,FIhzg,e6c4,castle,0.0,castle=0,1,0.0,95
+s2,FIhzg,e6c4,is_stalemate,0.0,is_stalemate=0,1,0.0,96
+s2,FIhzg,e6c4,promotion,0.0,promotion=0,1,0.0,97
+s2,FIhzg,e6c4,tree_draw_fraction,0.0,tree_draw_fraction=0,1,0.0,98
+s2,FIhzg,e6c4,tree_root_draw,0.0,tree_root_draw=0,1,0.0,99
+s2,FIhsX,e6g5,tree_continuation_search_min,1.149999976158142,tree_continuation_search_min > 0.00,0,2.629981566750996,1
+s2,FIhsX,e6g5,root_policy_gap,0.017087578773498535,root_policy_gap <= 1.05,0,2.316361628523988,2
+s2,FIhsX,e6g5,tree_continuation_search_mean,3.2149999141693115,tree_continuation_search_mean > 1.29,0,1.4233575203055375,3
+s2,FIhsX,e6g5,tree_selected_reply_mate2,0.0,tree_selected_reply_mate2=0,1,0.5129270803114427,4
+s2,FIhsX,e6g5,la_rank,2.0,la_rank <= 2.00,0,0.4411469316686219,5
+s2,FIhsX,e6g5,root_policy_score,5.651893138885498,root_policy_score > 3.79,0,0.30987506500883893,6
+s2,FIhsX,e6g5,tree_continuation_mate2_fraction,0.0,tree_continuation_mate2_fraction <= 0.00,0,-0.30062426270439424,7
+s2,FIhsX,e6g5,root_policy_margin,0.017087578773498535,root_policy_margin <= 1.80,0,0.23512112150810238,8
+s2,FIhsX,e6g5,heuristic,1.7300000190734863,heuristic > 0.89,0,0.2247486701846908,9
+s2,FIhsX,e6g5,la_gap,0.3799999952316284,0.20 < la_gap <= 3.94,0,0.21338533587908903,10
+s2,FIhsX,e6g5,heuristic_gap,0.17499999701976776,heuristic_gap <= 0.47,0,0.20727811198458143,11
+s2,FIhsX,e6g5,mate,0.0,mate=0,1,0.20516813432835684,12
+s2,FIhsX,e6g5,discovered_check,0.0,discovered_check=0,1,0.16035441388703628,13
+s2,FIhsX,e6g5,root_policy_rank,2.0,root_policy_rank=2,1,0.1569071831313205,14
+s2,FIhsX,e6g5,tree_expanded_replies,2.0,tree_expanded_replies=2,1,-0.15678684175516766,15
+s2,FIhsX,e6g5,from_rank,5.0,from_rank=5,1,-0.15595741531161783,16
+s2,FIhsX,e6g5,tree_best_reply_check,0.0,tree_best_reply_check=0,1,-0.1317138129611349,17
+s2,FIhsX,e6g5,side_in_check,0.0,side_in_check=0,1,0.12984766838959452,18
+s2,FIhsX,e6g5,tree_opponent_mate_fraction,0.0,tree_opponent_mate_fraction <= 0.00,0,0.11289589212496187,19
+s2,FIhsX,e6g5,tree_legal_replies,12.0,5.00 < tree_legal_replies <= 29.00,0,0.10499003569715158,20
+s2,FIhsX,e6g5,checkers,0.0,checkers=0,1,-0.09705931029284122,21
+s2,FIhsX,e6g5,tree_line_material_mean,4.599999904632568,tree_line_material_mean > 2.50,0,0.09556816795974052,22
+s2,FIhsX,e6g5,check_evasions,-1.0,check_evasions <= -1.00,0,-0.0901712368546631,23
+s2,FIhsX,e6g5,gr_them_king_ring,0.0,gr_them_king_ring <= 0.00,0,-0.0865803868742938,24
+s2,FIhsX,e6g5,to_rank,4.0,to_rank=4,1,-0.08434949679763963,25
+s2,FIhsX,e6g5,pinned_threat,0.0,pinned_threat <= 0.00,0,0.08335753709592142,26
+s2,FIhsX,e6g5,tree_root_mate,0.0,tree_root_mate=0,1,-0.08224378735262307,27
+s2,FIhsX,e6g5,reply_best_gain,2.200000047683716,0.00 < reply_best_gain <= 2.20,0,-0.08055821421427913,28
+s2,FIhsX,e6g5,la_swing,0.9800000190734863,-0.04 < la_swing <= 1.21,0,0.077758540108751,29
+s2,FIhsX,e6g5,targets_attacked,1.0,targets_attacked=1,1,0.07598889451738523,30
+s2,FIhsX,e6g5,gr_us_attacker_cover,0.0,gr_us_attacker_cover <= 0.33,0,0.07589915419943907,31
+s2,FIhsX,e6g5,gr_them_guard_stress,0.0,gr_them_guard_stress <= 0.00,0,-0.07297910811175347,32
+s2,FIhsX,e6g5,gr_us_guard_excess,0.0,gr_us_guard_excess=0,1,0.07225685682962453,33
+s2,FIhsX,e6g5,source_exchange_risk,0.0,source_exchange_risk <= 0.00,0,0.0694559980095933,34
+s2,FIhsX,e6g5,gr_us_loose,1.0,0.00 < gr_us_loose <= 1.00,0,0.06855744549179864,35
+s2,FIhsX,e6g5,tree_continuation_mate_fraction,0.0,tree_continuation_mate_fraction <= 0.00,0,-0.06838311723975374,36
+s2,FIhsX,e6g5,captured_king_guard_squares,1.0,captured_king_guard_squares=1,1,-0.06714737284103271,37
+s2,FIhsX,e6g5,tree_line_secure_min,1.0,tree_line_secure_min > 0.00,0,0.06625041364947697,38
+s2,FIhsX,e6g5,to_file,6.0,to_file=6,1,0.06536184255767016,39
+s2,FIhsX,e6g5,la_mate2,0.0,la_mate2=0,1,-0.06412956561040141,40
+s2,FIhsX,e6g5,reply_count,12.0,5.00 < reply_count <= 29.00,0,0.06366552315688098,41
+s2,FIhsX,e6g5,piece,2.0,piece=2,1,0.06355303922414529,42
+s2,FIhsX,e6g5,king_escape_squares,0.0,king_escape_squares <= 1.00,0,0.06265575425588424,43
+s2,FIhsX,e6g5,la_mate_reply_fraction,0.0,la_mate_reply_fraction <= 0.00,0,-0.06252159270763763,44
+s2,FIhsX,e6g5,second_threat,0.0,second_threat <= 0.00,0,-0.0611603554252958,45
+s2,FIhsX,e6g5,tree_min_legal_continuations,4.0,3.00 < tree_min_legal_continuations <= 19.00,0,-0.058900784228024874,46
+s2,FIhsX,e6g5,gr_them_loose,6.0,gr_them_loose > 3.20,0,0.05867141878686373,47
+s2,FIhsX,e6g5,reply_capture_count,2.0,1.00 < reply_capture_count <= 2.00,0,0.05656509395775251,48
+s2,FIhsX,e6g5,king_ring_hits,1.0,king_ring_hits=1,1,-0.05636075133731465,49
+s2,FIhsX,e6g5,best_threat,5.0,best_threat > 1.70,0,-0.0558021181692812,50
+s2,FIhsX,e6g5,gr_them_risk2,3.357142925262451,2.17 < gr_them_risk2 <= 3.98,0,0.05258580629585335,51
+s2,FIhsX,e6g5,gr_us_risk2,1.5666667222976685,1.37 < gr_us_risk2 <= 2.98,0,0.050942466562124485,52
+s2,FIhsX,e6g5,gr_them_guard_excess,0.0,gr_them_guard_excess=0,1,-0.049367689820289704,53
+s2,FIhsX,e6g5,to_king_distance,3.0,to_king_distance=3,1,-0.04865601510305265,54
+s2,FIhsX,e6g5,gr_us_guard_stress,0.0,gr_us_guard_stress <= 0.00,0,0.04681587330185426,55
+s2,FIhsX,e6g5,tree_continuation_check_fraction,0.0,tree_continuation_check_fraction <= 0.00,0,0.04628101653162057,56
+s2,FIhsX,e6g5,material_edge,-1.0,-1.60 < material_edge <= -0.80,0,-0.040097649867606826,57
+s2,FIhsX,e6g5,tree_best_reply_exchange,2.200000047683716,0.00 < tree_best_reply_exchange <= 2.20,0,-0.03728114030843307,58
+s2,FIhsX,e6g5,exchange_net,1.0,exchange_net > 0.00,0,0.03688646705872576,59
+s2,FIhsX,e6g5,from_king_distance,3.0,from_king_distance=3,1,0.034172842433830834,60
+s2,FIhsX,e6g5,target_attackers_before,1.0,target_attackers_before=1,1,-0.03196819703918399,61
+s2,FIhsX,e6g5,gr_victim_max_risk2,2.857142925262451,gr_victim_max_risk2 > 1.90,0,0.03101424958237513,62
+s2,FIhsX,e6g5,tree_continuation_exchange_min,1.0,tree_continuation_exchange_min > 0.00,0,-0.028741578393060394,63
+s2,FIhsX,e6g5,la_mate3,0.0,la_mate3=0,1,-0.02656268377877502,64
+s2,FIhsX,e6g5,target_attackers,1.0,target_attackers=1,1,0.02646659718285841,65
+s2,FIhsX,e6g5,tree_reply_margin,4.047664165496826,tree_reply_margin > 2.84,0,0.023877320363400983,66
+s2,FIhsX,e6g5,rook_attacked,1.0,rook_attacked=1,1,-0.023093980195544497,67
+s2,FIhsX,e6g5,move_length,2.0,move_length=2,1,-0.019531008385050338,68
+s2,FIhsX,e6g5,exchange_loss,2.200000047683716,0.00 < exchange_loss <= 3.30,0,0.01938519796491067,69
+s2,FIhsX,e6g5,tree_best_reply_capture,3.200000047683716,1.00 < tree_best_reply_capture <= 5.00,0,-0.018956256901641808,70
+s2,FIhsX,e6g5,tree_any_reply_mate,0.0,tree_any_reply_mate=0,1,-0.01806564110344526,71
+s2,FIhsX,e6g5,queen_attacked,0.0,queen_attacked=0,1,0.017806561749657456,72
+s2,FIhsX,e6g5,tree_selected_reply_check_fraction,0.5,0.00 < tree_selected_reply_check_fraction <= 0.50,0,-0.017775397566065377,73
+s2,FIhsX,e6g5,legal_count,17.0,legal_count <= 25.00,0,0.017517067481784575,74
+s2,FIhsX,e6g5,captured_piece,2.0,captured_piece=2,1,-0.017498979634689858,75
+s2,FIhsX,e6g5,tree_min_continuation_margin,1.5932353734970093,0.73 < tree_min_continuation_margin <= 1.80,0,-0.0170102913207013,76
+s2,FIhsX,e6g5,gr_risk_balance_gain,1.1734195947647095,gr_risk_balance_gain > 0.93,0,0.012734039900200939,77
+s2,FIhsX,e6g5,gr_moved_risk2,1.0666667222976685,0.00 < gr_moved_risk2 <= 1.60,0,-0.012704132622172489,78
+s2,FIhsX,e6g5,forced_mate_in_two,0.0,forced_mate_in_two=0,1,-0.011427256736358672,79
+s2,FIhsX,e6g5,tree_selected_reply_exchange_max,2.200000047683716,1.00 < tree_selected_reply_exchange_max <= 5.00,0,0.010710490813243689,80
+s2,FIhsX,e6g5,tree_line_material_min,1.0,tree_line_material_min > 0.10,0,0.010555777038480436,81
+s2,FIhsX,e6g5,gr_us_king_ring,0.0,gr_us_king_ring <= 0.00,0,0.009487777434934225,82
+s2,FIhsX,e6g5,from_file,4.0,from_file=4,1,-0.008700569169576839,83
+s2,FIhsX,e6g5,tree_line_secure_spread,5.0,tree_line_secure_spread > 4.00,0,-0.008604496618600826,84
+s2,FIhsX,e6g5,reply_other_gain,1.0,0.00 < reply_other_gain <= 1.00,0,-0.008463289973498754,85
+s2,FIhsX,e6g5,la_score,0.1899999976158142,la_score > 0.04,0,-0.008311846185781973,86
+s2,FIhsX,e6g5,la_static,2.6500000953674316,la_static > -0.01,0,0.007502717247884766,87
+s2,FIhsX,e6g5,gr_them_attacker_cover,1.6666667461395264,0.67 < gr_them_attacker_cover <= 2.25,0,-0.007031691569008432,88
+s2,FIhsX,e6g5,tree_leaf_best_capture_max,2.200000047683716,0.00 < tree_leaf_best_capture_max <= 3.20,0,0.006313169718598272,89
+s2,FIhsX,e6g5,target_defenders,1.0,target_defenders=1,1,-0.0029725019672149056,90
+s2,FIhsX,e6g5,material_total,19.399999618530273,material_total <= 34.20,0,0.002727880869267104,91
+s2,FIhsX,e6g5,center_distance,2.0,center_distance=2,1,-0.0008172922679684386,92
+s2,FIhsX,e6g5,gr_loose_balance_gain,5.0,gr_loose_balance_gain > 1.00,0,-0.0008044974219886719,93
+s2,FIhsX,e6g5,tree_line_secure_mean,3.5,tree_line_secure_mean > 0.50,0,-0.0005640591501538866,94
+s2,FIhsX,e6g5,castle,0.0,castle=0,1,0.0,95
+s2,FIhsX,e6g5,is_stalemate,0.0,is_stalemate=0,1,0.0,96
+s2,FIhsX,e6g5,promotion,0.0,promotion=0,1,0.0,97
+s2,FIhsX,e6g5,tree_draw_fraction,0.0,tree_draw_fraction=0,1,0.0,98
+s2,FIhsX,e6g5,tree_root_draw,0.0,tree_root_draw=0,1,0.0,99
+s2,8TBSP,e3e2,tree_continuation_search_min,1.059999942779541,tree_continuation_search_min > 0.00,0,2.6629235051999727,1
+s2,8TBSP,e3e2,root_policy_gap,0.0,root_policy_gap <= 1.05,0,2.3815176908119873,2
+s2,8TBSP,e3e2,root_policy_rank,1.0,root_policy_rank=1,1,0.582411815833973,3
+s2,8TBSP,e3e2,tree_continuation_search_mean,1.1699999570846558,-1.10 < tree_continuation_search_mean <= 1.29,0,0.5340689836299202,4
+s2,8TBSP,e3e2,tree_selected_reply_mate2,0.0,tree_selected_reply_mate2=0,1,0.5010205228094471,5
+s2,8TBSP,e3e2,la_rank,1.0,la_rank <= 2.00,0,0.4277541405405361,6
+s2,8TBSP,e3e2,la_gap,0.0,la_gap <= 0.20,0,-0.3076750178136682,7
+s2,8TBSP,e3e2,tree_continuation_mate2_fraction,0.0,tree_continuation_mate2_fraction <= 0.00,0,-0.22946045884540534,8
+s2,8TBSP,e3e2,root_policy_score,5.202783107757568,root_policy_score > 3.79,0,0.21041944677045105,9
+s2,8TBSP,e3e2,tree_expanded_replies,2.0,tree_expanded_replies=2,1,-0.19604693772209864,10
+s2,8TBSP,e3e2,la_mate3,0.0,la_mate3=0,1,-0.18977958644981754,11
+s2,8TBSP,e3e2,discovered_check,0.0,discovered_check=0,1,0.1855896853522083,12
+s2,8TBSP,e3e2,reply_best_gain,0.0,reply_best_gain <= 0.00,0,-0.17841890504748512,13
+s2,8TBSP,e3e2,root_policy_margin,0.2462427020072937,root_policy_margin <= 1.80,0,0.1761660266629109,14
+s2,8TBSP,e3e2,from_rank,5.0,from_rank=5,1,-0.15815824639234957,15
+s2,8TBSP,e3e2,tree_any_reply_mate,0.0,tree_any_reply_mate=0,1,-0.13488394137308046,16
+s2,8TBSP,e3e2,tree_min_continuation_margin,0.46095550060272217,0.22 < tree_min_continuation_margin <= 0.73,0,-0.13331573440901556,17
+s2,8TBSP,e3e2,heuristic_gap,0.8899999856948853,0.47 < heuristic_gap <= 2.71,0,0.13316738393628946,18
+s2,8TBSP,e3e2,tree_legal_replies,8.0,5.00 < tree_legal_replies <= 29.00,0,0.12045583055517876,19
+s2,8TBSP,e3e2,to_rank,6.0,to_rank=6,1,-0.11250831359324377,20
+s2,8TBSP,e3e2,reply_count,8.0,5.00 < reply_count <= 29.00,0,0.11030076768217971,21
+s2,8TBSP,e3e2,tree_selected_reply_exchange_max,0.0,tree_selected_reply_exchange_max <= 0.00,0,-0.10985211919246429,22
+s2,8TBSP,e3e2,heuristic,0.004999999888241291,-0.10 < heuristic <= 0.89,0,0.10972466940627323,23
+s2,8TBSP,e3e2,tree_min_legal_continuations,9.0,3.00 < tree_min_legal_continuations <= 19.00,0,-0.09561162622246326,24
+s2,8TBSP,e3e2,la_swing,0.3499999940395355,-0.04 < la_swing <= 1.21,0,0.09107519973183793,25
+s2,8TBSP,e3e2,checkers,0.0,checkers=0,1,-0.08963563759162055,26
+s2,8TBSP,e3e2,gr_us_loose,0.0,gr_us_loose <= 0.00,0,-0.08237856756452944,27
+s2,8TBSP,e3e2,tree_continuation_mate_fraction,0.0,tree_continuation_mate_fraction <= 0.00,0,-0.07980071374419721,28
+s2,8TBSP,e3e2,second_threat,0.0,second_threat <= 0.00,0,-0.07938661815805143,29
+s2,8TBSP,e3e2,best_threat,0.0,best_threat <= 0.00,0,-0.07337518890898852,30
+s2,8TBSP,e3e2,side_in_check,0.0,side_in_check=0,1,-0.07143993220124042,31
+s2,8TBSP,e3e2,target_attackers,2.0,target_attackers=2,1,-0.06976973395488242,32
+s2,8TBSP,e3e2,la_mate2,0.0,la_mate2=0,1,-0.06893907473045746,33
+s2,8TBSP,e3e2,pinned_threat,0.0,pinned_threat <= 0.00,0,0.06878555132203525,34
+s2,8TBSP,e3e2,reply_other_gain,0.0,reply_other_gain <= 0.00,0,-0.06676668931162723,35
+s2,8TBSP,e3e2,piece,1.0,piece=1,1,0.06298114094607475,36
+s2,8TBSP,e3e2,la_static,1.2599999904632568,la_static > -0.01,0,-0.06075568968048996,37
+s2,8TBSP,e3e2,material_edge,-0.30000001192092896,material_edge > -0.80,0,-0.05857722469460202,38
+s2,8TBSP,e3e2,captured_king_guard_squares,0.0,captured_king_guard_squares=0,1,-0.05746753683648454,39
+s2,8TBSP,e3e2,gr_us_attacker_cover,0.0,gr_us_attacker_cover <= 0.33,0,0.05723002265982575,40
+s2,8TBSP,e3e2,material_total,6.300000190734863,material_total <= 34.20,0,0.05684682426542734,41
+s2,8TBSP,e3e2,king_ring_hits,2.0,king_ring_hits=2,1,-0.05462114897618186,42
+s2,8TBSP,e3e2,tree_reply_margin,0.6497526168823242,0.31 < tree_reply_margin <= 1.15,0,-0.053670321578751914,43
+s2,8TBSP,e3e2,gr_them_risk2,0.0,gr_them_risk2 <= 0.84,0,-0.05202583741215427,44
+s2,8TBSP,e3e2,tree_leaf_best_capture_max,1.0,0.00 < tree_leaf_best_capture_max <= 3.20,0,-0.051887443435886124,45
+s2,8TBSP,e3e2,gr_them_king_ring,0.0,gr_them_king_ring <= 0.00,0,-0.050671955634550424,46
+s2,8TBSP,e3e2,target_attackers_before,2.0,target_attackers_before=2,1,-0.0494060552646771,47
+s2,8TBSP,e3e2,source_exchange_risk,0.0,source_exchange_risk <= 0.00,0,0.04862037335838943,48
+s2,8TBSP,e3e2,la_score,1.2400000095367432,la_score > 0.04,0,-0.0484128564261511,49
+s2,8TBSP,e3e2,gr_them_guard_stress,0.0,gr_them_guard_stress <= 0.00,0,-0.04592430321744275,50
+s2,8TBSP,e3e2,tree_selected_reply_check_fraction,0.0,tree_selected_reply_check_fraction <= 0.00,0,0.04347620810455112,51
+s2,8TBSP,e3e2,captured_piece,0.0,captured_piece=0,1,-0.04284227481999337,52
+s2,8TBSP,e3e2,gr_us_risk2,0.5,gr_us_risk2 <= 1.37,0,-0.038653949800084186,53
+s2,8TBSP,e3e2,tree_root_mate,0.0,tree_root_mate=0,1,-0.03649067595508783,54
+s2,8TBSP,e3e2,move_length,1.0,move_length=1,1,0.03636068169232916,55
+s2,8TBSP,e3e2,gr_victim_max_risk2,0.0,gr_victim_max_risk2 <= 0.00,0,0.03563504400705468,56
+s2,8TBSP,e3e2,gr_us_guard_excess,0.0,gr_us_guard_excess=0,1,-0.035374113383481426,57
+s2,8TBSP,e3e2,gr_them_attacker_cover,0.0,gr_them_attacker_cover <= 0.00,0,-0.03455904720560533,58
+s2,8TBSP,e3e2,gr_them_loose,0.0,gr_them_loose <= 0.00,0,-0.03348673684271082,59
+s2,8TBSP,e3e2,reply_capture_count,1.0,reply_capture_count <= 1.00,0,-0.032702046307757984,60
+s2,8TBSP,e3e2,forced_mate_in_two,0.0,forced_mate_in_two=0,1,-0.03211792982205095,61
+s2,8TBSP,e3e2,gr_loose_balance_gain,0.0,-2.30 < gr_loose_balance_gain <= 0.00,0,-0.030823436526739217,62
+s2,8TBSP,e3e2,tree_line_secure_min,0.0,-2.20 < tree_line_secure_min <= 0.00,0,0.03059851016689668,63
+s2,8TBSP,e3e2,la_mate_reply_fraction,0.0,la_mate_reply_fraction <= 0.00,0,-0.03042956068705417,64
+s2,8TBSP,e3e2,tree_best_reply_check,0.0,tree_best_reply_check=0,1,-0.03006776616504054,65
+s2,8TBSP,e3e2,gr_risk_balance_gain,-0.5,-1.80 < gr_risk_balance_gain <= -0.08,0,-0.030049144449977586,66
+s2,8TBSP,e3e2,tree_opponent_mate_fraction,0.0,tree_opponent_mate_fraction <= 0.00,0,-0.029588012121656012,67
+s2,8TBSP,e3e2,tree_line_material_mean,1.149999976158142,0.00 < tree_line_material_mean <= 2.50,0,-0.029074918035618735,68
+s2,8TBSP,e3e2,rook_attacked,0.0,rook_attacked=0,1,0.028653067544718153,69
+s2,8TBSP,e3e2,tree_continuation_check_fraction,0.0,tree_continuation_check_fraction <= 0.00,0,0.027816668441086236,70
+s2,8TBSP,e3e2,from_file,4.0,from_file=4,1,-0.02540042718431701,71
+s2,8TBSP,e3e2,tree_line_secure_mean,0.6499999761581421,tree_line_secure_mean > 0.50,0,0.023665807225262545,72
+s2,8TBSP,e3e2,center_distance,2.0,center_distance=2,1,0.02164697722599797,73
+s2,8TBSP,e3e2,to_file,4.0,to_file=4,1,0.01987170322720524,74
+s2,8TBSP,e3e2,queen_attacked,0.0,queen_attacked=0,1,-0.018978659071358615,75
+s2,8TBSP,e3e2,gr_us_guard_stress,0.0,gr_us_guard_stress <= 0.00,0,0.017966355145337606,76
+s2,8TBSP,e3e2,mate,0.0,mate=0,1,0.017954387907393243,77
+s2,8TBSP,e3e2,from_king_distance,2.0,from_king_distance=2,1,0.01791525276397461,78
+s2,8TBSP,e3e2,tree_continuation_exchange_min,0.0,-0.10 < tree_continuation_exchange_min <= 0.00,0,-0.017863308770523743,79
+s2,8TBSP,e3e2,tree_best_reply_capture,1.0,0.00 < tree_best_reply_capture <= 1.00,0,-0.017723607981076868,80
+s2,8TBSP,e3e2,legal_count,8.0,legal_count <= 25.00,0,0.016011380622766098,81
+s2,8TBSP,e3e2,check_evasions,-1.0,check_evasions <= -1.00,0,-0.014829084580189486,82
+s2,8TBSP,e3e2,tree_best_reply_exchange,0.0,tree_best_reply_exchange <= 0.00,0,-0.01438667266645659,83
+s2,8TBSP,e3e2,exchange_loss,0.0,exchange_loss <= 0.00,0,-0.014214198570680231,84
+s2,8TBSP,e3e2,target_defenders,1.0,target_defenders=1,1,0.013979124511102448,85
+s2,8TBSP,e3e2,targets_attacked,0.0,targets_attacked=0,1,0.012028371012575824,86
+s2,8TBSP,e3e2,gr_moved_risk2,0.5,0.00 < gr_moved_risk2 <= 1.60,0,-0.01053493831496909,87
+s2,8TBSP,e3e2,gr_us_king_ring,0.0,gr_us_king_ring <= 0.00,0,-0.009594710352098856,88
+s2,8TBSP,e3e2,king_escape_squares,2.0,1.00 < king_escape_squares <= 2.00,0,-0.009068690739347367,89
+s2,8TBSP,e3e2,tree_line_secure_spread,1.2999999523162842,0.00 < tree_line_secure_spread <= 1.70,0,-0.006994572512692891,90
+s2,8TBSP,e3e2,exchange_net,0.0,-3.30 < exchange_net <= 0.00,0,-0.005450267262240784,91
+s2,8TBSP,e3e2,gr_them_guard_excess,0.0,gr_them_guard_excess=0,1,0.0052981298192910755,92
+s2,8TBSP,e3e2,to_king_distance,1.0,to_king_distance=1,1,-0.0011753051813596866,93
+s2,8TBSP,e3e2,tree_line_material_min,0.0,-3.20 < tree_line_material_min <= 0.00,0,1.3987573895210102e-05,94
+s2,8TBSP,e3e2,castle,0.0,castle=0,1,0.0,95
+s2,8TBSP,e3e2,is_stalemate,0.0,is_stalemate=0,1,0.0,96
+s2,8TBSP,e3e2,promotion,0.0,promotion=0,1,0.0,97
+s2,8TBSP,e3e2,tree_draw_fraction,0.0,tree_draw_fraction=0,1,0.0,98
+s2,8TBSP,e3e2,tree_root_draw,0.0,tree_root_draw=0,1,0.0,99
+s2,owK9Z,b6b3,root_policy_gap,0.0,root_policy_gap <= 1.05,0,2.4672764757103365,1
+s2,owK9Z,b6b3,root_policy_rank,1.0,root_policy_rank=1,1,0.6317123077852782,2
+s2,owK9Z,b6b3,tree_selected_reply_mate2,0.0,tree_selected_reply_mate2=0,1,0.53389777764082,3
+s2,owK9Z,b6b3,discovered_check,0.0,discovered_check=0,1,-0.4596068032688526,4
+s2,owK9Z,b6b3,tree_continuation_search_mean,-0.17499999701976776,-1.10 < tree_continuation_search_mean <= 1.29,0,0.4394163834421362,5
+s2,owK9Z,b6b3,la_rank,1.0,la_rank <= 2.00,0,0.42140441695442893,6
+s2,owK9Z,b6b3,root_policy_score,6.236403465270996,root_policy_score > 3.79,0,0.38844044311298587,7
+s2,owK9Z,b6b3,tree_root_mate,0.0,tree_root_mate=0,1,0.29673725244563587,8
+s2,owK9Z,b6b3,forced_mate_in_two,0.0,forced_mate_in_two=0,1,-0.22995424927738436,9
+s2,owK9Z,b6b3,pinned_threat,5.0,pinned_threat > 0.00,0,-0.22406157297893844,10
+s2,owK9Z,b6b3,king_escape_squares,5.0,king_escape_squares > 3.00,0,-0.21462082439221966,11
+s2,owK9Z,b6b3,source_exchange_risk,0.0,source_exchange_risk <= 0.00,0,0.20321562030217533,12
+s2,owK9Z,b6b3,tree_expanded_replies,2.0,tree_expanded_replies=2,1,-0.17843588975362776,13
+s2,owK9Z,b6b3,tree_continuation_mate2_fraction,0.0,tree_continuation_mate2_fraction <= 0.00,0,-0.17608827769226962,14
+s2,owK9Z,b6b3,side_in_check,0.0,side_in_check=0,1,-0.173756459831604,15
+s2,owK9Z,b6b3,heuristic_gap,0.0,heuristic_gap <= 0.47,0,0.1690167066028701,16
+s2,owK9Z,b6b3,tree_continuation_search_min,-0.9800000190734863,-2.84 < tree_continuation_search_min <= 0.00,0,0.16839019471390862,17
+s2,owK9Z,b6b3,to_file,1.0,to_file=1,1,-0.16650001587730084,18
+s2,owK9Z,b6b3,from_file,1.0,from_file=1,1,0.163098588417687,19
+s2,owK9Z,b6b3,tree_min_legal_continuations,10.0,3.00 < tree_min_legal_continuations <= 19.00,0,-0.15825702974845285,20
+s2,owK9Z,b6b3,gr_them_loose,5.0,gr_them_loose > 3.20,0,0.15435526935354743,21
+s2,owK9Z,b6b3,la_gap,0.0,la_gap <= 0.20,0,-0.15271372243080655,22
+s2,owK9Z,b6b3,tree_min_continuation_margin,1.4765771627426147,0.73 < tree_min_continuation_margin <= 1.80,0,-0.14760145685836262,23
+s2,owK9Z,b6b3,tree_leaf_best_capture_max,5.0,3.20 < tree_leaf_best_capture_max <= 5.00,0,0.11443707597469757,24
+s2,owK9Z,b6b3,mate,0.0,mate=0,1,0.10934263163509825,25
+s2,owK9Z,b6b3,gr_us_loose,1.0,0.00 < gr_us_loose <= 1.00,0,0.10859547225923283,26
+s2,owK9Z,b6b3,target_attackers,1.0,target_attackers=1,1,0.10765138299872093,27
+s2,owK9Z,b6b3,tree_line_secure_mean,0.0,-0.70 < tree_line_secure_mean <= 0.50,0,0.10729694855854471,28
+s2,owK9Z,b6b3,gr_us_guard_excess,0.0,gr_us_guard_excess=0,1,-0.1036330222712291,29
+s2,owK9Z,b6b3,from_king_distance,3.0,from_king_distance=3,1,-0.10277658798597616,30
+s2,owK9Z,b6b3,reply_best_gain,0.0,reply_best_gain <= 0.00,0,-0.10181569744721737,31
+s2,owK9Z,b6b3,reply_other_gain,0.0,reply_other_gain <= 0.00,0,-0.09550297889724464,32
+s2,owK9Z,b6b3,exchange_net,0.0,-3.30 < exchange_net <= 0.00,0,0.09037484312376125,33
+s2,owK9Z,b6b3,from_rank,2.0,from_rank=2,1,-0.0886616848108454,34
+s2,owK9Z,b6b3,tree_reply_margin,3.0032684803009033,tree_reply_margin > 2.84,0,0.0886462754140613,35
+s2,owK9Z,b6b3,gr_us_guard_stress,2.5,gr_us_guard_stress > 0.33,0,0.08579441017369452,36
+s2,owK9Z,b6b3,gr_us_attacker_cover,0.0,gr_us_attacker_cover <= 0.33,0,0.0854221961101244,37
+s2,owK9Z,b6b3,queen_attacked,0.0,queen_attacked=0,1,0.08273756326911852,38
+s2,owK9Z,b6b3,tree_legal_replies,10.0,5.00 < tree_legal_replies <= 29.00,0,0.08236959301910661,39
+s2,owK9Z,b6b3,to_rank,5.0,to_rank=5,1,-0.08193709618929773,40
+s2,owK9Z,b6b3,exchange_loss,0.0,exchange_loss <= 0.00,0,0.08171408402297213,41
+s2,owK9Z,b6b3,tree_selected_reply_check_fraction,0.0,tree_selected_reply_check_fraction <= 0.00,0,0.08068404360773987,42
+s2,owK9Z,b6b3,reply_count,10.0,5.00 < reply_count <= 29.00,0,0.07757604930150082,43
+s2,owK9Z,b6b3,tree_opponent_mate_fraction,0.0,tree_opponent_mate_fraction <= 0.00,0,0.07713248778383061,44
+s2,owK9Z,b6b3,gr_them_risk2,2.857142925262451,2.17 < gr_them_risk2 <= 3.98,0,0.07698658946939503,45
+s2,owK9Z,b6b3,captured_piece,0.0,captured_piece=0,1,-0.07666197246223971,46
+s2,owK9Z,b6b3,tree_best_reply_exchange,0.0,tree_best_reply_exchange <= 0.00,0,-0.06922585141430097,47
+s2,owK9Z,b6b3,target_attackers_before,1.0,target_attackers_before=1,1,0.06855746674442469,48
+s2,owK9Z,b6b3,check_evasions,-1.0,check_evasions <= -1.00,0,-0.06750712008404132,49
+s2,owK9Z,b6b3,gr_them_guard_excess,0.0,gr_them_guard_excess=0,1,-0.067065256982925,50
+s2,owK9Z,b6b3,gr_victim_max_risk2,2.857142925262451,gr_victim_max_risk2 > 1.90,0,-0.06301517493474228,51
+s2,owK9Z,b6b3,reply_capture_count,1.0,reply_capture_count <= 1.00,0,0.061952329050060866,52
+s2,owK9Z,b6b3,tree_line_material_mean,2.5,0.00 < tree_line_material_mean <= 2.50,0,-0.05790433164635366,53
+s2,owK9Z,b6b3,center_distance,2.0,center_distance=2,1,0.05705673942132772,54
+s2,owK9Z,b6b3,gr_us_risk2,2.5,1.37 < gr_us_risk2 <= 2.98,0,0.056213393036561136,55
+s2,owK9Z,b6b3,best_threat,5.0,best_threat > 1.70,0,0.05541266680899535,56
+s2,owK9Z,b6b3,tree_best_reply_capture,5.0,1.00 < tree_best_reply_capture <= 5.00,0,-0.053645803036191604,57
+s2,owK9Z,b6b3,la_score,0.20999999344348907,la_score > 0.04,0,-0.052277411305885535,58
+s2,owK9Z,b6b3,root_policy_margin,4.212265968322754,3.98 < root_policy_margin <= 8.54,0,-0.05049892055893443,59
+s2,owK9Z,b6b3,la_static,0.17000000178813934,la_static > -0.01,0,0.04855214340143843,60
+s2,owK9Z,b6b3,tree_continuation_check_fraction,0.0,tree_continuation_check_fraction <= 0.00,0,-0.045916920987968374,61
+s2,owK9Z,b6b3,gr_moved_risk2,2.0,1.60 < gr_moved_risk2 <= 2.50,0,0.045053556482633976,62
+s2,owK9Z,b6b3,second_threat,0.0,second_threat <= 0.00,0,-0.04346405917838479,63
+s2,owK9Z,b6b3,heuristic,0.7300000190734863,-0.10 < heuristic <= 0.89,0,0.04105499415525667,64
+s2,owK9Z,b6b3,la_mate3,0.0,la_mate3=0,1,-0.039719300405079726,65
+s2,owK9Z,b6b3,la_mate_reply_fraction,0.0,la_mate_reply_fraction <= 0.00,0,-0.03876631856622187,66
+s2,owK9Z,b6b3,tree_any_reply_mate,0.0,tree_any_reply_mate=0,1,-0.037010093028751856,67
+s2,owK9Z,b6b3,gr_them_king_ring,0.0,gr_them_king_ring <= 0.00,0,-0.034290214585279505,68
+s2,owK9Z,b6b3,tree_line_material_min,0.0,-3.20 < tree_line_material_min <= 0.00,0,0.03350660966911304,69
+s2,owK9Z,b6b3,tree_continuation_exchange_min,0.0,-0.10 < tree_continuation_exchange_min <= 0.00,0,-0.029353301374820322,70
+s2,owK9Z,b6b3,tree_best_reply_check,0.0,tree_best_reply_check=0,1,0.02927039952669553,71
+s2,owK9Z,b6b3,legal_count,18.0,legal_count <= 25.00,0,-0.028640634597791433,72
+s2,owK9Z,b6b3,gr_them_attacker_cover,1.6666667461395264,0.67 < gr_them_attacker_cover <= 2.25,0,-0.028055017977212438,73
+s2,owK9Z,b6b3,tree_continuation_mate_fraction,0.0,tree_continuation_mate_fraction <= 0.00,0,0.02786672038447692,74
+s2,owK9Z,b6b3,captured_king_guard_squares,0.0,captured_king_guard_squares=0,1,0.02574191515817505,75
+s2,owK9Z,b6b3,tree_line_secure_min,0.0,-2.20 < tree_line_secure_min <= 0.00,0,0.025128259159828695,76
+s2,owK9Z,b6b3,la_mate2,0.0,la_mate2=0,1,0.02484118282526054,77
+s2,owK9Z,b6b3,checkers,0.0,checkers=0,1,-0.022077052194229674,78
+s2,owK9Z,b6b3,tree_selected_reply_exchange_max,0.0,tree_selected_reply_exchange_max <= 0.00,0,0.018372705169296205,79
+s2,owK9Z,b6b3,material_edge,0.0,material_edge > -0.80,0,-0.018225786308509784,80
+s2,owK9Z,b6b3,gr_risk_balance_gain,0.8571429252624512,-0.08 < gr_risk_balance_gain <= 0.93,0,0.01649212026906482,81
+s2,owK9Z,b6b3,piece,4.0,piece=4,1,0.012414752972778536,82
+s2,owK9Z,b6b3,move_length,3.0,move_length=3,1,-0.012119405702407486,83
+s2,owK9Z,b6b3,material_total,16.0,material_total <= 34.20,0,-0.011952438970500762,84
+s2,owK9Z,b6b3,gr_them_guard_stress,0.0,gr_them_guard_stress <= 0.00,0,-0.009350937480101766,85
+s2,owK9Z,b6b3,gr_loose_balance_gain,5.0,gr_loose_balance_gain > 1.00,0,0.009180396643018953,86
+s2,owK9Z,b6b3,la_swing,0.10000000149011612,-0.04 < la_swing <= 1.21,0,-0.006508072638969581,87
+s2,owK9Z,b6b3,king_ring_hits,0.0,king_ring_hits=0,1,0.0056003905722974805,88
+s2,owK9Z,b6b3,target_defenders,1.0,target_defenders=1,1,-0.004929799101055343,89
+s2,owK9Z,b6b3,to_king_distance,3.0,to_king_distance=3,1,0.004732130316704606,90
+s2,owK9Z,b6b3,targets_attacked,1.0,targets_attacked=1,1,0.002936066575357995,91
+s2,owK9Z,b6b3,tree_line_secure_spread,0.0,tree_line_secure_spread <= 0.00,0,-0.0019236565510474901,92
+s2,owK9Z,b6b3,rook_attacked,1.0,rook_attacked=1,1,0.0012152459811854367,93
+s2,owK9Z,b6b3,gr_us_king_ring,0.0,gr_us_king_ring <= 0.00,0,0.00040532032550456566,94
+s2,owK9Z,b6b3,castle,0.0,castle=0,1,0.0,95
+s2,owK9Z,b6b3,is_stalemate,0.0,is_stalemate=0,1,0.0,96
+s2,owK9Z,b6b3,promotion,0.0,promotion=0,1,0.0,97
+s2,owK9Z,b6b3,tree_draw_fraction,0.0,tree_draw_fraction=0,1,0.0,98
+s2,owK9Z,b6b3,tree_root_draw,0.0,tree_root_draw=0,1,0.0,99

@@ -1,0 +1,712 @@
+id,fen,target,targets,mate_in,author,split,year,publication,source
+yacpdb-171562,1K4BB/1n1P1R1P/N1p1k3/b3P3/1pp3p1/4n1N1/4Qpp1/2qb1r2 w - - 0 1,g3h5,g3h5,2,"Куббель, Карл Артур Леонид Иванович",train,1928,64,https://www.yacpdb.org/#171562
+yacpdb-13645,8/8/RB1k3p/Pp5r/4QpP1/2N4p/8/4K3 w - - 0 1,e4h7,e4h7,2,"Куббель, Карл Артур Леонид Иванович",train,1924,Шахматы,https://www.yacpdb.org/#13645
+yacpdb-125858,8/8/5p2/3K4/7k/4P3/5PQp/4B3 w - - 0 1,g2g6,g2g6,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Národní politika,https://www.yacpdb.org/#125858
+yacpdb-535629,8/2p3K1/1r2p3/1P1nk3/P2RN2P/2nP4/5Q2/8 w - - 0 1,e4c5,e4c5,3,"Куббель, Карл Артур Леонид Иванович",train,1924,Wiener Schach-Zeitung,https://www.yacpdb.org/#535629
+yacpdb-181984,n7/4Rp1q/p3bp2/K1Nkp1p1/Q2P2B1/1p4Pp/8/n2R4 w - - 0 1,c5e4,c5e4,3,"Куббель, Карл Артур Леонид Иванович",train,1913,Новое время (Санкт-Петербург),https://www.yacpdb.org/#181984
+yacpdb-266740,8/1P2B2p/8/8/BN5K/kP2P3/8/3N4 w - - 0 1,b7b8b,b7b8b,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Rigaer Tageblatt,https://www.yacpdb.org/#266740
+yacpdb-636401,8/8/R6B/4k3/K5p1/4NP2/2PP4/8 w - - 0 1,a6g6,a6g6,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Речь (Санкт-Петербург),https://www.yacpdb.org/#636401
+yacpdb-5053,qb6/1bPQ1B2/p6N/r6N/r6R/p2pk3/6P1/4K3 w - - 0 1,f7g6,f7g6,2,"Dawson, Thomas Rayner",val,1921,The Western Daily Mercury,https://www.yacpdb.org/#5053
+yacpdb-244911,5K2/2pN3p/2p1k3/8/1p4R1/3Q4/2N5/2r1b3 w - - 0 1,d3h3,d3h3,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Новое время (Санкт-Петербург),https://www.yacpdb.org/#244911
+yacpdb-184118,8/2K5/3R2P1/7P/3Bkp1P/4P3/1Pp1Bp2/2r4r w - - 0 1,d4g7,d4g7,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Новое время (Санкт-Петербург),https://www.yacpdb.org/#184118
+yacpdb-92720,3R4/2rq2B1/P4N2/2P4b/RN1k1P2/1Q6/K2p1p2/8 w - - 0 1,b3c2,b3c2,2,"Куббель, Карл Артур Леонид Иванович",train,1925,L'Échiquier (Bruxelles),https://www.yacpdb.org/#92720
+yacpdb-92769,8/8/6B1/3Q2p1/K6B/3N4/1p1P4/1N1k4 w - - 0 1,d3c1,d3c1,2,"Куббель, Карл Артур Леонид Иванович",train,1909,Deutsche Schachzeitung,https://www.yacpdb.org/#92769
+yacpdb-221814,KBQ1Bbb1/pN6/rr4p1/6p1/4k3/3RNRpq/4P3/8 w - - 0 1,e3g4,e3g4,2,"Dawson, Thomas Rayner",val,1921,The Western Daily Mercury,https://www.yacpdb.org/#221814
+yacpdb-92784,8/3B1QpK/1p6/kP6/r6b/q5p1/1nNRp3/R3B3 w - - 0 1,f7f3,f7f3,2,"Куббель, Карл Артур Леонид Иванович",train,1929,Hamburger Volkszeitung,https://www.yacpdb.org/#92784
+yacpdb-181077,8/3RKR2/8/8/8/6k1/8/8 w - - 0 1,d7d8,d7d8,3,"Dawson, Thomas Rayner",val,1914,Deutsches Wochenschach,https://www.yacpdb.org/#181077
+yacpdb-419222,1K6/3N4/3N4/kP1p4/3R4/1Pn5/P7/r7 w - - 0 1,a2a3,a2a3,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Schweizerische Schachzeitung,https://www.yacpdb.org/#419222
+yacpdb-637555,5b2/5Pp1/4P1p1/P1k5/3Np3/1B3P2/P7/6QK w - - 0 1,g1e3,g1e3,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Dělnická besídka,https://www.yacpdb.org/#637555
+yacpdb-122242,8/7K/b1PkN1P1/3B1P1p/Qb5B/ppP1Np2/n4P2/8 w - - 0 1,d5e4,d5e4,3,"Куббель, Карл Артур Леонид Иванович",train,1927,Wiener Schach-Zeitung,https://www.yacpdb.org/#122242
+yacpdb-120092,5Qb1/1nR2PPk/1K5p/5p1r/8/8/8/8 w - - 0 1,f8d8,f8d8,2,"Куббель, Карл Артур Леонид Иванович",train,1909,Schweizerische Schachzeitung,https://www.yacpdb.org/#120092
+yacpdb-647157,8/8/5p2/1pP1kPp1/1p2P3/1p1KPP2/1P1P4/8 w - - 0 1,d3e2,d3e2,2,"Dawson, Thomas Rayner",val,1922,The Chess Amateur,https://www.yacpdb.org/#647157
+yacpdb-123676,8/8/6Q1/pkb5/8/3K4/2B5/1N6 w - - 0 1,c2a4,c2a4,3,"Horwitz, Bernhard",train,1852,The Chess Player,https://www.yacpdb.org/#123676
+yacpdb-92882,8/8/pp6/8/pP6/R7/PPK5/k7 w - - 0 1,b4b5,b4b5,3,"Куббель, Карл Артур Леонид Иванович",train,1906,Товарищ (Санкт-Петербург),https://www.yacpdb.org/#92882
+yacpdb-92776,8/8/3Q1P1K/8/1n5N/3rP1Pk/q6p/3B1n1N w - - 0 1,d1c2,d1c2,2,"Куббель, Карл Артур Леонид Иванович",train,1925,Шахматы,https://www.yacpdb.org/#92776
+yacpdb-187688,1rb5/3pB3/n3P1BP/Q2Pk1p1/2Pp4/2P3P1/1R5p/6bK w - - 0 1,a5a1,a5a1,3,"Куббель, Карл Артур Леонид Иванович",train,1927,Правда,https://www.yacpdb.org/#187688
+yacpdb-534920,2n5/8/1p3B2/1Bk3P1/2P4Q/5P2/K2P4/8 w - - 0 1,h4e1,h4e1,2,"Куббель, Карл Артур Леонид Иванович",train,1930,Internationale Galerie moderner Problem-Komponisten,https://www.yacpdb.org/#534920
+yacpdb-607371,rb2N2K/pBPp2p1/1p1Pk1Pp/8/2pP2p1/3pP1NP/1r3P2/8 w - - 0 1,h8h7,h8h7,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Münchner Neueste Nachrichten,https://www.yacpdb.org/#607371
+yacpdb-114720,4K2B/pp1B1p2/bR1P1P2/1P2k3/7N/1p4P1/rnPP4/7Q w - - 0 1,b6c6,b6c6,3,"Куббель, Карл Артур Леонид Иванович",train,1916,Stockholms Schacksällskap,https://www.yacpdb.org/#114720
+yacpdb-244947,5K2/2b1N3/4p3/4k2n/2Q4B/5p2/8/8 w - - 0 1,c4d3,c4d3,2,"Куббель, Карл Артур Леонид Иванович",train,1906,Schweizerische Schachzeitung,https://www.yacpdb.org/#244947
+yacpdb-262952,R1K5/5k2/2ppNpNp/7p/3P1Q2/8/2b5/b7 w - - 0 1,f4f5,f4f5,3,"Алехин, Александр Александрович",train,1920,К Новой Армии,https://www.yacpdb.org/#262952
+yacpdb-683273,8/8/8/8/4p3/4BP1K/1NB5/2N1k3 w - - 0 1,c2d3,c2d3,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Düna-Zeitung,https://www.yacpdb.org/#683273
+yacpdb-207543,5K2/5B2/5k2/5p2/4pPp1/4RQR1/5P2/5r2 w - - 0 1,e3e1,e3e1,2,"Dawson, Thomas Rayner",val,1916,Eskilstuna-Kuriren,https://www.yacpdb.org/#207543
+yacpdb-52280,8/1K2p3/1p5B/5Q2/3k4/pB1p4/4p3/4b3 w - - 0 1,f5e6,f5e6,3,"Réti, Richard",train,1909,Neuigkeits-Welt-Blatt,https://www.yacpdb.org/#52280
+yacpdb-120736,8/8/8/1p4RQ/2k2N2/p2p4/N1b2r2/K3n1B1 w - - 0 1,g5g4,g5g4,2,"Куббель, Карл Артур Леонид Иванович",train,1908,La Stratégie,https://www.yacpdb.org/#120736
+yacpdb-429829,8/2p5/7P/2P2kP1/1Q6/1P2B2K/2P3P1/8 w - - 0 1,b4b8,b4b8,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Шахматный листок,https://www.yacpdb.org/#429829
+yacpdb-126168,8/1pn5/8/k7/2Q4B/P7/1P3K2/8 w - - 0 1,h4d8,h4d8,3,"Куббель, Карл Артур Леонид Иванович",train,1911,"Schachprobleme. Weiß: Dame und ein Läufer
+",https://www.yacpdb.org/#126168
+yacpdb-430089,n2N4/p7/k7/3N4/p2P4/n1Q1b3/1P2R3/K4B2 w - - 0 1,b2b4,b2b4,2,"Куббель, Карл Артур Леонид Иванович",train,1923,Шахматы,https://www.yacpdb.org/#430089
+yacpdb-684833,3N4/K7/4N3/1k6/8/1PP5/8/8 w - - 0 1,a7b7,a7b7,3,"Dawson, Thomas Rayner",val,1915,Gazette Times,https://www.yacpdb.org/#684833
+yacpdb-181998,5k2/3P1P1P/8/K1p2Q2/b7/8/p7/3r1R1r w - - 0 1,f1g1,f1g1,3,"Куббель, Карл Артур Леонид Иванович",train,1926,Nowa Praga,https://www.yacpdb.org/#181998
+yacpdb-92870,8/Q2p4/P1pPp3/2PkP3/3p4/3P2p1/5RP1/5K2 w - - 0 1,a7a8,a7a8,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Národní politika,https://www.yacpdb.org/#92870
+yacpdb-122304,3r3q/p3p2p/2P5/1p1pNP2/1B1k1p2/1P5p/P1BPQp1r/5Kn1 w - - 0 1,c6c7,c6c7,3,"Куббель, Карл Артур Леонид Иванович",train,1916,De Maasbode,https://www.yacpdb.org/#122304
+yacpdb-264244,8/8/4NR2/7k/8/7K/2p3P1/2Q5 w - - 0 1,c1d2,c1d2,3,"Dawson, Thomas Rayner",val,1917,The Pittsburgh Gazette Times,https://www.yacpdb.org/#264244
+yacpdb-126056,8/1P6/8/Bk1B4/8/1P1K4/1P6/8 w - - 0 1,b3b4,b3b4,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Bohemia,https://www.yacpdb.org/#126056
+yacpdb-36166,4K3/8/8/6n1/1NQ1B3/8/N2p1pP1/3kr2R w - - 0 1,c4e6,c4e6,2,"Куббель, Карл Артур Леонид Иванович",train,1913,Magyar Sakkvilág,https://www.yacpdb.org/#36166
+yacpdb-244946,1BN5/2P3K1/4P3/2rpk3/3Np3/4P3/8/8 w - - 0 1,c8d6,c8d6,2,"Куббель, Карл Артур Леонид Иванович",train,1909,Rigaer Tageblatt,https://www.yacpdb.org/#244946
+yacpdb-519148,8/pp1N4/rr2B3/4R2p/pk3KpP/N2P2P1/2pP4/n1B5 w - - 0 1,e5d5,e5d5,2,"Dawson, Thomas Rayner",val,1914,The Problem,https://www.yacpdb.org/#519148
+yacpdb-266719,8/8/pN6/pkPK4/1p6/8/PP6/8 w - - 0 1,b6a4,b6a4,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Unknown,https://www.yacpdb.org/#266719
+yacpdb-663270,4K3/8/4Q3/4p3/1p2k2p/1P2r2P/2PP1PP1/4q3 w - - 0 1,d2d4,d2d4,2,"Dawson, Thomas Rayner",val,1929,The Chess Amateur,https://www.yacpdb.org/#663270
+yacpdb-218303,6K1/4B3/1N6/4kp2/4p3/8/4R2P/4NQ2 w - - 0 1,f1h3,f1h3,2,"Dawson, Thomas Rayner",val,1909,The Chess Amateur,https://www.yacpdb.org/#218303
+yacpdb-301745,8/7K/6R1/5N2/4k3/3N4/2R5/1B6 w - - 0 1,c2e2,c2e2,2,"Dawson, Thomas Rayner",val,1901,British Chess Magazine,https://www.yacpdb.org/#301745
+yacpdb-187116,4R3/3p4/1B1k2K1/3P4/2Pp4/3P4/8/8 w - - 0 1,e8d8,e8d8,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Právo lidu,https://www.yacpdb.org/#187116
+yacpdb-636571,8/6B1/5p2/2p5/2P5/5R2/1k1pK3/3B4 w - - 0 1,f3f6,f3f6,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Речь (Санкт-Петербург),https://www.yacpdb.org/#636571
+yacpdb-53522,4NK2/2p3Br/1r1pR1P1/1p1B1k1p/4p1pP/b1R3P1/3P1P1N/1q6 w - - 0 1,f8f7,f8f7,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Задачи и этюды,https://www.yacpdb.org/#53522
+yacpdb-588485,4b2K/4P3/4B1kp/7N/8/4B2P/6N1/8 w - - 0 1,e3f2,e3f2,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Schweizerische Schachzeitung,https://www.yacpdb.org/#588485
+yacpdb-167790,8/4B3/5N2/4k3/1p1N4/pP3bP1/K1P2P2/Q7 w - - 0 1,a1g1,a1g1,2,"Куббель, Карл Артур Леонид Иванович",train,1910,Современное слово (Санкт-Петербург),https://www.yacpdb.org/#167790
+yacpdb-53525,1br2n2/6Qp/p5pK/2P3P1/1p1P1p2/3NP3/R2P2R1/3k4 w - - 0 1,g7c7,g7c7,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Dresdner Volkszeitung,https://www.yacpdb.org/#53525
+yacpdb-102698,8/3Q4/1N6/rp2k1P1/4p3/2b1n1PK/5P2/1R3n2 w - - 0 1,b1e1,b1e1,3,"Куббель, Карл Артур Леонид Иванович",train,1916,Stockholms Schacksällskap,https://www.yacpdb.org/#102698
+yacpdb-92812,8/3ppp2/3pkp2/8/4K3/2p3p1/8/4Q3 w - - 0 1,e1e3,e1e3,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Речь (Санкт-Петербург),https://www.yacpdb.org/#92812
+yacpdb-183124,3n4/3p4/2nB4/1K5Q/4k2P/1N2p3/8/3N4 w - - 0 1,d6g3,d6g3,3,"Куббель, Карл Артур Леонид Иванович",train,1905,Rigaer Tageblatt,https://www.yacpdb.org/#183124
+yacpdb-114729,8/Q7/8/3B1N2/P2p4/3P2P1/1pkB2p1/bN4K1 w - - 0 1,a7h7,a7h7,3,"Куббель, Карл Артур Леонид Иванович",train,1923,Шахматный листок,https://www.yacpdb.org/#114729
+yacpdb-607394,1qR5/2b5/6p1/1p6/1N1k1B1Q/1p2NP2/1P2P3/2K5 w - - 0 1,e3c4,e3c4,2,"Куббель, Карл Артур Леонид Иванович",train,1910,Deutscher Schachbund,https://www.yacpdb.org/#607394
+yacpdb-667643,5B2/8/p1pp4/P1P5/2k5/8/1Q2K3/8 w - - 0 1,f8d6,f8d6,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Národní politika,https://www.yacpdb.org/#667643
+yacpdb-244944,8/6p1/3B4/3p1P2/1P1k4/1n4N1/1N3P2/Q2K4 w - - 0 1,d6f8,d6f8,2,"Куббель, Карл Артур Леонид Иванович",train,1911,Právo lidu,https://www.yacpdb.org/#244944
+yacpdb-183466,1K2Q3/B2N2pn/3p4/1b1kN3/1p4p1/1p6/1P6/7n w - - 0 1,e5d3,e5d3,3,"Куббель, Карл Артур Леонид Иванович",train,1924,Шахматный листок,https://www.yacpdb.org/#183466
+yacpdb-211836,8/8/3p4/R1N5/B1p5/k1P5/3p4/2bK4 w - - 0 1,d1c2,d1c2,3,"Троицкий, Алексей Алексеевич",train,1893,Шахматный журнал,https://www.yacpdb.org/#211836
+yacpdb-60384,4n2K/5p2/p1B5/4pQn1/7p/1q3pb1/2P2B1p/R1Nk1N2 w - - 0 1,c6a4,c6a4,3,"Куббель, Карл Артур Леонид Иванович",train,1927,Trollhättans Schacksällskap,https://www.yacpdb.org/#60384
+yacpdb-87211,8/8/6K1/3p1p2/2Pp4/Bp1N4/1RbN4/k7 w - - 0 1,d3b4,d3b4,3,"Dawson, Thomas Rayner",val,1930,The Problemist,https://www.yacpdb.org/#87211
+yacpdb-183960,2b5/4p2p/2p1Q3/2K5/1p2B2P/2p1kNpP/1b6/5R2 w - - 0 1,f3e5,f3e5,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Deutsche Schachzeitung,https://www.yacpdb.org/#183960
+yacpdb-126350,8/1p6/3N4/8/k7/2Q2p2/4KP2/8 w - - 0 1,e2d3,e2d3,3,"Dawson, Thomas Rayner",val,1912,The Chess Amateur,https://www.yacpdb.org/#126350
+yacpdb-92866,1K6/pp2p3/r4N1P/3Pk2P/bp2N3/P4Q2/3P4/8 w - - 0 1,e4d6,e4d6,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Düna-Zeitung,https://www.yacpdb.org/#92866
+yacpdb-607796,8/1Nn1pb2/6p1/1ppk4/4R3/2B5/6K1/5Q2 w - - 0 1,e4e6,e4e6,3,"Réti, Richard",train,1914,Münchner Neueste Nachrichten,https://www.yacpdb.org/#607796
+yacpdb-199517,8/1K6/1p6/2N1N1P1/3k2r1/2r5/B2P3b/1Q6 w - - 0 1,b1g6,b1g6,2,"Dawson, Thomas Rayner",val,1908,The Chess Amateur,https://www.yacpdb.org/#199517
+yacpdb-171316,1K2N2N/4Q1pr/3BP3/5k1P/6p1/6p1/6B1/8 w - - 0 1,e7d8,e7d8,2,"Куббель, Карл Артур Леонид Иванович",train,1914,Новое время (Санкт-Петербург),https://www.yacpdb.org/#171316
+yacpdb-575240,b2b2B1/B1nN2PP/1r1Q3K/qp1n2p1/3k1pp1/8/1PPp4/3RR1N1 w - - 0 1,d6g6,d6g6,2,"Куббель, Карл Артур Леонид Иванович",train,1930,Zürcher Illustrierte,https://www.yacpdb.org/#575240
+yacpdb-201389,8/8/1Q6/8/8/4K3/ppN5/1k6 w - - 0 1,c2a1,c2a1,3,"Алехин, Александр Александрович",train,1925,Berner Tagblatt,https://www.yacpdb.org/#201389
+yacpdb-92817,2K2bNk/5Q2/5n1r/7N/8/8/8/8 w - - 0 1,g8e7,g8e7,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Časopis českých šachistů,https://www.yacpdb.org/#92817
+yacpdb-607174,1K4n1/1p6/1p3p2/2kp3r/Pp1R1B2/p3Q3/1bP2P2/7n w - - 0 1,e3e6,e3e6,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Münchner Neueste Nachrichten,https://www.yacpdb.org/#607174
+yacpdb-544578,5N2/1P1Pp3/3bP3/BRN1k1Pb/1r2P2K/2P5/3Q3P/7r w - - 0 1,d2g2,d2g2,2,"Куббель, Карл Артур Леонид Иванович",train,1906,Rigasche Rundschau,https://www.yacpdb.org/#544578
+yacpdb-636476,3N4/2p5/2Pp3R/1p1kp3/8/1PpN2K1/2P5/8 w - - 0 1,g3f3,g3f3,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Речь (Санкт-Петербург),https://www.yacpdb.org/#636476
+yacpdb-60339,8/3K4/1BP4P/b1Rp3N/3k1n1r/P2p1Q2/1p6/8 w - - 0 1,h5g3,h5g3,3,"Куббель, Карл Артур Леонид Иванович",train,1906,Rigaer Tageblatt,https://www.yacpdb.org/#60339
+yacpdb-320045,5n2/8/1p6/4q3/K1Pk1B1Q/5p2/2P3N1/1B6 w - - 0 1,h4f2,h4f2,3,"Réti, Richard",train,1904,Über Land und Meer,https://www.yacpdb.org/#320045
+yacpdb-114694,4Q3/4b2r/4k3/K3p2P/2R5/3p3R/4Pr2/8 w - - 0 1,h3f3,h3f3,3,"Куббель, Карл Артур Леонид Иванович",train,1926,64. Шахматы и шашки в рабочем клубе,https://www.yacpdb.org/#114694
+yacpdb-518960,8/1p3r2/1P6/3ppP2/8/4P3/1KPPp2N/2Qbk1B1 w - - 0 1,d2d4,d2d4,3,"Куббель, Карл Артур Леонид Иванович",train,1910,St. Petersburg,https://www.yacpdb.org/#518960
+yacpdb-244954,8/B7/5N2/2P3K1/3k1P2/2b5/2R1P3/2Qn4 w - - 0 1,c1a3,c1a3,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Deutsche Schachzeitung,https://www.yacpdb.org/#244954
+yacpdb-5051,5N1n/4p3/4P2p/RQq1p1k1/r2p2P1/r1p2R1K/p4N2/1b6 w - - 0 1,b5f1,b5f1,2,"Dawson, Thomas Rayner",val,1919,Good Companions,https://www.yacpdb.org/#5051
+yacpdb-238817,8/6n1/5N1Q/B2pp1p1/1r6/1P3Pk1/4P1N1/5nK1 w - - 0 1,h6h1,h6h1,2,"Dawson, Thomas Rayner",val,1921,L'Alfiere di Re,https://www.yacpdb.org/#238817
+yacpdb-409617,8/5K2/8/P1Pk1p2/2p1pPp1/Q1R1P3/1P6/5b2 w - - 0 1,a3a4,a3a4,3,"Dawson, Thomas Rayner",val,1912,Magyar Sakkujság,https://www.yacpdb.org/#409617
+yacpdb-544585,1R6/7n/p2N1nR1/k2p4/1p6/1P1K3p/6p1/8 w - - 0 1,b8b7,b8b7,3,"Куббель, Карл Артур Леонид Иванович",train,1906,Rigasche Rundschau,https://www.yacpdb.org/#544585
+yacpdb-122251,1r6/Q2B2P1/1P4P1/2kNp3/4p3/p7/P2P4/K7 w - - 0 1,d5e3,d5e3,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Neue Leipziger Zeitung,https://www.yacpdb.org/#122251
+yacpdb-92876,8/4p1R1/3pP3/3P1N1k/4nrNP/5P1p/7K/8 w - - 0 1,g4e3,g4e3,3,"Куббель, Карл Артур Леонид Иванович",train,1910,St. Petersburger Herold,https://www.yacpdb.org/#92876
+yacpdb-92766,7q/N3p2r/1QP5/1RNkB1R1/5p2/2b5/2P5/3K1B2 w - - 0 1,b6a5,b6a5,2,"Куббель, Карл Артур Леонид Иванович",train,1907,Düna-Zeitung,https://www.yacpdb.org/#92766
+yacpdb-198324,1n4K1/qp2P3/1pp4p/RN4R1/p1k1rbQr/P5p1/2P5/1N3bB1 w - - 0 1,g4f3,g4f3,2,"Dawson, Thomas Rayner",val,1921,Eskilstuna-Kuriren,https://www.yacpdb.org/#198324
+yacpdb-183737,8/3p1p2/Q2N1P2/P2pkP1p/7P/PP4p1/2P3P1/2K5 w - - 0 1,a6c8,a6c8,3,"Куббель, Карл Артур Леонид Иванович",train,1924,Шахматы,https://www.yacpdb.org/#183737
+yacpdb-104633,8/3N2p1/2p3P1/6P1/2k5/6p1/1QP2nK1/8 w - - 0 1,b2a3,b2a3,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Dresdner Anzeiger,https://www.yacpdb.org/#104633
+yacpdb-636239,3n4/Q7/p1r1pp2/4k1N1/KP1R2P1/2p2p1r/8/2b5 w - - 0 1,a7h7,a7h7,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Речь (Санкт-Петербург),https://www.yacpdb.org/#636239
+yacpdb-182911,8/8/1QB5/8/1N6/1p4p1/1K4Pp/1N5k w - - 0 1,b4a2,b4a2,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Новое время (Санкт-Петербург),https://www.yacpdb.org/#182911
+yacpdb-92783,6r1/B1p4b/2K1N3/5p2/1pR2P2/3k1N1Q/2R2pq1/5r2 w - - 0 1,a7d4,a7d4,2,"Куббель, Карл Артур Леонид Иванович",train,1928,Tijdschrift van den Nederlandsch-Indischen Schaakbond,https://www.yacpdb.org/#92783
+yacpdb-681455,5K2/p2B4/b2p3p/3k2pp/N4R2/b2pRPQP/4p3/8 w - - 0 1,e3e6,e3e6,3,"Куббель, Карл Артур Леонид Иванович",train,1925,Wiener Schach-Zeitung,https://www.yacpdb.org/#681455
+yacpdb-120218,8/8/3Q4/5p2/5r2/1B4B1/3PrPpN/1K2k1N1 w - - 0 1,d6b4,d6b4,2,"Куббель, Карл Артур Леонид Иванович",train,1911,Die Schachwelt (Berlin),https://www.yacpdb.org/#120218
+yacpdb-114705,k6K/3p2R1/NPp1P3/P6n/2rp4/Qpb5/8/8 w - - 0 1,a3b4,a3b4,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Časopis českých šachistů,https://www.yacpdb.org/#114705
+yacpdb-47869,2n5/2p3Bp/qp1P4/ppP1N3/4k3/3N4/6P1/QB5K w - - 0 1,a1a2,a1a2,3,"Куббель, Карл Артур Леонид Иванович",train,1925,Wiener Schach-Zeitung,https://www.yacpdb.org/#47869
+yacpdb-125930,8/5p1B/1B6/4k2K/8/1Q6/4P3/8 w - - 0 1,b6c5,b6c5,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Bohemia,https://www.yacpdb.org/#125930
+yacpdb-176599,5rN1/5P1p/2Q4P/5p1k/5p1P/5P2/6N1/6K1 w - - 0 1,c6e8,c6e8,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Deutsches Wochenschach,https://www.yacpdb.org/#176599
+yacpdb-636484,8/1N6/b7/p7/k1p1n3/1R2Q3/8/2K5 w - - 0 1,e3c3,e3c3,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Речь (Санкт-Петербург),https://www.yacpdb.org/#636484
+yacpdb-490104,8/4p3/8/7p/6B1/1p2P3/1KPkpRN1/8 w - - 0 1,f2f8,f2f8,2,"Dawson, Thomas Rayner",val,1912,Stratford Express,https://www.yacpdb.org/#490104
+yacpdb-667405,5n2/8/1p6/4q3/2Pk1B1Q/K4p2/2P3N1/1B6 w - - 0 1,h4h8,h4h8,2,"Réti, Richard",train,1906,Bohemia,https://www.yacpdb.org/#667405
+yacpdb-60512,K4B2/2p2pN1/1b6/3kn3/B3R2Q/3npp2/1pP5/3q4 w - - 0 1,g7h5,g7h5,3,"Куббель, Карл Артур Леонид Иванович",train,1927,Prager Presse,https://www.yacpdb.org/#60512
+yacpdb-266751,8/8/3p4/2pN4/B1kpR3/5K2/2P5/8 w - - 0 1,e4e5,e4e5,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Časopis českých šachistů,https://www.yacpdb.org/#266751
+yacpdb-187041,rnQ5/1N1p4/1rP2B2/P1Nk1PK1/1p6/8/2P1BP2/8 w - - 0 1,c5e4,c5e4,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Western Merkuri,https://www.yacpdb.org/#187041
+yacpdb-104586,1K6/6N1/3P4/3k4/PQ5b/4P3/8/5N2 w - - 0 1,f1g3,f1g3,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Deutsche Schachblätter,https://www.yacpdb.org/#104586
+yacpdb-184628,1r2k3/4P3/1P1Q2p1/1b1B4/3Kp3/3p3r/8/8 w - - 0 1,d6f6,d6f6,3,"Куббель, Карл Артур Леонид Иванович",train,1911,Vers u. Blon,https://www.yacpdb.org/#184628
+yacpdb-114695,8/8/8/knQ5/5pB1/8/1P6/2K5 w - - 0 1,g4f3,g4f3,3,"Куббель, Карл Артур Леонид Иванович",train,1911,Palkoska-Turnier,https://www.yacpdb.org/#114695
+yacpdb-663077,5R2/K3b2b/1Q6/4k1P1/6pN/3p4/B2N4/8 w - - 0 1,a2g8,a2g8,2,"Dawson, Thomas Rayner",val,1918,"Sussex Chess Congress, Solving Tourney",https://www.yacpdb.org/#663077
+yacpdb-572397,8/8/4N3/2P1b1P1/1P1p1p1P/3PkP2/4P3/4K3 w - - 0 1,h4h5,h4h5,3,"Dawson, Thomas Rayner",val,1914,Falkirk Herald,https://www.yacpdb.org/#572397
+yacpdb-92752,4b3/8/4B3/1qp1P3/4kP2/1pPppR2/2P3PP/3N3K w - - 0 1,h2h4,h2h4,3,"Куббель, Карл Артур Леонид Иванович",train,1915,Falkirk Herald,https://www.yacpdb.org/#92752
+yacpdb-429696,2k5/2P5/Pp1P4/1B3K2/1B6/5P2/4ppp1/6rb w - - 0 1,b4e1,b4e1,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Шахматный листок,https://www.yacpdb.org/#429696
+yacpdb-92825,8/8/2R5/8/8/8/1R6/2b2K1k w - - 0 1,c6g6,c6g6,3,"Куббель, Карл Артур Леонид Иванович",train,1906,St. Petersburger Herold,https://www.yacpdb.org/#92825
+yacpdb-126679,k2K4/8/1n6/2R5/8/8/8/8 w - - 0 1,d8c7,d8c7,3,"Dawson, Thomas Rayner",val,1915,The Cricket and Football Field,https://www.yacpdb.org/#126679
+yacpdb-122307,5B2/p4K2/2PQ2P1/rp1pNP2/1p1kp3/6P1/bP1N1P2/2n5 w - - 0 1,d6f6,d6f6,3,"Куббель, Карл Артур Леонид Иванович",train,1914,Новое время (Санкт-Петербург),https://www.yacpdb.org/#122307
+yacpdb-87208,q2b4/prpB1pp1/1p3P2/4p1n1/1r1kP3/1p1pN3/4P2P/1KQ4n w - - 0 1,e3d1,e3d1,3,"Dawson, Thomas Rayner",val,1929,The Problemist,https://www.yacpdb.org/#87208
+yacpdb-238787,8/1p3p2/b3p3/1p6/4p1NB/6N1/8/2K1k3 w - - 0 1,h4e7,h4e7,2,"Dawson, Thomas Rayner",val,1925,Allgemeine Zeitung (Chemnitz),https://www.yacpdb.org/#238787
+yacpdb-122243,1Q6/1N3pK1/4pPP1/NP1nR3/p2k4/6P1/1P2P3/1n6 w - - 0 1,b8c7,b8c7,3,"Куббель, Карл Артур Леонид Иванович",train,1921,Kagans Neueste Schachnachrichten,https://www.yacpdb.org/#122243
+yacpdb-667913,4Q3/3P4/2pB1p2/2N2Pp1/2p1P1P1/2P2k1P/8/3N1K2 w - - 0 1,c5b7,c5b7,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Bohemia,https://www.yacpdb.org/#667913
+yacpdb-183694,3kb2Q/5p2/ppR1pP2/b4rp1/1pBP1pP1/1P1N1P2/8/2KR4 w - - 0 1,c4b5,c4b5,3,"Куббель, Карл Артур Леонид Иванович",train,1926,Шахматный листок,https://www.yacpdb.org/#183694
+yacpdb-104490,1b4K1/8/1ppP4/8/4kBQ1/6R1/2P5/n7 w - - 0 1,g3h3,g3h3,3,"Куббель, Карл Артур Леонид Иванович",train,1916,Tidskrift för Schack,https://www.yacpdb.org/#104490
+yacpdb-92764,8/8/8/2Kn4/8/8/n2B1Q2/rB1k2r1 w - - 0 1,d2c1,d2c1,2,"Куббель, Карл Артур Леонид Иванович",train,1907,Современное слово (Санкт-Петербург),https://www.yacpdb.org/#92764
+yacpdb-266692,8/8/4K2p/3N1PkP/6p1/8/5PPP/6N1 w - - 0 1,d5f6,d5f6,3,"Куббель, Карл Артур Леонид Иванович",train,1911,Running The Gauntlet,https://www.yacpdb.org/#266692
+yacpdb-13657,8/8/8/8/K6B/1B6/3p1R2/N3k3 w - - 0 1,b3c4,b3c4,2,"Куббель, Карл Артур Леонид Иванович",train,1929,Резец,https://www.yacpdb.org/#13657
+yacpdb-217965,8/8/3B4/2N5/8/2k1N3/4R3/6K1 w - - 0 1,g1f2,g1f2,3,"Horwitz, Bernhard",train,1846,The Chess Player's Chronicle,https://www.yacpdb.org/#217965
+yacpdb-183878,1n3n2/8/p1kN1P2/B2pP1N1/3P4/2K5/4P1B1/8 w - - 0 1,e2e4,e2e4,3,"Куббель, Карл Артур Леонид Иванович",train,1914,Národní politika,https://www.yacpdb.org/#183878
+yacpdb-238805,8/3b4/1K1p1B2/R1pP4/1Nk1B1R1/3N4/PP1p4/n1bq4 w - - 0 1,a5a4,a5a4,2,"Dawson, Thomas Rayner",val,1913,The Leader,https://www.yacpdb.org/#238805
+yacpdb-183764,8/6b1/2p2N1P/2P2p1r/5p2/5Ppk/2p2pNp/Q1K2B1n w - - 0 1,f6h7,f6h7,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Deutsche Schachzeitung,https://www.yacpdb.org/#183764
+yacpdb-36178,RBNk1b2/Rn3B2/8/p2qN2K/2p5/7p/3Q4/3r4 w - - 0 1,c8e7,c8e7,2,"Куббель, Карл Артур Леонид Иванович",train,1929,The Brisbane Courier,https://www.yacpdb.org/#36178
+yacpdb-181973,8/8/8/K2B1p2/1P1p4/2PkP1P1/3P1P2/3Q4 w - - 0 1,f2f4,f2f4,3,"Куббель, Карл Артур Леонид Иванович",train,1911,Vers u. Blon,https://www.yacpdb.org/#181973
+yacpdb-177244,8/8/6p1/3pp1K1/q3k3/2Pp1N1p/3P2B1/2n2Qnb w - - 0 1,g5h4,g5h4,2,"Куббель, Карл Артур Леонид Иванович",train,1909,The Sydney Morning Herald,https://www.yacpdb.org/#177244
+yacpdb-92771,5R1b/6PB/KR2p1q1/3P1NP1/p2Bk3/4p1p1/rP5N/3Q4 w - - 0 1,b6b4,b6b4,2,"Куббель, Карл Артур Леонид Иванович",train,1909,The Sydney Morning Herald,https://www.yacpdb.org/#92771
+yacpdb-167463,5b2/6n1/2bp1p2/7p/R2N1k2/5N2/5PQ1/K7 w - - 0 1,f3h4,f3h4,2,"Lasker, Emanuel",train,1906,Lasker's Chess Magazine,https://www.yacpdb.org/#167463
+yacpdb-129032,Q1n5/b7/2p1B3/8/8/8/8/k1K5 w - - 0 1,c1c2,c1c2,2,"Dawson, Thomas Rayner",val,1927,The Pittsburgh Sun,https://www.yacpdb.org/#129032
+yacpdb-531882,8/8/3N1pK1/4brP1/3r3k/4Br1p/5P1N/6Rn w - - 0 1,e3f4,e3f4,3,"Dawson, Thomas Rayner",val,1925,Die Schwalbe,https://www.yacpdb.org/#531882
+yacpdb-13635,4R3/1KB5/2P1Np2/pN6/r3k2p/7r/3p4/5Q2 w - - 0 1,c7g3,c7g3,2,"Куббель, Карл Артур Леонид Иванович",train,1911,Magyar Sakkujság,https://www.yacpdb.org/#13635
+yacpdb-122257,b5q1/2nN1p2/pp3p2/P7/B1k1P1pp/2P5/PP2PPQ1/4K3 w - - 0 1,e4e5,e4e5,3,"Куббель, Карл Артур Леонид Иванович",train,1926,Шахматный листок,https://www.yacpdb.org/#122257
+yacpdb-419221,5K2/8/1ppkB3/1p2R3/b1p1P3/2P1p3/8/5Q2 w - - 0 1,e6c8,e6c8,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Schweizerische Schachzeitung,https://www.yacpdb.org/#419221
+yacpdb-218508,4b1N1/pR2B1p1/P1p1Q1p1/6K1/2pk4/2n1p3/1nP3P1/1N6 w - - 0 1,g8f6,g8f6,3,"Dawson, Thomas Rayner",val,1910,The Chess Amateur,https://www.yacpdb.org/#218508
+yacpdb-126375,8/5R2/5K1p/8/PP6/k7/8/1Q6 w - - 0 1,f7h7,f7h7,3,"Dawson, Thomas Rayner",val,1912,The Chess Amateur,https://www.yacpdb.org/#126375
+yacpdb-186392,r1k2K2/p1P5/P3P3/8/8/8/8/2R5 w - - 0 1,c1c6,c1c6,3,"Куббель, Карл Артур Леонид Иванович",train,1916,Новое время (Санкт-Петербург),https://www.yacpdb.org/#186392
+yacpdb-60378,4K3/3PB3/Rp1r4/4kP2/1N6/5Qpb/1n1P2p1/3rN3 w - - 0 1,a6a4,a6a4,3,"Куббель, Карл Артур Леонид Иванович",train,1926,Шахматы,https://www.yacpdb.org/#60378
+yacpdb-14236,q7/4b1n1/3p4/6P1/R2N1k2/2p2N2/5PQ1/2K5 w - - 0 1,f3h4,f3h4,2,"Lasker, Emanuel",train,1906,Lasker's Chess Magazine,https://www.yacpdb.org/#14236
+yacpdb-472466,8/1p4P1/p7/k3p3/3p4/K3p1P1/1R5Q/5b2 w - - 0 1,h2h1,h2h1,3,"Lasker, Emanuel",train,1919,Deutsche Schachzeitung,https://www.yacpdb.org/#472466
+yacpdb-122225,2rb4/1pn1p3/pP6/Pk2np2/1B6/PB2P3/2P5/1K5Q w - - 0 1,h1d1,h1d1,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Neue Leipziger Zeitung,https://www.yacpdb.org/#122225
+yacpdb-125871,7k/4N2N/6Kp/7n/8/8/8/8 w - - 0 1,h7f8,h7f8,3,"Куббель, Карл Артур Леонид Иванович",train,1908,St. Petersburger Herold,https://www.yacpdb.org/#125871
+yacpdb-114727,r1n5/p2K2n1/1p1p4/5kPp/2pP1N2/3N2R1/4Q3/6b1 w - - 0 1,e2c2,e2c2,3,"Куббель, Карл Артур Леонид Иванович",train,1927,Шахматы,https://www.yacpdb.org/#114727
+yacpdb-120064,8/kP6/5R2/4n3/KN6/8/7B/8 w - - 0 1,f6f7,f6f7,2,"Куббель, Карл Артур Леонид Иванович",train,1911,Голос Москвы,https://www.yacpdb.org/#120064
+yacpdb-120654,n7/3BK3/2pQ1p2/5Pb1/3BkNN1/3p4/3p2P1/4q3 w - - 0 1,d6b4,d6b4,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Bohemia,https://www.yacpdb.org/#120654
+yacpdb-52185,N7/p7/3KB3/kbR5/p7/P7/8/8 w - - 0 1,c5e5,c5e5,3,"Куббель, Карл Артур Леонид Иванович",train,1915,Новое время (Санкт-Петербург),https://www.yacpdb.org/#52185
+yacpdb-266758,5B2/6P1/4pp2/1p2P3/1P2Bp2/kP3R2/8/1K6 w - - 0 1,g7g8n,g7g8n,3,"Куббель, Карл Артур Леонид Иванович",train,1905,St. Petersburger Herold,https://www.yacpdb.org/#266758
+yacpdb-117474,8/2Q5/3pp1n1/3N1p2/3k1p2/1PN5/1P6/5K2 w - - 0 1,c3e4,c3e4,3,"Réti, Richard",train,1910,Časopis českých šachistů,https://www.yacpdb.org/#117474
+yacpdb-122258,8/4P2p/7k/K6P/p1Bp3Q/r5p1/8/1b4b1 w - - 0 1,c4d3,c4d3,3,"Куббель, Карл Артур Леонид Иванович",train,1926,Národní politika,https://www.yacpdb.org/#122258
+yacpdb-266727,K2N4/b1p5/2B2p2/1Rp2P2/2k5/p1P5/p7/B3N3 w - - 0 1,b5b8,b5b8,3,"Куббель, Карл Артур Леонид Иванович",train,1917,Нива,https://www.yacpdb.org/#266727
+yacpdb-205330,4KB2/1p6/4Rp2/p1Pk1P2/P2p1P2/3B4/8/8 w - - 0 1,e6a6,e6a6,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Deutsches Wochenschach,https://www.yacpdb.org/#205330
+yacpdb-179681,rr1N3n/k4p1P/1q3Q1K/1P6/8/8/5B2/8 w - - 0 1,f2c5,f2c5,2,"Куббель, Карл Артур Леонид Иванович",train,1905,Schweizerische Schachzeitung,https://www.yacpdb.org/#179681
+yacpdb-41151,K3Nk2/PP2p3/4Q3/8/8/8/8/8 w - - 0 1,b7b8n,b7b8n,2,"Dawson, Thomas Rayner",val,1920,The Chess Amateur,https://www.yacpdb.org/#41151
+yacpdb-183594,8/5B2/2P4p/4PR2/1p1N1prb/1P3Pp1/kB4P1/2K5 w - - 0 1,f5g5,f5g5,3,"Куббель, Карл Артур Леонид Иванович",train,1911,Deutsche Schachzeitung,https://www.yacpdb.org/#183594
+yacpdb-181910,8/7P/2kP1p1r/K2N2p1/1Q3P2/4P2b/7n/8 w - - 0 1,d6d7,d6d7,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Rigaer Tageblatt,https://www.yacpdb.org/#181910
+yacpdb-197981,8/5p2/5Q2/1p1k2p1/1P1p2P1/P4K2/1N2P3/8 w - - 0 1,b2d1,b2d1,2,"Dawson, Thomas Rayner",val,1914,Deutsches Wochenschach,https://www.yacpdb.org/#197981
+yacpdb-92774,2N5/1r1p1B1K/2PPP3/r2k1NQ1/2p5/1nP2p2/8/8 w - - 0 1,f7g6,f7g6,2,"Куббель, Карл Артур Леонид Иванович",train,1924,Leipziger Tageblatt und Anzeiger,https://www.yacpdb.org/#92774
+yacpdb-49402,6n1/2K1p2Q/4k3/8/8/2B5/8/7B w - - 0 1,c3h8,c3h8,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Deutsches Wochenschach,https://www.yacpdb.org/#49402
+yacpdb-122246,8/8/2p5/1N2Q3/k7/8/2P5/1K6 w - - 0 1,e5c5,e5c5,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Svenska Dagbladet,https://www.yacpdb.org/#122246
+yacpdb-266734,6n1/3qpQ2/2r5/Br3pN1/5R1b/3k1N2/3P4/2nK4 w - - 0 1,a5b6,a5b6,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Hamburger Volkszeitung,https://www.yacpdb.org/#266734
+yacpdb-87212,R3Nr2/2Bk2b1/3P2N1/3P1r2/7b/8/5Q2/4K3 w - - 0 1,e8f6,e8f6,2,"Dawson, Thomas Rayner",val,1927,Tijdschrift van den Nederlandschen Schaakbond,https://www.yacpdb.org/#87212
+yacpdb-544576,7B/3B4/3p3K/3k2P1/2p1N3/2P1R3/8/8 w - - 0 1,h8e5,h8e5,3,"Куббель, Карл Артур Леонид Иванович",train,1906,Rigasche Rundschau,https://www.yacpdb.org/#544576
+yacpdb-92820,8/2N1R3/8/2P1Ppp1/2p1kb2/7P/1Q2PP2/K4n2 w - - 0 1,b2b6,b2b6,3,"Куббель, Карл Артур Леонид Иванович",train,1928,British Chess Problem Society,https://www.yacpdb.org/#92820
+yacpdb-187938,1r2n2q/8/8/2p4p/1p6/3Q3K/pPP5/k1B5 w - - 0 1,d3d1,d3d1,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Речь (Санкт-Петербург),https://www.yacpdb.org/#187938
+yacpdb-120663,b7/3K4/2p5/3pN1p1/3k4/1PR1RP2/7Q/1nn5 w - - 0 1,e5d3,e5d3,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Новое время (Санкт-Петербург),https://www.yacpdb.org/#120663
+yacpdb-244956,3KB3/8/1Q6/pP1p4/k7/ppP5/r3n3/8 w - - 0 1,b6g1,b6g1,2,"Куббель, Карл Артур Леонид Иванович",train,1911,Časopis českých šachistů,https://www.yacpdb.org/#244956
+yacpdb-41193,8/2K5/8/k1Nb4/B2N4/2P5/8/8 w - - 0 1,a4b5,a4b5,2,"Dawson, Thomas Rayner",val,1920,The Chess Amateur,https://www.yacpdb.org/#41193
+yacpdb-177883,2b3K1/1r1k1P2/1p3BQ1/1N6/1N6/6p1/q7/8 w - - 0 1,g8g7,g8g7,2,"Куббель, Карл Артур Леонид Иванович",train,1915,Шахматный вестник,https://www.yacpdb.org/#177883
+yacpdb-92789,2K2b2/1pN5/3pQ1p1/R2Pp3/1q1k3r/R1N2r2/1B3Pn1/5B2 w - - 0 1,e6f5,e6f5,2,"Куббель, Карл Артур Леонид Иванович",train,1928,Aachener Anzeiger,https://www.yacpdb.org/#92789
+yacpdb-114702,1K3b2/4p1n1/3kp1n1/1Q6/8/1bP1NPP1/8/8 w - - 0 1,c3c4,c3c4,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Časopis českých šachistů,https://www.yacpdb.org/#114702
+yacpdb-185630,4K3/3pp3/4p3/3P4/3Nk2P/1P2B3/4QP2/8 w - - 0 1,d4c6,d4c6,3,"Куббель, Карл Артур Леонид Иванович",train,1913,Шахматный вестник,https://www.yacpdb.org/#185630
+yacpdb-621920,8/8/2B3pr/6p1/6P1/4p1Q1/4P1PN/3K2kN w - - 0 1,h2f1,h2f1,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Современное слово (Санкт-Петербург),https://www.yacpdb.org/#621920
+yacpdb-587920,4nN2/K1p1P3/2k5/6Q1/1b1P4/3R4/4n3/8 w - - 0 1,a7a6,a7a6,3,"Куббель, Карл Артур Леонид Иванович",train,1906,Schweizerische Schachzeitung,https://www.yacpdb.org/#587920
+yacpdb-92868,n4Q1b/1p1B4/4N3/1P1kp3/1p2R3/5pPr/3P3P/2n2K2 w - - 0 1,f8c5,f8c5,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Deutsche Schachzeitung,https://www.yacpdb.org/#92868
+yacpdb-127712,2n5/6R1/4K3/8/3R4/7k/8/8 w - - 0 1,d4d8,d4d8,2,"Dawson, Thomas Rayner",val,1924,The Chess Amateur,https://www.yacpdb.org/#127712
+yacpdb-461542,1R2Qb2/rqN4K/P7/8/1k1B4/pN1P4/P4n2/1n6 w - - 0 1,d4g7,d4g7,2,"Куббель, Карл Артур Леонид Иванович",train,1910,Fränkisches Volksblatt,https://www.yacpdb.org/#461542
+yacpdb-553894,8/1K2p3/1P2p3/3kPb2/2pB1Q2/2p1PP2/2P5/8 w - - 0 1,f4h4,f4h4,3,"Куббель, Карл Артур Леонид Иванович",train,1911,"Schachprobleme. Weiß: Dame und ein Läufer
+",https://www.yacpdb.org/#553894
+yacpdb-183703,8/5p2/2N2p2/1p6/1P2p3/4k3/2p4P/2K2Q2 w - - 0 1,f1g2,f1g2,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Národní osvobození,https://www.yacpdb.org/#183703
+yacpdb-409502,4n1r1/1PbB2n1/1p1B1p2/5P2/3pk1p1/1Q1N4/KN3P1r/8 w - - 0 1,b7b8n,b7b8n,3,"Куббель, Карл Артур Леонид Иванович",train,1912,Magyar Sakkujság,https://www.yacpdb.org/#409502
+yacpdb-186242,nQ6/pn3K2/5p1p/1pNk4/4N1R1/3p4/qB1p2B1/4b2r w - - 0 1,f7e8,f7e8,3,"Куббель, Карл Артур Леонид Иванович",train,1926,Календарь шахматиста на 1926 год,https://www.yacpdb.org/#186242
+yacpdb-120969,8/3N4/8/k7/p7/2P2Q2/3K4/8 w - - 0 1,c3c4,c3c4,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Basler Nachrichten,https://www.yacpdb.org/#120969
+yacpdb-92760,8/B3p3/4p3/1PrkP3/pQ3pN1/3P4/N2prq2/1Kb5 w - - 0 1,b4a5,b4a5,2,"Куббель, Карл Артур Леонид Иванович",train,1910,Fränkisches Volksblatt,https://www.yacpdb.org/#92760
+yacpdb-92739,n7/2pp2N1/5B2/pP1kP2p/Np3RpP/5n2/4P1B1/3K4 w - - 0 1,g2f1,g2f1,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Deutsche Schachzeitung,https://www.yacpdb.org/#92739
+yacpdb-36172,3KR3/2PpN3/3R2PN/3Pk1b1/nQ6/8/5rB1/3b4 w - - 0 1,d6f6,d6f6,2,"Куббель, Карл Артур Леонид Иванович",train,1928,Задачи и этюды,https://www.yacpdb.org/#36172
+yacpdb-104482,K2Q4/1p6/1P2p3/4k3/4P1RP/3b4/1P4P1/8 w - - 0 1,a8b8,a8b8,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Časopis českých šachistů,https://www.yacpdb.org/#104482
+yacpdb-122302,5B2/5p2/8/1P6/P2kNnP1/K2P2Q1/3P4/8 w - - 0 1,e4f6,e4f6,3,"Куббель, Карл Артур Леонид Иванович",train,1914,Новое время (Санкт-Петербург),https://www.yacpdb.org/#122302
+yacpdb-114723,K4N2/5p2/R2P4/2pk2p1/5pP1/2PP1p2/2pQ4/7b w - - 0 1,d2f2,d2f2,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Op de Hoogte,https://www.yacpdb.org/#114723
+yacpdb-122305,n3Q3/1p2p1pr/1p6/pP3nP1/3k3p/3PRp2/N1p2B1K/2rb4 w - - 0 1,e8g6,e8g6,3,"Куббель, Карл Артур Леонид Иванович",train,1924,Indonesisches Turnier,https://www.yacpdb.org/#122305
+yacpdb-586788,8/4K3/1p2p1P1/br2P1kb/1pQ2R1N/5p1R/5P2/8 w - - 0 1,c4c1,c4c1,2,"Dawson, Thomas Rayner",val,1913,The Illustrated London News,https://www.yacpdb.org/#586788
+yacpdb-181616,8/1p4P1/p7/k3p3/3p4/KR2p1P1/7Q/5b2 w - - 0 1,h2h1,h2h1,3,"Lasker, Emanuel",train,1912,Sport und Neuburger Wochenschach,https://www.yacpdb.org/#181616
+yacpdb-186470,5Knn/P5p1/6p1/4k1B1/r1p3Bp/p4P2/7P/3Q4 w - - 0 1,g5d2,g5d2,3,"Куббель, Карл Артур Леонид Иванович",train,1922,Шахматный листок,https://www.yacpdb.org/#186470
+yacpdb-266705,4B3/p2NQ2K/3N3n/3kpp2/n2p4/3p1P2/1Pb5/3r4 w - - 0 1,d6e4,d6e4,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Tägliche Rundschau,https://www.yacpdb.org/#266705
+yacpdb-92788,1b6/8/1R2pN2/1P2kpP1/1N3p1r/1KP4r/Q3p1p1/B4b1q w - - 0 1,a2a6,a2a6,2,"Куббель, Карл Артур Леонид Иванович",train,1929,Skakbladet,https://www.yacpdb.org/#92788
+yacpdb-202987,1k2r3/2pp4/1N6/8/7Q/8/8/1R4K1 w - - 0 1,b6d5,b6d5,3,"Horwitz, Bernhard",train,1851,The Illustrated London News,https://www.yacpdb.org/#202987
+yacpdb-183658,7r/1p1PNN2/5n2/2p5/Pp1k4/1p2p2p/1P2Q1P1/2K5 w - - 0 1,e7g6,e7g6,3,"Куббель, Карл Артур Леонид Иванович",train,1909,La Stratégie,https://www.yacpdb.org/#183658
+yacpdb-169700,K2N4/1Pppp3/3k2N1/R2b4/8/p6B/q7/3Qn3 w - - 0 1,d1a4,d1a4,2,"Куббель, Карл Артур Леонид Иванович",train,1928,Резец,https://www.yacpdb.org/#169700
+yacpdb-36174,1B6/K7/Q3pNR1/2pp1k1P/5r1p/5r2/2P1N3/1Bb2R2 w - - 0 1,f6e8,f6e8,2,"Куббель, Карл Артур Леонид Иванович",train,1928,Задачи и этюды,https://www.yacpdb.org/#36174
+yacpdb-588145,B7/6RK/7R/2b1Nk2/8/1n1N4/8/8 w - - 0 1,e5g6,e5g6,2,"Куббель, Карл Артур Леонид Иванович",train,1907,Schweizerische Schachzeitung,https://www.yacpdb.org/#588145
+yacpdb-417839,8/8/Q4N2/5k2/1p3P2/4P3/6P1/1K6 w - - 0 1,f6g4,f6g4,3,"Dawson, Thomas Rayner",val,1922,Magyar Sakkvilág,https://www.yacpdb.org/#417839
+yacpdb-587924,1R6/2K5/p3p3/k2p4/8/8/1NP5/8 w - - 0 1,c2c3,c2c3,3,"Куббель, Карл Артур Леонид Иванович",train,1906,Schweizerische Schachzeitung,https://www.yacpdb.org/#587924
+yacpdb-636395,n7/7p/1pK1BP2/2p1B2P/2N1k1pb/rP5r/2P1pPP1/8 w - - 0 1,f2f4,f2f4,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Речь (Санкт-Петербург),https://www.yacpdb.org/#636395
+yacpdb-36165,1R2qkNb/3P2nP/8/4N2B/8/8/3K4/8 w - - 0 1,d7d8n,d7d8n,2,"Куббель, Карл Артур Леонид Иванович",train,1909,Нива,https://www.yacpdb.org/#36165
+yacpdb-186409,1B3K2/Q2B1P2/p1P5/3k2p1/P3p2b/N1p1p2r/P2P4/5bn1 w - - 0 1,f8e8,f8e8,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Magyar Sakkvilág,https://www.yacpdb.org/#186409
+yacpdb-580216,7b/3p2Np/5B1k/6RP/7n/4P2P/5PP1/K7 w - - 0 1,g2g4,g2g4,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Schweizerische Schachzeitung,https://www.yacpdb.org/#580216
+yacpdb-92826,8/8/1p6/8/1Pp5/R7/P1K5/k7 w - - 0 1,a3a6,a3a6,3,"Куббель, Карл Артур Леонид Иванович",train,1905,St. Petersburger Zeitung,https://www.yacpdb.org/#92826
+yacpdb-123621,3K4/8/8/7Q/3k4/1PN2P2/8/8 w - - 0 1,c3d1,c3d1,3,"Horwitz, Bernhard",train,1850,The Chess Player's Chronicle,https://www.yacpdb.org/#123621
+yacpdb-172872,8/8/R4B2/1n1P4/3R4/2kP4/B7/3K4 w - - 0 1,a6b6,a6b6,2,"Куббель, Карл Артур Леонид Иванович",train,1925,Красная газета,https://www.yacpdb.org/#172872
+yacpdb-92753,8/2RB1p2/3N1K2/1pPk1pp1/3p4/3R2B1/n2P2n1/3q4 w - - 0 1,g3e5,g3e5,3,"Куббель, Карл Артур Леонид Иванович",train,1923,Národní politika,https://www.yacpdb.org/#92753
+yacpdb-441092,n7/2pK4/ppP5/1P1kPp2/pBNP1p2/N2R1P2/8/8 w - - 0 1,d3d1,d3d1,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Deutsches Wochenschach,https://www.yacpdb.org/#441092
+yacpdb-617596,b6r/4Q2P/4Bp1k/7P/7K/8/1b6/8 w - - 0 1,e6g8,e6g8,2,"Куббель, Карл Артур Леонид Иванович",train,1907,Deutsches Wochenschach,https://www.yacpdb.org/#617596
+yacpdb-127274,k7/8/2NN4/8/8/8/1K5n/5n1R w - - 0 1,b2c3,b2c3,2,"Dawson, Thomas Rayner",val,1922,The Pittsburgh Sun,https://www.yacpdb.org/#127274
+yacpdb-129024,R5B1/5n2/8/8/8/8/PPK5/k7 w - - 0 1,a8f8,a8f8,2,"Dawson, Thomas Rayner",val,1927,The Pittsburgh Sun,https://www.yacpdb.org/#129024
+yacpdb-114701,2Q5/1p4pp/rp6/4k1B1/pK6/8/5pp1/3R3n w - - 0 1,d1d7,d1d7,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Časopis českých šachistů,https://www.yacpdb.org/#114701
+yacpdb-216231,2Q5/4p3/1pn1P3/1p6/1N2P3/3b1R2/1PRN2K1/k7 w - - 0 1,c8h8,c8h8,2,"Dawson, Thomas Rayner",val,1912,Reading Observer,https://www.yacpdb.org/#216231
+yacpdb-122282,8/2p1p1p1/B1P1P3/pR2B2Q/2kP1r2/5P1b/3PP1p1/6K1 w - - 0 1,h5f7,h5f7,3,"Куббель, Карл Артур Леонид Иванович",train,1926,64. Шахматы и шашки в рабочем клубе,https://www.yacpdb.org/#122282
+yacpdb-5055,8/8/2p5/K1k1P3/p3P3/3PP3/PP1PP3/8 w - - 0 1,d3d4,d3d4,2,"Dawson, Thomas Rayner",val,1922,The Chess Amateur,https://www.yacpdb.org/#5055
+yacpdb-343759,k7/P1R1K3/4P3/8/p3p3/1p1pPp1p/1R6/8 w - - 0 1,b2h2,b2h2,3,"Dawson, Thomas Rayner",val,1912,British Chess Magazine,https://www.yacpdb.org/#343759
+yacpdb-244958,7r/p5N1/K6p/4p3/7k/7p/5P1N/2Q1Bn2 w - - 0 1,c1d2,c1d2,2,"Куббель, Карл Артур Леонид Иванович",train,1906,Deutsche Schachzeitung,https://www.yacpdb.org/#244958
+yacpdb-53521,1K6/1n3p2/p1QP3N/p3kPB1/3p3P/1N4bP/2PPP1r1/3q4 w - - 0 1,h4h5,h4h5,3,"Куббель, Карл Артур Леонид Иванович",train,1927,Nová Praha,https://www.yacpdb.org/#53521
+yacpdb-266759,r7/2PPNkB1/3P3P/5B2/8/P7/8/1K6 w - - 0 1,e7c8,e7c8,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Schachzeitung,https://www.yacpdb.org/#266759
+yacpdb-266741,2B5/2P4p/6kP/8/8/b1p1Q1P1/2K5/8 w - - 0 1,e3e5,e3e5,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Národní politika,https://www.yacpdb.org/#266741
+yacpdb-114707,8/3b1p2/5p1K/8/3pk3/n2N4/3PB1P1/2Q5 w - - 0 1,c1c7,c1c7,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Časopis českých šachistů,https://www.yacpdb.org/#114707
+yacpdb-213969,8/8/1PNK4/2p5/P1k5/b1N2R2/2P1p3/8 w - - 0 1,c3b1,c3b1,2,"Dawson, Thomas Rayner",val,1911,Reading Observer,https://www.yacpdb.org/#213969
+yacpdb-87206,8/8/2KN4/4p3/3kP3/3p4/1P1B4/8 w - - 0 1,c6c7,c6c7,3,"Dawson, Thomas Rayner",val,1920,Eskilstuna-Kuriren,https://www.yacpdb.org/#87206
+yacpdb-184604,4n3/5N1B/5p2/5PR1/4PN2/3K1kB1/5P2/8 w - - 0 1,g5g8,g5g8,3,"Куббель, Карл Артур Леонид Иванович",train,1915,Новое время (Санкт-Петербург),https://www.yacpdb.org/#184604
+yacpdb-53523,4k3/4P3/3P1P2/8/4p3/4K3/8/4Q3 w - - 0 1,e1a5,e1a5,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Svenska Dagbladet,https://www.yacpdb.org/#53523
+yacpdb-92772,3R3r/b4p2/r7/3P1p2/2N1kp1Q/p1P5/2K3P1/8 w - - 0 1,c4b6,c4b6,2,"Куббель, Карл Артур Леонид Иванович",train,1909,Illustrirtes Familien-Journal,https://www.yacpdb.org/#92772
+yacpdb-39402,7n/p4p2/R4Pp1/3pk1K1/3p1N1N/4qP1p/7P/4Q3 w - - 0 1,g5h6,g5h6,2,"Куббель, Карл Артур Леонид Иванович",train,1908,St. Petersburger Herold,https://www.yacpdb.org/#39402
+yacpdb-266743,8/n1pN4/K7/p3Q1p1/1kp2B2/1pR5/8/rrn5 w - - 0 1,d7b6,d7b6,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Deutsche Schachzeitung,https://www.yacpdb.org/#266743
+yacpdb-539767,8/p1p5/2Q5/P4pkP/p2P3b/P4Bp1/1P1N2K1/8 w - - 0 1,d2b3,d2b3,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Задачи и этюды,https://www.yacpdb.org/#539767
+yacpdb-586769,7k/1P1R4/1rP5/b4P2/1pP3pr/1P1PK2b/4R1p1/8 w - - 0 1,e3d2,e3d2,2,"Dawson, Thomas Rayner",val,1912,The Illustrated London News,https://www.yacpdb.org/#586769
+yacpdb-476899,3NR3/1Bpk1Pn1/8/n3P3/7b/6p1/8/6K1 w - - 0 1,d8c6,d8c6,2,"Dawson, Thomas Rayner",val,1912,Neuburger Neueste Nachrichten,https://www.yacpdb.org/#476899
+yacpdb-120471,2n2q2/8/4R3/3P2r1/2N1N3/1B1kP3/1P3pP1/5K2 w - - 0 1,e6d6,e6d6,2,"Куббель, Карл Артур Леонид Иванович",train,1910,Bohemia,https://www.yacpdb.org/#120471
+yacpdb-135877,5K2/k7/B7/3b4/1Bp5/8/8/Q7 w - - 0 1,a1a5,a1a5,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Deutsches Wochenschach,https://www.yacpdb.org/#135877
+yacpdb-428788,8/8/8/8/1pN2R1p/2p5/6p1/1K2k1N1 w - - 0 1,c4e3,c4e3,3,"Dawson, Thomas Rayner",val,1925,Magyar Sakkvilág,https://www.yacpdb.org/#428788
+yacpdb-214652,8/8/1B1PKp2/3P3p/Q2Pk3/5N1p/4p2P/4Nb2 w - - 0 1,d6d7,d6d7,3,"Lasker, Emanuel",train,1904,Lasker's Chess Magazine,https://www.yacpdb.org/#214652
+yacpdb-34202,N5Q1/nkPP4/8/8/4K3/8/8/8 w - - 0 1,g8a2,g8a2,2,"Куббель, Карл Артур Леонид Иванович",train,1909,Národní listy,https://www.yacpdb.org/#34202
+yacpdb-184825,8/3K2n1/3Ppk1p/4N3/3P3P/3P2N1/6P1/8 w - - 0 1,d7d8,d7d8,3,"Куббель, Карл Артур Леонид Иванович",train,1913,Den,https://www.yacpdb.org/#184825
+yacpdb-409767,8/3p4/3K4/4P3/4k1pN/3pBr2/5P2/7Q w - - 0 1,h4f5,h4f5,2,"Dawson, Thomas Rayner",val,1913,Magyar Sakkujság,https://www.yacpdb.org/#409767
+yacpdb-36171,4K2R/8/6B1/2b2Rp1/Q3N1k1/3pqn1p/8/5N1r w - - 0 1,f5f7,f5f7,2,"Куббель, Карл Артур Леонид Иванович",train,1928,Beogradski šahovski klub,https://www.yacpdb.org/#36171
+yacpdb-92790,B2qR3/5N2/1B6/2rP1N1K/7p/2prPk1p/2Q2n1P/6R1 w - - 0 1,f5g3,f5g3,2,"Куббель, Карл Артур Леонид Иванович",train,1929,Tijdschrift van den Nederlandschen Schaakbond,https://www.yacpdb.org/#92790
+yacpdb-614788,q1N5/pp3B1b/r2R2p1/r2R2K1/pp1Pk3/1N2P3/2nPP3/8 w - - 0 1,d5c5,d5c5,2,"Dawson, Thomas Rayner",val,1909,London Opinion,https://www.yacpdb.org/#614788
+yacpdb-123552,6K1/6p1/5Nk1/6p1/6P1/8/8/8 w - - 0 1,f6d7,f6d7,3,"Horwitz, Bernhard",train,1848,The Chess Player's Chronicle,https://www.yacpdb.org/#123552
+yacpdb-184355,3n1r2/Bbp3N1/1Pp3n1/2k3P1/P5Np/3P1P2/1Q6/3K4 w - - 0 1,g4f6,g4f6,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Шахматный листок,https://www.yacpdb.org/#184355
+yacpdb-209411,2b1k2n/1p1p1p2/3p1Bp1/3p2R1/8/8/7K/8 w - - 0 1,g5g3,g5g3,3,"Dawson, Thomas Rayner",val,1913,Deutsches Wochenschach,https://www.yacpdb.org/#209411
+yacpdb-92871,2b4r/2P3pr/kP5p/P2B4/1K1p3Q/6n1/8/6b1 w - - 0 1,h4d8,h4d8,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Národní politika,https://www.yacpdb.org/#92871
+yacpdb-626005,k1N5/2rN4/2PP2Q1/8/8/8/3K4/8 w - - 0 1,g6e4,g6e4,2,"Куббель, Карл Артур Леонид Иванович",train,1906,St. Petersburger Zeitung,https://www.yacpdb.org/#626005
+yacpdb-122234,8/3p2pK/1nr1P1N1/Q1B5/2PN3p/3pkB1p/3ppb2/3rq1n1 w - - 0 1,a5a8,a5a8,3,"Куббель, Карл Артур Леонид Иванович",train,1927,Hvar 8 Dag,https://www.yacpdb.org/#122234
+yacpdb-266752,2bQ4/p1K2B1p/1N2P3/3p1k2/2P2N2/5PP1/1n1P4/3n3r w - - 0 1,f4g2,f4g2,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Tijdschrift van den Nederlandschen Schaakbond,https://www.yacpdb.org/#266752
+yacpdb-92754,4n2K/pP1r2p1/5bB1/5N2/2P1kPpP/1P3pP1/3Pn3/3Q4 w - - 0 1,d1a1,d1a1,3,"Куббель, Карл Артур Леонид Иванович",train,1921,Kagans Neueste Schachnachrichten,https://www.yacpdb.org/#92754
+yacpdb-580205,8/8/6p1/1p4Bk/1P3R1P/4r1p1/4P1P1/3B2K1 w - - 0 1,f4d4,f4d4,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Deutsches Wochenschach,https://www.yacpdb.org/#580205
+yacpdb-544681,8/3NN3/4P3/7b/5k2/5PRp/2PP3B/7K w - - 0 1,c2c3,c2c3,3,"Куббель, Карл Артур Леонид Иванович",train,1906,Rigasche Rundschau,https://www.yacpdb.org/#544681
+yacpdb-120810,3N4/8/5PR1/3pk3/8/2N3P1/2Q2K2/8 w - - 0 1,c3e4,c3e4,2,"Куббель, Карл Артур Леонид Иванович",train,1911,Magyar Sakkvilág,https://www.yacpdb.org/#120810
+yacpdb-49685,5bb1/5p1n/3p1pkP/3K1NpN/6P1/8/8/8 w - - 0 1,h5g7,h5g7,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Deutsches Wochenschach,https://www.yacpdb.org/#49685
+yacpdb-120342,8/3Q4/p1N5/8/1nkP4/1RN5/2b5/K7 w - - 0 1,c3b1,c3b1,2,"Куббель, Карл Артур Леонид Иванович",train,1907,Schweizerische Schachzeitung,https://www.yacpdb.org/#120342
+yacpdb-365916,bb6/2p1B3/3p4/3pkp2/5Np1/1P6/2PN3Q/1K6 w - - 0 1,b3b4,b3b4,3,"Куббель, Карл Артур Леонид Иванович",train,1906,Schweizerische Schachzeitung,https://www.yacpdb.org/#365916
+yacpdb-266709,8/1b2K3/1N1P2Qp/5r2/4k2r/2P5/1P5n/2BB4 w - - 0 1,b6d7,b6d7,3,"Куббель, Карл Артур Леонид Иванович",train,1911,Deutsche Schachzeitung,https://www.yacpdb.org/#266709
+yacpdb-428411,8/8/3p4/1PpkpPP1/1pR1RQpB/2P1pprr/NPP2bb1/1BKn3n w - - 0 1,a2b4,a2b4,3,"Dawson, Thomas Rayner",val,1916,The Pittsburgh Gazette Times,https://www.yacpdb.org/#428411
+yacpdb-323194,8/8/8/4B3/8/1B6/rPK5/k7 w - - 0 1,b3d5,b3d5,2,"Dawson, Thomas Rayner",val,1925,The Pittsburgh Sun,https://www.yacpdb.org/#323194
+yacpdb-646391,5K2/6N1/3Q3p/6b1/5p1k/4Np2/5PPn/6n1 w - - 0 1,d6e6,d6e6,2,"Куббель, Карл Артур Леонид Иванович",train,1907,Schweizerische Schachzeitung,https://www.yacpdb.org/#646391
+yacpdb-186849,8/8/6p1/1p4Bk/1P3R1P/4r1p1/4P1K1/3B4 w - - 0 1,f4d4,f4d4,3,"Куббель, Карл Артур Леонид Иванович",train,1911,Neues Wochenschach,https://www.yacpdb.org/#186849
+yacpdb-266726,5k2/2N1n2Q/5p1p/5p1K/3P1P2/8/8/8 w - - 0 1,d4d5,d4d5,3,"Куббель, Карл Артур Леонид Иванович",train,1914,Magyar Sakkvilág,https://www.yacpdb.org/#266726
+yacpdb-650543,1N6/B2p4/8/k7/Pp6/1P6/1KP5/8 w - - 0 1,c2c3,c2c3,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Wiener Hausfrauen-Zeitung,https://www.yacpdb.org/#650543
+yacpdb-244937,2Q5/2N5/3p3K/3Np3/1r1k4/1pR2P1b/1p1p4/3rb3 w - - 0 1,d5f4,d5f4,2,"Куббель, Карл Артур Леонид Иванович",train,1907,Münchner Neueste Nachrichten,https://www.yacpdb.org/#244937
+yacpdb-544657,1r5r/1P3N2/2B1P3/N1P2pB1/1P1k4/2p5/n1P4P/5K2 w - - 0 1,c6g2,c6g2,3,"Куббель, Карл Артур Леонид Иванович",train,1906,Rigasche Rundschau,https://www.yacpdb.org/#544657
+yacpdb-110963,2Q3N1/5p2/3k4/6p1/2Pp1pN1/K1np4/pP1p4/rb6 w - - 0 1,b2b3,b2b3,3,"Dawson, Thomas Rayner",val,1920,The Western Daily Mercury,https://www.yacpdb.org/#110963
+yacpdb-463753,3r1b1r/pn6/K2p1p2/1BkN1R1p/4p3/8/1B6/8 w - - 0 1,b2c3,b2c3,3,"Куббель, Карл Артур Леонид Иванович",train,1912,Magyar Sakkvilág,https://www.yacpdb.org/#463753
+yacpdb-87216,6b1/5p2/2K1pRP1/kP6/2R3p1/7n/5p2/8 w - - 0 1,c4d4,c4d4,3,"Dawson, Thomas Rayner",val,1911,More White Rooks,https://www.yacpdb.org/#87216
+yacpdb-87182,4k3/4P3/1P1pKp1P/3PBP2/4p3/4P3/1pp3pp/2N3N1 w - - 0 1,e5h2,e5h2,3,"Dawson, Thomas Rayner",val,1914,Falkirk Herald,https://www.yacpdb.org/#87182
+yacpdb-203779,8/8/6p1/6Bp/N2pPKpP/1P1p2P1/pp1P4/1rkB3R w - - 0 1,f4e5,f4e5,3,"Dawson, Thomas Rayner",val,1912,The Pittsburgh Gazette Times,https://www.yacpdb.org/#203779
+yacpdb-127544,1k6/1P6/1K6/1N6/1b6/1N6/8/8 w - - 0 1,b6a6,b6a6,3,"Dawson, Thomas Rayner",val,1923,National-Zeitung (Basel),https://www.yacpdb.org/#127544
+yacpdb-60381,b5K1/kPR4p/p2p4/8/2p3p1/N1Q1bn2/8/4B1q1 w - - 0 1,c3a5,c3a5,3,"Куббель, Карл Артур Леонид Иванович",train,1927,Шахматный листок,https://www.yacpdb.org/#60381
+yacpdb-588494,2K5/2p4P/B1P2p1r/3kpP1r/1Q2p1pb/2p3p1/1P2P3/8 w - - 0 1,c8b7,c8b7,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Schweizerische Schachzeitung,https://www.yacpdb.org/#588494
+yacpdb-463661,3k1K2/1p2p3/1P2Pb2/8/8/3n2R1/8/7R w - - 0 1,h1a1,h1a1,3,"Куббель, Карл Артур Леонид Иванович",train,1912,Magyar Sakkvilág,https://www.yacpdb.org/#463661
+yacpdb-104916,6K1/2p5/6p1/1P2k3/1B1R4/3Q2n1/1rP5/8 w - - 0 1,d3f3,d3f3,3,"Куббель, Карл Артур Леонид Иванович",train,1909,St. Petersburger Herold,https://www.yacpdb.org/#104916
+yacpdb-92761,8/3Bp1pQ/p3P3/P2kp1K1/1B2N3/2P1p3/2n1P1N1/8 w - - 0 1,h7h1,h7h1,3,"Куббель, Карл Артур Леонид Иванович",train,1927,Шахматный листок,https://www.yacpdb.org/#92761
+yacpdb-199551,8/2p5/2Pp1p2/6N1/6p1/BNk3P1/3R1K2/5B2 w - - 0 1,b3a1,b3a1,3,"Dawson, Thomas Rayner",val,1908,The Chess Amateur,https://www.yacpdb.org/#199551
+yacpdb-205356,R4bb1/1p2p1p1/1Pp5/4B3/1pp5/1P6/BP6/k3K3 w - - 0 1,e1d2,e1d2,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Столичная почта,https://www.yacpdb.org/#205356
+yacpdb-266701,1n2Q3/2p5/1Pp2Bpr/1bP1N2p/P2kP1P1/P1p3NP/2P4K/8 w - - 0 1,e8f8,e8f8,3,"Куббель, Карл Артур Леонид Иванович",train,1916,De Maasbode,https://www.yacpdb.org/#266701
+yacpdb-104913,2R5/1Q1P2p1/3P2p1/6p1/3k2P1/8/2P5/2RK4 w - - 0 1,c8e8,c8e8,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Deutsche Schachzeitung,https://www.yacpdb.org/#104913
+yacpdb-122264,8/bK4N1/1p3B2/3kP2p/1P3Rp1/5n1p/pP1pP3/rn5Q w - - 0 1,h1f1,h1f1,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Правда,https://www.yacpdb.org/#122264
+yacpdb-92770,1K6/8/1p1B4/1n1p2p1/3k4/3p4/1P1N2r1/2Q2N2 w - - 0 1,c1a1,c1a1,2,"Куббель, Карл Артур Леонид Иванович",train,1909,Deutsche Schachzeitung,https://www.yacpdb.org/#92770
+yacpdb-92782,2b1n3/R2P2r1/4kPB1/b2N1ppQ/q1NR4/Bp4n1/8/6K1 w - - 0 1,f6f7,f6f7,2,"Куббель, Карл Артур Леонид Иванович",train,1928,Задачи и этюды,https://www.yacpdb.org/#92782
+yacpdb-184930,3K4/8/p1pk4/P1R5/8/1BP5/3P1B2/8 w - - 0 1,f2e1,f2e1,3,"Куббель, Карл Артур Леонид Иванович",train,1911,93521,https://www.yacpdb.org/#184930
+yacpdb-266693,6B1/Kp1B4/p1r4k/7p/4N2N/8/6R1/5r2 w - - 0 1,d7c6,d7c6,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Rigaer Tageblatt,https://www.yacpdb.org/#266693
+yacpdb-206836,2Q5/6B1/2KN1pp1/3pb1R1/3kP3/4p3/1nP5/1N6 w - - 0 1,c8g4,c8g4,2,"Dawson, Thomas Rayner",val,1911,Southern Daily Post,https://www.yacpdb.org/#206836
+yacpdb-409451,5k2/p2p1P2/3Pp1P1/4B1pp/1p1p4/bP6/p2P4/Q4K2 w - - 0 1,f1g1,f1g1,3,"Куббель, Карл Артур Леонид Иванович",train,1911,Magyar Sakkujság,https://www.yacpdb.org/#409451
+yacpdb-264243,8/1p4p1/1B4Q1/3kP3/1p1P4/1P6/1P4K1/8 w - - 0 1,b6a7,b6a7,3,"Dawson, Thomas Rayner",val,1913,The Pittsburgh Leader,https://www.yacpdb.org/#264243
+yacpdb-202789,R1K5/5k2/2ppNpNp/7p/3P1Q2/8/2b4P/b7 w - - 0 1,f4f5,f4f5,3,"Алехин, Александр Александрович",train,1920,К Новой Армии,https://www.yacpdb.org/#202789
+yacpdb-186542,2n4q/5ppb/Q7/1P6/pB6/N7/1R6/k5K1 w - - 0 1,a6f6,a6f6,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Neues Wochenschach,https://www.yacpdb.org/#186542
+yacpdb-32023,8/4r1n1/8/Q4N2/5k2/3P1N1K/7n/7B w - - 0 1,f5e3,f5e3,2,"Куббель, Карл Артур Леонид Иванович",train,1910,Sydsvenska Dagbladet Snällposten,https://www.yacpdb.org/#32023
+yacpdb-660583,K2n1R2/Q6p/3Pr1N1/1p4p1/1rp1BPN1/1pb5/6P1/7k w - - 0 1,f8h8,f8h8,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Bohemia,https://www.yacpdb.org/#660583
+yacpdb-175792,8/3P3p/8/5Kpk/6Nr/7p/7P/1Q6 w - - 0 1,f5e5,f5e5,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Речь (Санкт-Петербург),https://www.yacpdb.org/#175792
+yacpdb-38600,8/7K/1R6/5n2/8/8/6R1/k7 w - - 0 1,g2g8,g2g8,2,"Dawson, Thomas Rayner",val,1927,Asymmetry,https://www.yacpdb.org/#38600
+yacpdb-174138,1Nb3B1/r5R1/r2k4/p7/6NB/8/2Q4b/4K3 w - - 0 1,b8d7,b8d7,2,"Dawson, Thomas Rayner",val,1913,The Western Daily Mercury,https://www.yacpdb.org/#174138
+yacpdb-39360,8/4K3/4B3/4k3/2p1p1p1/4R3/3PNP2/8 w - - 0 1,e3a3,e3a3,2,"Dawson, Thomas Rayner",val,1924,The Chess Amateur,https://www.yacpdb.org/#39360
+yacpdb-36167,4R1bq/1p4r1/4p2b/2R4N/3pk2p/1B1p3p/K2P3N/nQ6 w - - 0 1,b3e6,b3e6,2,"Куббель, Карл Артур Леонид Иванович",train,1917,Tidskrift för Schack,https://www.yacpdb.org/#36167
+yacpdb-92862,2b2N2/1r1p2BB/1pP1P3/3k2P1/Pp5p/5PP1/1P2P3/1KQ5 w - - 0 1,g7e5,g7e5,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Schweizerische Schachzeitung,https://www.yacpdb.org/#92862
+yacpdb-104499,8/5n2/2p2B2/2P2p2/5k2/5P2/1p6/1K2QR1b w - - 0 1,e1f2,e1f2,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Western Morning News,https://www.yacpdb.org/#104499
+yacpdb-104939,5k2/5b2/5Q2/8/8/5N2/8/5K2 w - - 0 1,f3e5,f3e5,3,"Dawson, Thomas Rayner",val,1927,Asymmetry,https://www.yacpdb.org/#104939
+yacpdb-53524,K3N3/2p5/2p1Np2/3knQ2/bp6/1rpB1pB1/7r/8 w - - 0 1,f5h7,f5h7,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Československý šach,https://www.yacpdb.org/#53524
+yacpdb-104928,K7/8/p3BP2/P6R/k3P3/3N4/1B6/8 w - - 0 1,b2e5,b2e5,3,"Куббель, Карл Артур Леонид Иванович",train,1917,British Chess Magazine,https://www.yacpdb.org/#104928
+yacpdb-606613,B1b1r3/nq6/8/1N4Qn/K1NrkB2/2Rp4/8/5R2 w - - 0 1,a4b3,a4b3,2,"Куббель, Карл Артур Леонид Иванович",train,1929,Вечерние известия (Одесса),https://www.yacpdb.org/#606613
+yacpdb-430113,R4Nk1/1p2Bb2/6N1/7R/4Qbr1/3r2pn/B2p2K1/8 w - - 0 1,g6e5,g6e5,2,"Куббель, Карл Артур Леонид Иванович",train,1929,64,https://www.yacpdb.org/#430113
+yacpdb-266746,2Q2n2/5pp1/p1p1N3/3kP1p1/1p2N3/n4BK1/1P2P3/8 w - - 0 1,c8c7,c8c7,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Skakbladet,https://www.yacpdb.org/#266746
+yacpdb-266756,b1R5/4Nk2/6pQ/4p1n1/4p3/Kn6/8/8 w - - 0 1,c8c7,c8c7,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Časopis českých šachistů,https://www.yacpdb.org/#266756
+yacpdb-238774,8/4Q3/3P1P2/4K3/4p3/4P3/3PrP2/2RNkNR1 w - - 0 1,e7a7,e7a7,2,"Dawson, Thomas Rayner",val,1923,Hastings & St. Leonards Observer,https://www.yacpdb.org/#238774
+yacpdb-114725,2b2r2/3p1p2/p2B4/3k2P1/B1N5/2Q4n/5P2/4nK2 w - - 0 1,a4b3,a4b3,3,"Куббель, Карл Артур Леонид Иванович",train,1925,Шахматы,https://www.yacpdb.org/#114725
+yacpdb-122298,qn1bQ3/2p5/1P3p2/3P1R2/2p1P1pp/1rp5/b1N2P1P/2N2k1K w - - 0 1,e8e5,e8e5,3,"Куббель, Карл Артур Леонид Иванович",train,1917,Tidskrift för Schack,https://www.yacpdb.org/#122298
+yacpdb-587915,8/8/2p1Q3/2k5/2B2P2/KPp2P2/2P5/8 w - - 0 1,c4d5,c4d5,3,"Куббель, Карл Артур Леонид Иванович",train,1906,Schweizerische Schachzeitung,https://www.yacpdb.org/#587915
+yacpdb-92786,1B1nq3/3pp2b/NK3P2/2pk2r1/R7/1nP2p1B/5N2/4Q3 w - - 0 1,f2g4,f2g4,2,"Куббель, Карл Артур Леонид Иванович",train,1929,Труд,https://www.yacpdb.org/#92786
+yacpdb-502821,n3K3/2p1P3/8/rP4R1/p1kPp3/P3R3/1pP1ppn1/7Q w - - 0 1,h1h6,h1h6,3,"Куббель, Карл Артур Леонид Иванович",train,1925,British Chess Magazine,https://www.yacpdb.org/#502821
+yacpdb-187241,B3R1n1/4p1K1/n2k1p2/3P4/1PbQp3/2r1p3/5P2/8 w - - 0 1,f2f4,f2f4,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Шахматное обозрение,https://www.yacpdb.org/#187241
+yacpdb-104413,2kB4/1pPpp3/8/8/2B5/2K5/8/2Q5 w - - 0 1,c1h6,c1h6,3,"Dawson, Thomas Rayner",val,1921,The Chess Amateur,https://www.yacpdb.org/#104413
+yacpdb-561882,3R4/7p/1Q4pN/6k1/8/5P2/2P4P/3K4 w - - 0 1,d8h8,d8h8,3,"Куббель, Карл Артур Леонид Иванович",train,1906,Rigasche Rundschau,https://www.yacpdb.org/#561882
+yacpdb-183048,5R2/8/8/8/1K6/1N2p2N/1P1RP3/4k3 w - - 0 1,f8f2,f8f2,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Одесские новости,https://www.yacpdb.org/#183048
+yacpdb-40179,5Br1/5kP1/5N1Q/4n2K/3N4/8/8/8 w - - 0 1,h6h7,h6h7,2,"Куббель, Карл Артур Леонид Иванович",train,1929,Красная газета,https://www.yacpdb.org/#40179
+yacpdb-621778,n7/1b2p3/2k1N3/3Rp1PP/1pNpB2Q/8/P7/5K2 w - - 0 1,h4h1,h4h1,3,"Dawson, Thomas Rayner",val,1915,Deutsches Wochenschach,https://www.yacpdb.org/#621778
+yacpdb-114696,3B4/8/8/1P3P2/3k4/7P/2KP2Q1/8 w - - 0 1,d2d3,d2d3,3,"Куббель, Карл Артур Леонид Иванович",train,1911,"Schachprobleme. Weiß: Dame und ein Läufer
+",https://www.yacpdb.org/#114696
+yacpdb-632498,2K1N3/b1p2r2/1p2R3/1p4R1/2k1p1b1/B6B/1PP5/6Q1 w - - 0 1,g1d1,g1d1,2,"Куббель, Карл Артур Леонид Иванович",train,1928,Świat Szachowy,https://www.yacpdb.org/#632498
+yacpdb-87202,K4R1N/4P3/5bp1/3QRbp1/5kq1/3pr3/3NPP2/8 w - - 0 1,d5d6,d5d6,2,"Dawson, Thomas Rayner",val,1927,British Chess Problem Society,https://www.yacpdb.org/#87202
+yacpdb-120763,4R3/2Q3pk/4R3/4P3/4K3/8/8/8 w - - 0 1,c7c1,c7c1,2,"Dawson, Thomas Rayner",val,1912,Deutsches Wochenschach,https://www.yacpdb.org/#120763
+yacpdb-332163,6N1/7B/2pK2p1/2P4k/8/8/6N1/1R6 w - - 0 1,b1b3,b1b3,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Schweizerische Schachzeitung,https://www.yacpdb.org/#332163
+yacpdb-87200,8/5b1R/p1r1kPnp/p1P2pr1/2K2P1B/2Q1P2N/B7/3R4 w - - 0 1,c3b2,c3b2,2,"Dawson, Thomas Rayner",val,1910,The Chess Amateur,https://www.yacpdb.org/#87200
+yacpdb-617999,4b3/5p2/2p2N2/1PR5/1p1R1pp1/8/P1P5/K1k5 w - - 0 1,f6d5,f6d5,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Deutsches Wochenschach,https://www.yacpdb.org/#617999
+yacpdb-42191,5Q2/5P2/K2R4/R1N1kP2/p5pq/2pPp1b1/4P3/8 w - - 0 1,d6f6,d6f6,2,"Куббель, Карл Артур Леонид Иванович",train,1916,Tidskrift för Schack,https://www.yacpdb.org/#42191
+yacpdb-120416,4n3/2nK4/5pN1/6p1/2P1k1pp/1p2N3/b4PP1/3Q4 w - - 0 1,e3f5,e3f5,2,"Куббель, Карл Артур Леонид Иванович",train,1905,Schweizerische Schachzeitung,https://www.yacpdb.org/#120416
+yacpdb-104481,5N2/8/4Pk1P/8/6P1/5KB1/8/8 w - - 0 1,h6h7,h6h7,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Časopis českých šachistů,https://www.yacpdb.org/#104481
+yacpdb-547506,8/2N2R2/r1Q3K1/2n5/ppkpn1B1/R3p3/1qN2pr1/2b5 w - - 0 1,f7f4,f7f4,2,"Dawson, Thomas Rayner",val,1926,La Stratégie,https://www.yacpdb.org/#547506
+yacpdb-530115,8/K5Q1/2PP4/8/4k3/4p3/4BP1P/8 w - - 0 1,f2f4,f2f4,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Baltische Post,https://www.yacpdb.org/#530115
+yacpdb-92824,1k6/1p6/1P2b3/1P3p2/5K2/R1R5/8/8 w - - 0 1,a3a4,a3a4,3,"Куббель, Карл Артур Леонид Иванович",train,1906,St. Petersburger Herold,https://www.yacpdb.org/#92824
+yacpdb-617886,3N4/p7/P7/B2kPK2/7R/2P1p3/4P3/8 w - - 0 1,h4a4,h4a4,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Deutsches Wochenschach,https://www.yacpdb.org/#617886
+yacpdb-264239,n6B/5K2/P1P2Rp1/4k1r1/1P2P1P1/Q1p1ppp1/4p3/4b3 w - - 0 1,a3a4,a3a4,3,"Dawson, Thomas Rayner",val,1917,The Pittsburgh Gazette Times,https://www.yacpdb.org/#264239
+yacpdb-103043,8/2P3P1/P1pPk2K/4p1P1/2P1P3/8/8/8 w - - 0 1,c4c5,c4c5,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Rigasche Rundschau,https://www.yacpdb.org/#103043
+yacpdb-187114,3n4/3B2p1/6K1/2Pkp3/1P2r3/2Pp1QP1/P2P4/2n5 w - - 0 1,a2a4,a2a4,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Neue Leipziger Zeitung,https://www.yacpdb.org/#187114
+yacpdb-60387,8/5pp1/2pq4/8/r1p1Q1N1/pPp5/PbPkP1KR/7R w - - 0 1,g2h3,g2h3,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Шахматный листок,https://www.yacpdb.org/#60387
+yacpdb-41081,8/4p3/4B3/7p/7P/6NP/3P2kB/4K2R w K - 0 1,g3f1,g3f1,2,"Dawson, Thomas Rayner",val,1918,The Chess Amateur,https://www.yacpdb.org/#41081
+yacpdb-104478,8/K2pQ3/8/pk6/1Np5/8/P7/8 w - - 0 1,e7d6,e7d6,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Národní listy,https://www.yacpdb.org/#104478
+yacpdb-244955,3b4/1Q5K/pPnN4/k1rN4/P7/1P6/8/8 w - - 0 1,b7e7,b7e7,2,"Куббель, Карл Артур Леонид Иванович",train,1910,Národní listy,https://www.yacpdb.org/#244955
+yacpdb-92757,K2Q1n1r/1P5p/3RpP1k/1b2N2N/4P3/8/6P1/7R w - - 0 1,d6d7,d6d7,3,"Куббель, Карл Артур Леонид Иванович",train,1926,Münchener Zeitung,https://www.yacpdb.org/#92757
+yacpdb-617099,8/pr2p3/1RN1n3/R1Pk4/4p2B/KPp1r3/4NP2/8 w - - 0 1,h4g3,h4g3,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Rigaer Tageblatt,https://www.yacpdb.org/#617099
+yacpdb-114706,b1R5/4Nk2/6pQ/4p1n1/4p3/K7/8/8 w - - 0 1,c8c7,c8c7,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Časopis českých šachistů,https://www.yacpdb.org/#114706
+yacpdb-92777,Q7/3K4/3P2p1/3Nk1B1/8/2Pr4/3P2P1/1B6 w - - 0 1,a8a5,a8a5,2,"Куббель, Карл Артур Леонид Иванович",train,1928,Teknika i juzi,https://www.yacpdb.org/#92777
+yacpdb-104404,1N1B4/1P6/8/1k1B4/8/3K4/1P6/8 w - - 0 1,b8a6,b8a6,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Bohemia,https://www.yacpdb.org/#104404
+yacpdb-463112,4k3/1p2p2p/1K2R1pP/R3P3/1p1p1pP1/3P4/5b2/8 w - - 0 1,e6c6,e6c6,3,"Куббель, Карл Артур Леонид Иванович",train,1911,Magyar Sakkvilág,https://www.yacpdb.org/#463112
+yacpdb-92758,8/QBp2R1p/n1P1pN2/4k2P/b1PrP1Kp/B1bpRp2/1N2P3/1n6 w - - 0 1,a3f8,a3f8,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Indonesisches Turnier,https://www.yacpdb.org/#92758
+yacpdb-185335,2n5/4p2p/p2pPPP1/3N2RR/B1k1K3/2rp1P1p/3P1B2/7b w - - 0 1,h5h4,h5h4,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Hamburger Nachrichten,https://www.yacpdb.org/#185335
+yacpdb-544642,6N1/2Bb2n1/4R3/3k2n1/1P5b/r1P5/P3B3/KQ6 w - - 0 1,c7f4,c7f4,2,"Куббель, Карл Артур Леонид Иванович",train,1906,Rigasche Rundschau,https://www.yacpdb.org/#544642
+yacpdb-587862,3NkN2/2P1P1P1/4n3/8/8/8/4B3/Q6K w - - 0 1,a1e5,a1e5,2,"Куббель, Карл Артур Леонид Иванович",train,1905,Schweizerische Schachzeitung,https://www.yacpdb.org/#587862
+yacpdb-92738,Q5b1/1N6/3P2P1/P1Nk4/K5Pn/1PP1p3/1p1P2n1/8 w - - 0 1,d2d4,d2d4,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Nationaltidende,https://www.yacpdb.org/#92738
+yacpdb-92749,3bK1n1/rn3B2/1p1pRp1B/1Ppk4/P7/r7/1pP2P2/8 w - - 0 1,f2f3,f2f3,3,"Куббель, Карл Артур Леонид Иванович",train,1910,St. Petersburger Zeitung,https://www.yacpdb.org/#92749
+yacpdb-92765,8/3bB3/2P5/2n1k1N1/1Np2RP1/6K1/1b3P2/8 w - - 0 1,f4d4,f4d4,2,"Куббель, Карл Артур Леонид Иванович",train,1905,Rigaer Tageblatt,https://www.yacpdb.org/#92765
+yacpdb-588173,8/8/4p1pb/4Ppk1/8/6P1/6P1/2KQ4 w - - 0 1,d1f3,d1f3,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Schweizerische Schachzeitung,https://www.yacpdb.org/#588173
+yacpdb-588244,7K/8/B4p2/2pk4/1p1N1QP1/3ppPp1/nP6/4b3 w - - 0 1,h8g8,h8g8,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Schweizerische Schachzeitung,https://www.yacpdb.org/#588244
+yacpdb-87193,8/5pP1/5P2/4P2K/3Nk3/4p3/pQppN1P1/1brr2b1 w - - 0 1,d4e6,d4e6,3,"Dawson, Thomas Rayner",val,1921,Good Companions,https://www.yacpdb.org/#87193
+yacpdb-92756,3RKb1B/2p5/1p3P2/3nk1P1/1nQ1PN2/2P5/b2N2B1/3r1Rq1 w - - 0 1,g2h3,g2h3,2,"Куббель, Карл Артур Леонид Иванович",train,1928,Задачи и этюды,https://www.yacpdb.org/#92756
+yacpdb-221697,8/8/8/8/P1P5/2N5/B1p1P3/B1k1K2b w - - 0 1,a4a5,a4a5,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Westen und Daheim,https://www.yacpdb.org/#221697
+yacpdb-266745,8/3pBp2/7b/4k1p1/6QP/8/K3P3/4R3 w - - 0 1,e2e4,e2e4,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Deutsche Schachzeitung,https://www.yacpdb.org/#266745
+yacpdb-419219,1Rr5/p1P5/k1P5/P7/KR6/8/8/8 w - - 0 1,b8a8,b8a8,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Schweizerische Schachzeitung,https://www.yacpdb.org/#419219
+yacpdb-60532,8/2p4p/8/3rpr2/1p2N3/1B1kP3/n2p1p2/2bN1K1Q w - - 0 1,h1h6,h1h6,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Skakbladet,https://www.yacpdb.org/#60532
+yacpdb-617885,B6K/PR6/4k2P/7n/2PPN1P1/8/8/8 w - - 0 1,b7h7,b7h7,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Deutsches Wochenschach,https://www.yacpdb.org/#617885
+yacpdb-127581,8/8/8/8/P2ppp2/8/1RR5/k6K w - - 0 1,c2h2,c2h2,3,"Dawson, Thomas Rayner",val,1924,L'Éclaireur du Soir,https://www.yacpdb.org/#127581
+yacpdb-681481,1N3n2/kP1p4/3pR3/8/8/8/K7/7Q w - - 0 1,h1b1,h1b1,3,"Куббель, Карл Артур Леонид Иванович",train,1925,Шахматный листок,https://www.yacpdb.org/#681481
+yacpdb-580702,5b2/4p1p1/1K6/3k4/6B1/2P2PQ1/8/1n6 w - - 0 1,f3f4,f3f4,2,"Куббель, Карл Артур Леонид Иванович",train,1912,Schweizerische Schachzeitung,https://www.yacpdb.org/#580702
+yacpdb-120526,4q3/5p2/3P4/1nP1kP2/1P2N3/1PN2R2/1Q6/4K3 w - - 0 1,e4f6,e4f6,2,"Куббель, Карл Артур Леонид Иванович",train,1907,Düna-Zeitung,https://www.yacpdb.org/#120526
+yacpdb-211764,6n1/8/4P3/3k4/1PNN4/2K3PP/8/1B6 w - - 0 1,b1g6,b1g6,3,"Dawson, Thomas Rayner",val,1927,British Chess Problem Society,https://www.yacpdb.org/#211764
+yacpdb-92879,b2r4/8/8/B4R2/2Rp2Q1/6N1/K3P1q1/3k4 w - - 0 1,f5c5,f5c5,2,"Куббель, Карл Артур Леонид Иванович",train,1928,The Austral,https://www.yacpdb.org/#92879
+yacpdb-122300,4K3/2N1n1Pp/P1p3RN/P1k5/R4pr1/3ppPP1/1PP5/5n2 w - - 0 1,h6f7,h6f7,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Тихоокеанская звезда,https://www.yacpdb.org/#122300
+yacpdb-36163,1q2N3/2p2B2/4R1rp/3k4/6p1/1PpNP3/6K1/3Q4 w - - 0 1,g2g3,g2g3,2,"Куббель, Карл Артур Леонид Иванович",train,1908,The Sydney Morning Herald,https://www.yacpdb.org/#36163
+yacpdb-667887,R3BB2/8/4P1p1/8/4K1k1/5R2/8/8 w - - 0 1,a8a3,a8a3,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Bohemia,https://www.yacpdb.org/#667887
+yacpdb-409315,8/6N1/2P1pBp1/8/1P2k3/2P5/2KQ4/8 w - - 0 1,d2f2,d2f2,3,"Куббель, Карл Артур Леонид Иванович",train,1911,Národní listy,https://www.yacpdb.org/#409315
+yacpdb-618679,6b1/8/1p1pn3/1Bk1b2R/P2NP3/P1K1P1q1/3Pr3/3Q4 w - - 0 1,d1c1,d1c1,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Deutsche Schachzeitung,https://www.yacpdb.org/#618679
+yacpdb-92736,2N2B2/2n5/r4kB1/2Nbb2P/5ppK/8/1Q1P4/n7 w - - 0 1,c8d6,c8d6,3,"Куббель, Карл Артур Леонид Иванович",train,1923,Národní politika,https://www.yacpdb.org/#92736
+yacpdb-104417,8/Pp6/1p6/1k6/1N2N3/1K6/8/8 w - - 0 1,a7a8n,a7a8n,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Svenska Dagbladet,https://www.yacpdb.org/#104417
+yacpdb-37981,1B6/8/pp1N4/k7/8/1PK5/8/8 w - - 0 1,b8a7,b8a7,2,"Dawson, Thomas Rayner",val,1929,Magyar Sakkvilág,https://www.yacpdb.org/#37981
+yacpdb-114718,1K6/7p/3p3p/1P1k2P1/1p1P2p1/1Pb1QN2/5PP1/3R4 w - - 0 1,e3e7,e3e7,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Göteborgs Schacksällskap,https://www.yacpdb.org/#114718
+yacpdb-588132,8/1p2N3/b2p4/prbP2K1/1p1k1Pp1/Pp1P3P/1P4P1/2Q2R2 w - - 0 1,f1d1,f1d1,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Schweizerische Schachzeitung,https://www.yacpdb.org/#588132
+yacpdb-542824,8/p2pB3/3p1p1b/4kP2/6P1/3P2p1/1P2K3/6Q1 w - - 0 1,b2b4,b2b4,3,"Куббель, Карл Артур Леонид Иванович",train,1911,Národní listy,https://www.yacpdb.org/#542824
+yacpdb-33134,k1b5/pppN4/1R6/8/Q7/8/3K4/8 w - - 0 1,a4c6,a4c6,2,"Куббель, Карл Артур Леонид Иванович",train,1907,Bohemia,https://www.yacpdb.org/#33134
+yacpdb-121357,8/2p5/2K2Q2/p2P1N1R/2k4r/P3p3/2B1pb2/7r w - - 0 1,c6d7,c6d7,2,"Куббель, Карл Артур Леонид Иванович",train,1925,Шахматы,https://www.yacpdb.org/#121357
+yacpdb-419224,8/1R1P1K2/1Rbk4/5p2/4P3/8/3n4/1nQ1r3 w - - 0 1,b6b5,b6b5,2,"Куббель, Карл Артур Леонид Иванович",train,1907,Schweizerische Schachzeitung,https://www.yacpdb.org/#419224
+yacpdb-238790,4K3/4B3/4k3/4p3/4Q3/4n3/1p1P1P1p/4q3 w - - 0 1,f2f4,f2f4,2,"Dawson, Thomas Rayner",val,1924,Falkirk Herald,https://www.yacpdb.org/#238790
+yacpdb-266742,6N1/3p1p2/3Nk3/6p1/2P3Pp/7K/7B/8 w - - 0 1,d6e4,d6e4,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Deutsche Schachzeitung,https://www.yacpdb.org/#266742
+yacpdb-183126,7n/3p4/3p3N/RK1Pk1Pp/3N2p1/2pP2P1/2P2Ppq/6B1 w - - 0 1,b5a6,b5a6,3,"Куббель, Карл Артур Леонид Иванович",train,1915,Falkirk Herald,https://www.yacpdb.org/#183126
+yacpdb-87209,1NN4B/nr1Q2Kp/1p4P1/R1bbkP2/3p4/3B2P1/q5pr/8 w - - 0 1,g6h7,g6h7,2,"Dawson, Thomas Rayner",val,1929,British Chess Problem Society,https://www.yacpdb.org/#87209
+yacpdb-114726,7K/2N2Q2/p3P3/r2PpNp1/1Pp1k3/2P3P1/4P2n/b7 w - - 0 1,c7e8,c7e8,3,"Куббель, Карл Артур Леонид Иванович",train,1926,Шахматы,https://www.yacpdb.org/#114726
+yacpdb-266747,8/8/2r1p1K1/2P1k3/3rpN2/1P1pQ3/1b1R4/8 w - - 0 1,e3g3,e3g3,3,"Куббель, Карл Артур Леонид Иванович",train,1911,Magyar Sakkujság,https://www.yacpdb.org/#266747
+yacpdb-48156,3R4/Kp5b/1R6/2k3r1/2P2N2/8/1N3b2/n1BBr1n1 w - - 0 1,d1g4,d1g4,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Звязда,https://www.yacpdb.org/#48156
+yacpdb-52430,2b5/3qR1pn/2pN4/r2pP2p/5k1P/p2P1p1P/K1P5/6Q1 w - - 0 1,e5e6,e5e6,3,"Куббель, Карл Артур Леонид Иванович",train,1928,British Chess Problem Society,https://www.yacpdb.org/#52430
+yacpdb-114698,8/3p1K2/2p5/3N4/b1kN4/5R2/8/4Q3 w - - 0 1,d4b5,d4b5,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Düna-Zeitung,https://www.yacpdb.org/#114698
+yacpdb-539814,3R4/Kp5b/1R6/2k3r1/2P2N2/8/1N6/n1BBr1n1 w - - 0 1,d1g4,d1g4,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Красная звезда,https://www.yacpdb.org/#539814
+yacpdb-647293,B4n2/q7/2PNNR1p/p1Pk4/4pP2/4P1Q1/2P1b2K/8 w - - 0 1,g3f3,g3f3,2,"Куббель, Карл Артур Леонид Иванович",train,1907,Столичная почта,https://www.yacpdb.org/#647293
+yacpdb-429370,8/r2p4/1P1k1P2/p2P3p/2p4P/2NbN3/K1PP2P1/3Q2B1 w - - 0 1,d1f1,d1f1,3,"Куббель, Карл Артур Леонид Иванович",train,1925,Шахматы,https://www.yacpdb.org/#429370
+yacpdb-264241,n3N3/bb6/1p6/1P1k1P2/3B4/3BP3/1P4P1/2K5 w - - 0 1,d4c3,d4c3,3,"Dawson, Thomas Rayner",val,1915,The Times,https://www.yacpdb.org/#264241
+yacpdb-120216,8/4p1K1/2q1b3/2p5/Q4NB1/3N4/2PpP3/3k4 w - - 0 1,f4d5,f4d5,2,"Куббель, Карл Артур Леонид Иванович",train,1909,The Western Daily Mercury,https://www.yacpdb.org/#120216
+yacpdb-92869,8/8/2PP4/k2n4/1NPB4/1K6/8/8 w - - 0 1,d6d7,d6d7,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Süddeutsche Schachblätter,https://www.yacpdb.org/#92869
+yacpdb-238799,5b2/4p1p1/K7/8/k2p1p2/6p1/2NN4/3B4 w - - 0 1,d1f3,d1f3,2,"Dawson, Thomas Rayner",val,1925,Allgemeine Zeitung (Chemnitz),https://www.yacpdb.org/#238799
+yacpdb-55491,8/2p5/2Pb2p1/3P2R1/1R6/2P1k1P1/4P3/4K3 w - - 0 1,b4h4,b4h4,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Deutsches Wochenschach,https://www.yacpdb.org/#55491
+yacpdb-87192,8/4R3/1NK1Pp2/RB3P1P/4kpp1/4P1B1/3p1pp1/3Nbrrb w - - 0 1,b5e2,b5e2,3,"Dawson, Thomas Rayner",val,1921,8th American Chess Congress,https://www.yacpdb.org/#87192
+yacpdb-636232,1B1N4/b7/1p1N2p1/1p2k1P1/2p1P1K1/2p3p1/2P3p1/8 w - - 0 1,g4f3,g4f3,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Речь (Санкт-Петербург),https://www.yacpdb.org/#636232
+yacpdb-92763,8/2bB4/1p6/1N6/2p1kpN1/2R1P3/6P1/1b2K3 w - - 0 1,c3d3,c3d3,2,"Куббель, Карл Артур Леонид Иванович",train,1903,St. Petersburger Zeitung,https://www.yacpdb.org/#92763
+yacpdb-125869,8/8/2B2PP1/4Pk2/5P2/6K1/8/8 w - - 0 1,f6f7,f6f7,3,"Куббель, Карл Артур Леонид Иванович",train,1908,St. Petersburger Herold,https://www.yacpdb.org/#125869
+yacpdb-621575,3B4/b7/2pk1N2/5P2/P2p2P1/1P6/8/2QnK3 w - - 0 1,c1c4,c1c4,3,"Куббель, Карл Артур Леонид Иванович",train,1911,Rigaer Tageblatt,https://www.yacpdb.org/#621575
+yacpdb-173472,5r2/1pPQ2Bn/N2KPq2/8/p2k4/r2PR3/2pP4/8 w - - 0 1,e3e5,e3e5,2,"Куббель, Карл Артур Леонид Иванович",train,1922,Kagans Neueste Schachnachrichten,https://www.yacpdb.org/#173472
+yacpdb-244948,8/8/8/4pK1p/4P3/3n1NNk/6pP/6Q1 w - - 0 1,g3h1,g3h1,2,"Куббель, Карл Артур Леонид Иванович",train,1907,Rigasche Zeitung,https://www.yacpdb.org/#244948
+yacpdb-92768,3n4/2p5/2BN4/n2Pk3/1P3p1B/2K5/3PP3/4Q3 w - - 0 1,e2e4,e2e4,2,"Куббель, Карл Артур Леонид Иванович",train,1909,Národní listy,https://www.yacpdb.org/#92768
+yacpdb-179824,8/7p/2pR3K/3n4/1p1PkN1R/5p2/3P1Q2/8 w - - 0 1,f2f1,f2f1,2,"Куббель, Карл Артур Леонид Иванович",train,1911,Rigaer Tageblatt,https://www.yacpdb.org/#179824
+yacpdb-211107,8/8/8/3kP3/1P1N2N1/1KP2R2/8/8 w - - 0 1,b3c2,b3c2,3,"Lasker, Emanuel",train,1892,The Sun,https://www.yacpdb.org/#211107
+yacpdb-184896,3K1B2/2pBQp1r/p1P5/3k1P2/P6r/3P2p1/1NN5/1n4b1 w - - 0 1,d7e8,d7e8,3,"Куббель, Карл Артур Леонид Иванович",train,1930,La Liberté,https://www.yacpdb.org/#184896
+yacpdb-92859,K5n1/2pB1p2/1b3p2/8/3pk3/3p2BP/Q2PP2P/8 w - - 0 1,a2b3,a2b3,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Skakbladet,https://www.yacpdb.org/#92859
+yacpdb-409668,8/1R1p4/8/k1NKp3/1p1p4/8/1PP1P3/8 w - - 0 1,e2e4,e2e4,3,"Dawson, Thomas Rayner",val,1913,Magyar Sakkujság,https://www.yacpdb.org/#409668
+yacpdb-229386,K3N3/1N1p1B2/2k5/B7/1pP4P/5b2/2n3n1/4b2q w - - 0 1,e8c7,e8c7,3,"Dawson, Thomas Rayner",val,1922,Good Companions,https://www.yacpdb.org/#229386
+yacpdb-580217,2Nr1kBB/1R3P1p/2p1p2p/2Pp3P/1K1P4/3N4/8/8 w - - 0 1,d3e5,d3e5,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Schweizerische Schachzeitung,https://www.yacpdb.org/#580217
+yacpdb-429369,8/1K2p3/1p6/3k1B2/5pP1/B7/PQP1r3/4R3 w - - 0 1,c2c3,c2c3,2,"Куббель, Карл Артур Леонид Иванович",train,1925,Шахматы,https://www.yacpdb.org/#429369
+yacpdb-457904,1r1nR2B/2NpN2Q/b2P1KBp/2p5/2pk1P1R/1pr1p3/2p5/4n3 w - - 0 1,g6d3,g6d3,2,"Куббель, Карл Артур Леонид Иванович",train,1928,Magyar Sakkvilág,https://www.yacpdb.org/#457904
+yacpdb-122265,nn4K1/5p2/1P2B1k1/Q3P3/5P1R/bp2p2p/qP2PPp1/8 w - - 0 1,a5e1,a5e1,3,"Куббель, Карл Артур Леонид Иванович",train,1922,Шахматы,https://www.yacpdb.org/#122265
+yacpdb-227820,1n6/Q7/2nPrP2/2PkB2R/2r1NP2/2P1p1K1/3P1P2/2bR3B w - - 0 1,d2d4,d2d4,2,"Куббель, Карл Артур Леонид Иванович",train,1929,De Problemist,https://www.yacpdb.org/#227820
+yacpdb-120039,8/7P/4Qn2/5N1k/4N2p/8/8/5K2 w - - 0 1,f5e7,f5e7,2,"Куббель, Карл Артур Леонид Иванович",train,1909,Шахматное обозрение,https://www.yacpdb.org/#120039
+yacpdb-121380,3k3K/1P3Q1p/1nb5/1p1pP3/5B2/5npq/8/2r5 w - - 0 1,e5e6,e5e6,2,"Куббель, Карл Артур Леонид Иванович",train,1904,Deutsche Schachzeitung,https://www.yacpdb.org/#121380
+yacpdb-127330,8/5k2/1R6/8/8/6R1/2K5/8 w - - 0 1,g3a3,g3a3,3,"Dawson, Thomas Rayner",val,1922,The Pittsburgh Sun,https://www.yacpdb.org/#127330
+yacpdb-122250,8/QR6/3bP3/3k2p1/3P2P1/1p1P4/8/1K5n w - - 0 1,b7b6,b7b6,3,"Куббель, Карл Артур Леонид Иванович",train,1930,Neue Leipziger Zeitung,https://www.yacpdb.org/#122250
+yacpdb-183916,n1N5/8/8/8/kPK5/6p1/1P4p1/6B1 w - - 0 1,b4b5,b4b5,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Neues Wochenschach,https://www.yacpdb.org/#183916
+yacpdb-92819,8/1r6/1R6/7N/6b1/1Q3N1k/4nK2/8 w - - 0 1,b6h6,b6h6,2,"Куббель, Карл Артур Леонид Иванович",train,1909,Шахматное обозрение,https://www.yacpdb.org/#92819
+yacpdb-429902,4K1b1/3R2Pk/4p2b/6pQ/6P1/8/8/8 w - - 0 1,e8d8,e8d8,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Шахматный листок,https://www.yacpdb.org/#429902
+yacpdb-450713,8/1p4P1/p7/k3p3/3p4/K3p1P1/7Q/1R3b2 w - - 0 1,h2h1,h2h1,3,"Lasker, Emanuel",train,1906,Daily Mirror,https://www.yacpdb.org/#450713
+yacpdb-120348,6B1/Np4p1/3p4/3R3r/2kp4/K4R1p/3p1N2/1b6 w - - 0 1,f3f7,f3f7,2,"Куббель, Карл Артур Леонид Иванович",train,1911,Právo lidu,https://www.yacpdb.org/#120348
+yacpdb-213970,8/pbn5/pkrR4/1rRp4/1Qp5/2B5/3K4/8 w - - 0 1,c3d4,c3d4,2,"Dawson, Thomas Rayner",val,1914,The Pittsburgh Gazette Times,https://www.yacpdb.org/#213970
+yacpdb-120201,2K5/NN2Q3/8/3P4/kPb3p1/p5P1/B7/8 w - - 0 1,e7e4,e7e4,2,"Куббель, Карл Артур Леонид Иванович",train,1909,Deutsche Schachzeitung,https://www.yacpdb.org/#120201
+yacpdb-114724,2b3nK/3p4/3P1pkp/5R2/Q1P5/5BP1/1b3P2/8 w - - 0 1,a4d1,a4d1,3,"Куббель, Карл Артур Леонид Иванович",train,1924,Шахматы,https://www.yacpdb.org/#114724
+yacpdb-636148,2k2K2/1p2B3/N1p5/2Q1N3/n7/8/8/8 w - - 0 1,e5d7,e5d7,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Речь (Санкт-Петербург),https://www.yacpdb.org/#636148
+yacpdb-114722,5r2/2pb1r2/8/4p1p1/p7/7p/1QR2p2/KR2Nk2 w - - 0 1,c2c3,c2c3,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Národní osvobození,https://www.yacpdb.org/#114722
+yacpdb-182700,8/3B4/8/3Np1p1/n3P1Qp/3pP2P/1n1pqpp1/1K1kbrrb w - - 0 1,g4f5,g4f5,3,"Dawson, Thomas Rayner",val,1919,Daily Mercury,https://www.yacpdb.org/#182700
+yacpdb-92779,1q6/8/3NP2n/1Qn1k1P1/p3P3/2NpP3/B7/BK6 w - - 0 1,b5b7,b5b7,2,"Куббель, Карл Артур Леонид Иванович",train,1928,Правда Востока,https://www.yacpdb.org/#92779
+yacpdb-114704,1QB3n1/3N3p/1p5P/8/4k1n1/2P3P1/3K2P1/8 w - - 0 1,b8c7,b8c7,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Časopis českých šachistů,https://www.yacpdb.org/#114704
+yacpdb-127548,8/5N2/8/3p3p/5p2/5K2/5B2/5k2 w - - 0 1,f7e5,f7e5,3,"Dawson, Thomas Rayner",val,1924,Allgemeine Zeitung (Chemnitz),https://www.yacpdb.org/#127548
+yacpdb-539565,8/8/2p3p1/4p1P1/1BPk3P/3pr3/1P1N1Qn1/3K4 w - - 0 1,b4d6,b4d6,3,"Куббель, Карл Артур Леонид Иванович",train,1927,Задачи и этюды,https://www.yacpdb.org/#539565
+yacpdb-92740,nK1N4/4B1p1/pk6/p6r/8/3Bpr2/3P3n/6Q1 w - - 0 1,d3f5,d3f5,3,"Куббель, Карл Артур Леонид Иванович",train,1923,Шахматный листок,https://www.yacpdb.org/#92740
+yacpdb-334754,6N1/2N1p1nn/1Q1b2p1/4k3/3rP3/3p4/3B3K/4R3 w - - 0 1,g8h6,g8h6,2,"Куббель, Карл Артур Леонид Иванович",train,1913,Deutsche Schachzeitung,https://www.yacpdb.org/#334754
+yacpdb-92865,2K1Q3/8/5p2/5N2/5p2/1p1P1NpB/1P2Pprp/5k2 w - - 0 1,d3d4,d3d4,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Deutsche Schachzeitung,https://www.yacpdb.org/#92865
+yacpdb-637552,1K6/2B5/2k1Bp2/8/1p6/1P2R3/1P6/8 w - - 0 1,e6c4,e6c4,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Dělnická besídka,https://www.yacpdb.org/#637552
+yacpdb-125851,1K6/8/8/NkN1R3/8/8/2P5/8 w - - 0 1,a5b3,a5b3,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Речь (Санкт-Петербург),https://www.yacpdb.org/#125851
+yacpdb-563951,8/2P5/p1B5/k1Nr1bQR/7p/8/K1N5/8 w - - 0 1,c7c8n,c7c8n,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Die Schwalbe,https://www.yacpdb.org/#563951
+yacpdb-182016,5B2/8/K1B1p3/2P2p2/1k6/3P4/1PPprr2/8 w - - 0 1,c6f3,c6f3,3,"Куббель, Карл Артур Леонид Иванович",train,1922,Шахматы,https://www.yacpdb.org/#182016
+yacpdb-617234,Q7/7K/4p3/2p1P3/2Pk2N1/1P6/1P2P3/4n3 w - - 0 1,a8h1,a8h1,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Deutsches Wochenschach,https://www.yacpdb.org/#617234
+yacpdb-36173,5R2/2B1qN2/2BR2P1/8/1K2Pkpp/3pp3/6Q1/5N2 w - - 0 1,f1g3,f1g3,2,"Куббель, Карл Артур Леонид Иванович",train,1928,64,https://www.yacpdb.org/#36173
+yacpdb-429801,8/rP1p4/np3P2/4kPK1/5p2/2Pp4/1P4NB/2Q5 w - - 0 1,c1h1,c1h1,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Шахматный листок,https://www.yacpdb.org/#429801
+yacpdb-87194,6N1/3pQ1PK/2b3P1/r2p2pk/q1p3p1/rp4P1/4PP2/b7 w - - 0 1,e7f6,e7f6,3,"Dawson, Thomas Rayner",val,1922,Good Companions,https://www.yacpdb.org/#87194
+yacpdb-564111,8/3n4/5bp1/nR1PPkP1/p6p/rN1NBB1K/2Q2RPP/q7 w - - 0 1,d5d6,d5d6,2,"Куббель, Карл Артур Леонид Иванович",train,1929,Dresdner Volkszeitung,https://www.yacpdb.org/#564111
+yacpdb-92874,8/3QNN2/4Pk2/7P/3P4/6Pb/3K4/8 w - - 0 1,e7f5,e7f5,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Národní politika,https://www.yacpdb.org/#92874
+yacpdb-182015,8/8/K4P2/4p3/pN1p4/Bk1P1N2/1P1R4/6r1 w - - 0 1,d2h2,d2h2,3,"Куббель, Карл Артур Леонид Иванович",train,1916,Новое время (Санкт-Петербург),https://www.yacpdb.org/#182015
+yacpdb-92861,n2N4/3p1rp1/p1PNp3/k7/p7/B4p2/K1P1P3/8 w - - 0 1,a3c5,a3c5,3,"Куббель, Карл Артур Леонид Иванович",train,1906,Rigaer Tageblatt,https://www.yacpdb.org/#92861
+yacpdb-104493,8/8/8/8/pp3K2/1P1P1P2/4R1p1/2RB1k1b w - - 0 1,e2a2,e2a2,3,"Куббель, Карл Артур Леонид Иванович",train,1922,Шахматы,https://www.yacpdb.org/#104493
+yacpdb-92762,3R4/7p/2P1p2P/p1P1k2P/P3B2p/P4Q1P/8/4K2n w - - 0 1,e4d5,e4d5,3,"Куббель, Карл Артур Леонид Иванович",train,1929,La Nau,https://www.yacpdb.org/#92762
+yacpdb-122261,b7/2r1pR2/3p2p1/1p3PP1/4kB2/1Kp1N1P1/8/3Q4 w - - 0 1,e3c4,e3c4,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Evening Standard,https://www.yacpdb.org/#122261
+yacpdb-89921,8/8/8/7R/2k5/7R/3K4/8 w - - 0 1,h3h4,h3h4,3,"Horwitz, Bernhard",train,1848,The Illustrated London News,https://www.yacpdb.org/#89921
+yacpdb-92780,5r2/5r2/8/R1N4R/1n1kP1bp/3P4/3P2Q1/nK2B1N1 w - - 0 1,g2h3,g2h3,2,"Куббель, Карл Артур Леонид Иванович",train,1928,Вечерняя Москва,https://www.yacpdb.org/#92780
+yacpdb-679435,8/Q7/nB1K4/1B6/1p2P3/k7/6R1/8 w - - 0 1,b6g1,b6g1,2,"Куббель, Карл Артур Леонид Иванович",train,1909,Deutsche Arbeiter-Schachzeitung,https://www.yacpdb.org/#679435
+yacpdb-60386,5K2/5p2/1pp4p/8/1p2kNB1/3np1Q1/3R3n/B3r3 w - - 0 1,f4e6,f4e6,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Prager Presse,https://www.yacpdb.org/#60386
+yacpdb-450714,2K5/4p3/3pN2P/5k2/Q5N1/8/6P1/8 w - - 0 1,a4e8,a4e8,3,"Lasker, Emanuel",train,1907,Lasker's Chess Magazine,https://www.yacpdb.org/#450714
+yacpdb-588201,3K4/3Q4/1p4p1/bP6/Rp2NpP1/1PpRpP2/2p1N3/1kB5 w - - 0 1,d7h7,d7h7,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Schweizerische Schachzeitung,https://www.yacpdb.org/#588201
+yacpdb-419223,2B3nr/1K3Pbp/5k2/4N2p/7p/4Q1p1/8/8 w - - 0 1,e3d4,e3d4,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Schweizerische Schachzeitung,https://www.yacpdb.org/#419223
+yacpdb-238811,r3k3/3qpR2/PnQ2pK1/3R4/B1p2B2/8/8/8 w q - 0 1,c6e6,c6e6,2,"Dawson, Thomas Rayner",val,1930,The Problemist,https://www.yacpdb.org/#238811
+yacpdb-92818,6Bk/4NR2/5n2/1Q2n3/8/8/6K1/8 w - - 0 1,b5b2,b5b2,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Národní politika,https://www.yacpdb.org/#92818
+yacpdb-205577,2k2K2/2P4N/2PP2Pp/3pp3/3p1p2/2p2r2/5bb1/2n3q1 w - - 0 1,h7f6,h7f6,3,"Dawson, Thomas Rayner",val,1924,Western Morning News,https://www.yacpdb.org/#205577
+yacpdb-682631,8/pPp4Q/B1k2B2/4PP2/1P6/2P5/8/7K w - - 0 1,h7g6,h7g6,2,"Куббель, Карл Артур Леонид Иванович",train,1911,Новое время (Санкт-Петербург),https://www.yacpdb.org/#682631
+yacpdb-185650,1N2Kn2/4n3/1p2Nb2/2PPk3/8/5Q2/2P3P1/4r3 w - - 0 1,g2g4,g2g4,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Deutsche Schachzeitung,https://www.yacpdb.org/#185650
+yacpdb-211005,6B1/K1p5/p3NPQ1/4k3/3p4/r2pp3/1B4P1/8 w - - 0 1,e6c5,e6c5,3,"Dawson, Thomas Rayner",val,1911,Southern Daily Post,https://www.yacpdb.org/#211005
+yacpdb-175559,8/Q2p4/n2P4/1BB5/1pP5/k4K2/6R1/8 w - - 0 1,c5g1,c5g1,2,"Куббель, Карл Артур Леонид Иванович",train,1909,Neue Arbeiterzeitung,https://www.yacpdb.org/#175559
+yacpdb-13642,4n3/Qp5R/2pp4/1N1kp1N1/2p5/4B3/4PP2/RK1n2b1 w - - 0 1,h7h1,h7h1,2,"Куббель, Карл Артур Леонид Иванович",train,1928,Задачи и этюды,https://www.yacpdb.org/#13642
+yacpdb-92775,2B1b3/3R2Pq/5p1N/1prPkppp/1N2n3/p1PK2P1/pQ5B/4R3 w - - 0 1,d3e2,d3e2,2,"Куббель, Карл Артур Леонид Иванович",train,1925,64. Шахматы и шашки в рабочем клубе,https://www.yacpdb.org/#92775
+yacpdb-173742,3K4/2N5/2pp4/p1kn2Q1/2p5/P3R3/8/8 w - - 0 1,g5g1,g5g1,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Deutsche Schachzeitung,https://www.yacpdb.org/#173742
+yacpdb-617426,8/5pr1/6P1/p5P1/K1pp2N1/4p3/5PR1/5B1k w - - 0 1,g4e5,g4e5,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Deutsches Wochenschach,https://www.yacpdb.org/#617426
+yacpdb-120057,1Q4nb/3bP3/1p3kP1/3P1p1K/1BP1pp2/8/8/8 w - - 0 1,b8a7,b8a7,2,"Куббель, Карл Артур Леонид Иванович",train,1911,Vers u. Blon,https://www.yacpdb.org/#120057
+yacpdb-334756,8/3NpK1p/3pP3/1P4p1/4k3/Q1p1P1p1/2P3P1/bB3N1n w - - 0 1,a3c1,a3c1,3,"Куббель, Карл Артур Леонид Иванович",train,1913,Deutsche Schachzeitung,https://www.yacpdb.org/#334756
+yacpdb-211741,8/1K1N4/2pN1p2/2Pk1Pnb/8/2Pp2P1/2ppPP2/2bq4 w - - 0 1,b7a6,b7a6,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Deutsche Schachblätter,https://www.yacpdb.org/#211741
+yacpdb-87210,1nK1B3/2Np3p/n1kN4/4P3/P7/Br6/3b4/6QR w - - 0 1,d6c4,d6c4,2,"Dawson, Thomas Rayner",val,1929,British Chess Problem Society,https://www.yacpdb.org/#87210
+yacpdb-636394,8/6N1/R6P/4p3/4PPkP/3p4/3P2K1/8 w - - 0 1,g7f5,g7f5,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Речь (Санкт-Петербург),https://www.yacpdb.org/#636394
+yacpdb-122249,8/2p5/K1p5/2Rp4/3k4/3pp1B1/3N3n/b3n1Q1 w - - 0 1,g3h4,g3h4,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Neue Leipziger Zeitung,https://www.yacpdb.org/#122249
+yacpdb-429756,4kBB1/K3P3/1N1p1p1P/1p1p1p2/p7/4N2p/3r1r2/3nb3 w - - 0 1,h6h7,h6h7,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Шахматный листок,https://www.yacpdb.org/#429756
+yacpdb-531884,4N1KB/8/3rB2p/2r3p1/1bP1kNp1/3qp1P1/2p1P2n/5Q2 w - - 0 1,f4d5,f4d5,3,"Dawson, Thomas Rayner",val,1925,Die Schwalbe,https://www.yacpdb.org/#531884
+yacpdb-122301,2B5/6p1/K2B2P1/pN1k2P1/p3p3/1N2pp2/1PP3n1/4q1nQ w - - 0 1,h1h4,h1h4,3,"Куббель, Карл Артур Леонид Иванович",train,1925,L'Alfiere di Re,https://www.yacpdb.org/#122301
+yacpdb-114728,B6b/2B2p1r/p2p4/2pN1P1n/k1rn1p1P/Pp5K/1P2P1Q1/8 w - - 0 1,g2e4,g2e4,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Świat Szachowy,https://www.yacpdb.org/#114728
+yacpdb-53517,B7/4B1p1/4P3/4kP1P/pqpN4/1b4p1/2PPKP2/Q7 w - - 0 1,e2f3,e2f3,3,"Куббель, Карл Артур Леонид Иванович",train,1925,British Chess Problem Society,https://www.yacpdb.org/#53517
+yacpdb-126170,8/1pp1K3/8/1kB5/3Q4/8/1P6/8 w - - 0 1,c5b6,c5b6,3,"Куббель, Карл Артур Леонид Иванович",train,1911,"Schachprobleme. Weiß: Dame und ein Läufer
+",https://www.yacpdb.org/#126170
+yacpdb-92781,1NBb1N2/r4b1n/2QP2p1/1nP1k1p1/8/p3P3/1q1P2RK/B4R2 w - - 0 1,c8e6,c8e6,2,"Куббель, Карл Артур Леонид Иванович",train,1928,Задачи и этюды,https://www.yacpdb.org/#92781
+yacpdb-198325,1K4n1/2R5/3kp2p/R6r/1p5r/NB5p/1Q4b1/4b2q w - - 0 1,b2e2,b2e2,2,"Dawson, Thomas Rayner",val,1922,Indian Chess Magazine,https://www.yacpdb.org/#198325
+yacpdb-186285,8/2p2Kn1/2B1NR1p/qN2kp2/3p1b2/p6r/3p2rp/3Q4 w - - 0 1,d1b1,d1b1,3,"Куббель, Карл Артур Леонид Иванович",train,1925,Národní politika,https://www.yacpdb.org/#186285
+yacpdb-122245,8/1p6/bP3p2/1pK1kP2/2p3P1/5p1N/3P1N2/5B2 w - - 0 1,f1d3,f1d3,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Münchener Zeitung,https://www.yacpdb.org/#122245
+yacpdb-334230,6R1/8/8/8/6N1/4p2p/4K3/7k w - - 0 1,g4e5,g4e5,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Речь (Санкт-Петербург),https://www.yacpdb.org/#334230
+yacpdb-171638,2R5/8/2N2r2/4N3/1p6/1Pk2p1R/2P5/2K5 w - - 0 1,e5f3,e5f3,2,"Куббель, Карл Артур Леонид Иванович",train,1917,Tidskrift för Schack,https://www.yacpdb.org/#171638
+yacpdb-332316,8/2p5/k1p5/2pp4/K1p5/3p3B/2P5/RR6 w - - 0 1,a4a3,a4a3,3,"Dawson, Thomas Rayner",val,1912,The Pittsburgh Gazette Times,https://www.yacpdb.org/#332316
+yacpdb-36170,Kn2nr2/2p1R3/8/pQ1p4/r7/bB2B3/3p2pN/4k3 w - - 0 1,b5b4,b5b4,2,"Куббель, Карл Артур Леонид Иванович",train,1922,Kagans Neueste Schachnachrichten,https://www.yacpdb.org/#36170
+yacpdb-53515,8/8/1K6/1pP1NPPb/1p1kP2R/P2P4/1P3P2/n6Q w - - 0 1,h4g4,h4g4,3,"Куббель, Карл Артур Леонид Иванович",train,1916,Stockholms Schacksällskap,https://www.yacpdb.org/#53515
+yacpdb-39548,8/3n4/8/4p1Kb/1Nn1k1p1/1N2B1Q1/5PP1/8 w - - 0 1,g3h4,g3h4,2,"Куббель, Карл Артур Леонид Иванович",train,1910,Rigaer Tageblatt,https://www.yacpdb.org/#39548
+yacpdb-125948,8/Q1p5/8/1k1Bn3/8/2P5/8/1K6 w - - 0 1,d5b7,d5b7,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Нарвский листок,https://www.yacpdb.org/#125948
+yacpdb-529704,b3BN2/5p2/1p3P2/1p1k4/1Pp1p3/2P1P3/3P2KB/8 w - - 0 1,d2d4,d2d4,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Шахматное обозрение,https://www.yacpdb.org/#529704
+yacpdb-92767,Q7/3p3P/1K1Pk3/4P1nr/2p3P1/5N2/3P4/8 w - - 0 1,d2d4,d2d4,2,"Куббель, Карл Артур Леонид Иванович",train,1907,Düna-Zeitung,https://www.yacpdb.org/#92767
+yacpdb-266716,3n4/3p4/2nB4/1K5Q/4k3/1N2p3/8/3N4 w - - 0 1,d6g3,d6g3,3,"Куббель, Карл Артур Леонид Иванович",train,1905,Rigaer Tageblatt,https://www.yacpdb.org/#266716
+yacpdb-636230,8/4rp1K/4pB2/4R3/p2kp2p/1Pp4Q/P2pP3/3b2b1 w - - 0 1,a2a3,a2a3,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Речь (Санкт-Петербург),https://www.yacpdb.org/#636230
+yacpdb-264240,n3N3/pb6/1p6/1P1k1P2/3B4/3BP3/1P4P1/2K5 w - - 0 1,b2b3,b2b3,3,"Dawson, Thomas Rayner",val,1915,The Times,https://www.yacpdb.org/#264240
+yacpdb-560811,8/8/pP6/bp1P3b/rk1pRN1Q/p2P4/P7/1K6 w - - 0 1,e4e8,e4e8,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Задачи и этюды,https://www.yacpdb.org/#560811
+yacpdb-183873,6b1/8/1p1pn3/1Bk1b1R1/P2NP3/P1K1P1q1/3Pr3/3Q4 w - - 0 1,d1c1,d1c1,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Deutsche Schachzeitung,https://www.yacpdb.org/#183873
+yacpdb-181809,r5r1/n7/1Pp1PR2/p1Pk4/K2P4/3BP3/2N4b/7b w - - 0 1,a4b3,a4b3,3,"Куббель, Карл Артур Леонид Иванович",train,1926,64. Шахматы и шашки в рабочем клубе,https://www.yacpdb.org/#181809
+yacpdb-114703,4Q3/2B4p/5p2/1P1b1k1p/KP4pP/pp1Pp1pr/5bN1/7q w - - 0 1,e8e7,e8e7,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Časopis českých šachistů,https://www.yacpdb.org/#114703
+yacpdb-125867,8/8/8/4R3/8/4Q1p1/1p3Nk1/1K6 w - - 0 1,e5f5,e5f5,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Schweizerische Schachzeitung,https://www.yacpdb.org/#125867
+yacpdb-238794,7B/6R1/4pp2/2P1kp2/1N6/2n1P3/1n1N4/K7 w - - 0 1,g7g6,g7g6,2,"Dawson, Thomas Rayner",val,1930,The Problemist Fairy Chess Supplement,https://www.yacpdb.org/#238794
+yacpdb-114697,7b/2R1Q1Pr/Kp2N2p/PP2k2P/8/8/P4P2/8 w - - 0 1,c7c4,c7c4,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Deutsche Schachblätter,https://www.yacpdb.org/#114697
+yacpdb-93049,8/8/8/4K1p1/8/RB6/3B2k1/1R6 w - - 0 1,b1b2,b1b2,3,"Lasker, Emanuel",train,1903,Checkmate,https://www.yacpdb.org/#93049
+yacpdb-129823,8/8/KP1k1B2/5P2/2R5/8/8/8 w - - 0 1,b6b7,b6b7,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Das Kleine Blatt,https://www.yacpdb.org/#129823
+yacpdb-244949,5n2/2R1PR1p/Np1k2pK/1p2p1P1/b3p3/1p2P3/1P6/8 w - - 0 1,a6b4,a6b4,2,"Куббель, Карл Артур Леонид Иванович",train,1928,Münchener Zeitung,https://www.yacpdb.org/#244949
+yacpdb-587375,Nn6/2B3Rp/2R3pP/b2k3p/B2P3K/2p1PP1N/2P1n3/8 w - - 0 1,h3g5,h3g5,2,"Dawson, Thomas Rayner",val,1918,The Illustrated London News,https://www.yacpdb.org/#587375
+yacpdb-114721,b4K2/3p2B1/5NP1/Q1pB4/P2k4/P3ppP1/3p4/1nb5 w - - 0 1,a5a6,a5a6,3,"Куббель, Карл Артур Леонид Иванович",train,1912,Magyar Sakkvilág,https://www.yacpdb.org/#114721
+yacpdb-114708,8/3BQp1r/3N1p2/K1pk3p/8/8/3p1P2/2b5 w - - 0 1,d7f5,d7f5,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Časopis českých šachistů,https://www.yacpdb.org/#114708
+yacpdb-212546,5N1k/4N1p1/7P/2p1PP1K/r2p4/8/8/8 w - - 0 1,e5e6,e5e6,3,"Куббель, Карл Артур Леонид Иванович",train,1917,The White Knights,https://www.yacpdb.org/#212546
+yacpdb-176307,5K2/8/5Q1n/1R6/3P4/5P1N/3B4/3q1k1B w - - 0 1,f6a6,f6a6,2,"Куббель, Карл Артур Леонид Иванович",train,1910,Современное слово (Санкт-Петербург),https://www.yacpdb.org/#176307
+yacpdb-621722,8/2n2ppp/2N2kb1/K1B2rN1/2p2R1P/1p6/8/5Q2 w - - 0 1,f1h3,f1h3,2,"Dawson, Thomas Rayner",val,1914,Eskilstuna-Kuriren,https://www.yacpdb.org/#621722
+yacpdb-181457,n1N2n2/3p1rp1/p1PNp3/k7/p7/B4p2/K1P1P3/8 w - - 0 1,e2e4,e2e4,3,"Куббель, Карл Артур Леонид Иванович",train,1906,Rigaer Tageblatt,https://www.yacpdb.org/#181457
+yacpdb-184573,7b/R7/1p1P4/pR6/k1Pp4/3K4/1P6/8 w - - 0 1,b2b4,b2b4,3,"Куббель, Карл Артур Леонид Иванович",train,1912,Magyar Sakkujság,https://www.yacpdb.org/#184573
+yacpdb-104937,7B/6R1/4k3/2P2p2/8/1KN5/5N2/8 w - - 0 1,c3e2,c3e2,3,"Куббель, Карл Артур Леонид Иванович",train,1924,České slovo,https://www.yacpdb.org/#104937
+yacpdb-523602,8/8/pp6/kp6/4pB2/1P6/1K3R2/8 w - - 0 1,f4g3,f4g3,3,"Троицкий, Алексей Алексеевич",train,1897,Новое время (Санкт-Петербург),https://www.yacpdb.org/#523602
+yacpdb-125864,8/3R4/6k1/6P1/6R1/5PN1/4K3/8 w - - 0 1,g3h5,g3h5,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Rigaer Tageblatt,https://www.yacpdb.org/#125864
+yacpdb-594153,1Kn5/7R/2p3p1/2p2p2/2kr4/1R3Q2/4P3/8 w - - 0 1,h7h4,h7h4,3,"Куббель, Карл Артур Леонид Иванович",train,1917,Нива,https://www.yacpdb.org/#594153
+yacpdb-331784,2B3bq/2p3p1/6Qn/3P1nP1/4kp2/P4N2/2PP2P1/2K5 w - - 0 1,c8a6,c8a6,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Тихоокеанская звезда,https://www.yacpdb.org/#331784
+yacpdb-13644,n7/Q2p4/3P2K1/Bk6/1N6/1P1P4/4B3/1b6 w - - 0 1,a7f2,a7f2,2,"Куббель, Карл Артур Леонид Иванович",train,1905,Rigaer Tageblatt,https://www.yacpdb.org/#13644
+yacpdb-457970,8/2p5/2p1B3/2p1p3/n1NpN1n1/P2k2Pb/P2P2p1/3Q2K1 w - - 0 1,e6f5,e6f5,2,"Dawson, Thomas Rayner",val,1929,Magyar Sakkvilág,https://www.yacpdb.org/#457970
+yacpdb-671939,8/1p3p2/PP3K2/P1Pk4/2p5/Q1R1P3/1P6/8 w - - 0 1,a3a4,a3a4,3,"Dawson, Thomas Rayner",val,1912,Deutsches Wochenschach,https://www.yacpdb.org/#671939
+yacpdb-92748,8/6B1/2r2N2/8/2pkBP2/Q1n5/3p1p2/5NnK w - - 0 1,f1g3,f1g3,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Новое время (Санкт-Петербург),https://www.yacpdb.org/#92748
+yacpdb-92863,1n4b1/b5K1/pP3p2/2Nk1P1p/B2p4/2Rp2Q1/5P2/2N5 w - - 0 1,c1e2,c1e2,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Schweizerische Schachzeitung,https://www.yacpdb.org/#92863
+yacpdb-92877,8/6Q1/3B4/7k/2K4p/7n/3p2P1/6nR w - - 0 1,d6f4,d6f4,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Národní politika,https://www.yacpdb.org/#92877
+yacpdb-412232,8/p1PkP3/p7/P3P2K/2pP4/2P5/Q7/8 w - - 0 1,a2c2,a2c2,3,"Куббель, Карл Артур Леонид Иванович",train,1926,64. Шахматы и шашки в рабочем клубе,https://www.yacpdb.org/#412232
+yacpdb-594209,8/3n4/1pB5/pr6/kpR1P3/1p6/1P1N4/1K6 w - - 0 1,c4c5,c4c5,3,"Куббель, Карл Артур Леонид Иванович",train,1917,Нива,https://www.yacpdb.org/#594209
+yacpdb-221818,4k2r/1p2pNpB/7R/1K1Q2Pr/8/8/8/8 w k - 0 1,h7g6,h7g6,2,"Dawson, Thomas Rayner",val,1925,Allgemeine Zeitung (Chemnitz),https://www.yacpdb.org/#221818
+yacpdb-120090,1N1r4/k1P4R/1Np5/8/7r/1Q1p4/3K2b1/8 w - - 0 1,b3c4,b3c4,2,"Куббель, Карл Артур Леонид Иванович",train,1911,Rostocker Zeitung,https://www.yacpdb.org/#120090
+yacpdb-183059,8/3p1r2/1P1P2Q1/3Nk2p/1KP5/4P3/2p2P2/8 w - - 0 1,d5f6,d5f6,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Deutsche Schachzeitung,https://www.yacpdb.org/#183059
+yacpdb-181617,1R1r4/p3p3/k1N1p3/p1P1P3/P2pB3/K2P4/8/8 w - - 0 1,b8b5,b8b5,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Шахматный листок,https://www.yacpdb.org/#181617
+yacpdb-266710,5b2/1KpQn1p1/3p1P2/3kN3/P2P1p2/2p3n1/2B2P2/3R3b w - - 0 1,e5f3,e5f3,3,"Куббель, Карл Артур Леонид Иванович",train,1913,Deutsche Schachzeitung,https://www.yacpdb.org/#266710
+yacpdb-36176,3R4/8/5ppB/K2N2rb/1P2P3/prpB1P2/Nb1kP1R1/6Q1 w - - 0 1,d3b5,d3b5,2,"Куббель, Карл Артур Леонид Иванович",train,1927,Kagans Neueste Schachnachrichten,https://www.yacpdb.org/#36176
+yacpdb-587171,B2k4/4p3/4R3/1P6/5B2/3K4/8/8 w - - 0 1,a8c6,a8c6,3,"Dawson, Thomas Rayner",val,1914,The Illustrated London News,https://www.yacpdb.org/#587171
+yacpdb-120044,1Qr1R2n/2P5/q2k1N2/1Pp5/1r5p/4nN1K/8/8 w - - 0 1,f3g5,f3g5,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Bohemia,https://www.yacpdb.org/#120044
+yacpdb-340857,6B1/4p3/3PK1pk/4B2p/7p/7P/8/8 w - - 0 1,d6d7,d6d7,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Právo lidu,https://www.yacpdb.org/#340857
+yacpdb-183875,2N3B1/5n1p/7P/2kp1R2/3N1p2/2K2P1p/7P/8 w - - 0 1,f5h5,f5h5,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Шахматный листок,https://www.yacpdb.org/#183875
+yacpdb-127711,8/8/8/6K1/5Q2/4N3/3k4/2N5 w - - 0 1,f4c4,f4c4,2,"Dawson, Thomas Rayner",val,1924,The Chess Amateur,https://www.yacpdb.org/#127711
+yacpdb-266739,q2b1NK1/2p1BR2/1p4Pp/4k3/1N1p3r/3P2P1/1nQ5/7b w - - 0 1,g3g4,g3g4,3,"Куббель, Карл Артур Леонид Иванович",train,1928,La Liberté,https://www.yacpdb.org/#266739
+yacpdb-266750,8/4p3/2B3P1/P5pQ/2kpp3/3N4/1P6/3K4 w - - 0 1,h5f3,h5f3,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Schweizerische Schachzeitung,https://www.yacpdb.org/#266750
+yacpdb-92827,8/8/6p1/6K1/2p3P1/5RPk/5R2/8 w - - 0 1,f3a3,f3a3,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Deutsches Wochenschach,https://www.yacpdb.org/#92827
+yacpdb-464258,4K3/1b6/p6Q/3kN2R/rP2q2p/1PPp1P2/6n1/8 w - - 0 1,e8d8,e8d8,3,"Куббель, Карл Артур Леонид Иванович",train,1917,Tidskrift för Schack,https://www.yacpdb.org/#464258
+yacpdb-266735,8/2p2ppP/Q4B2/5k1B/1pP5/8/4PPP1/5nK1 w - - 0 1,a6c6,a6c6,3,"Куббель, Карл Артур Леонид Иванович",train,1906,Одесские новости,https://www.yacpdb.org/#266735
+yacpdb-244933,8/8/1p4RQ/2k2N2/p2p4/N1p2r2/K3p3/7B w - - 0 1,g6g5,g6g5,2,"Куббель, Карл Артур Леонид Иванович",train,1909,La Stratégie,https://www.yacpdb.org/#244933
+yacpdb-13636,6N1/3p4/1p1Pk2N/1K1R2P1/3Q1br1/B2P3B/3pq1rp/2n1R3 w - - 0 1,d4c4,d4c4,2,"Куббель, Карл Артур Леонид Иванович",train,1929,Skakbladet,https://www.yacpdb.org/#13636
+yacpdb-120640,8/7R/7N/6nk/7b/K2B4/8/2Q5 w - - 0 1,h7g7,h7g7,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Süddeutsche Schachblätter,https://www.yacpdb.org/#120640
+yacpdb-636233,8/8/8/1p5b/4B3/6p1/1K1B2R1/n2k3n w - - 0 1,d2b4,d2b4,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Речь (Санкт-Петербург),https://www.yacpdb.org/#636233
+yacpdb-123659,6B1/8/5Q2/8/2K1k3/8/8/8 w - - 0 1,g8e6,g8e6,3,"Horwitz, Bernhard",train,1851,The Chess Player,https://www.yacpdb.org/#123659
+yacpdb-668792,8/1B2p3/4Pp2/BpNP1P2/1Pk1p3/1N2P3/P1bP4/2K5 w - - 0 1,b3d4,b3d4,3,"Куббель, Карл Артур Леонид Иванович",train,1912,Rigasche Zeitung,https://www.yacpdb.org/#668792
+yacpdb-122241,1N2N3/1P3P2/K3kPP1/8/8/1p2Pp2/1P3P2/6R1 w - - 0 1,b8d7,b8d7,3,"Куббель, Карл Артур Леонид Иванович",train,1925,Wiener Schach-Zeitung,https://www.yacpdb.org/#122241
+yacpdb-431754,8/6p1/1K1PB1p1/2N1k3/4N2B/8/3P4/8 w - - 0 1,e4g5,e4g5,2,"Lasker, Emanuel",train,1895,The Baltimore News,https://www.yacpdb.org/#431754
+yacpdb-636150,8/5N1k/5K1P/2N1p3/6P1/4P3/8/8 w - - 0 1,c5d7,c5d7,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Речь (Санкт-Петербург),https://www.yacpdb.org/#636150
+yacpdb-186129,8/4p3/4Pp2/4pK2/8/8/p1p3R1/rbN2B1k w - - 0 1,f5g6,f5g6,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Rigaer Tageblatt,https://www.yacpdb.org/#186129
+yacpdb-187051,3k4/3P4/1P2P3/6K1/6P1/B1P5/5ppp/R6r w - - 0 1,a1f1,a1f1,3,"Куббель, Карл Артур Леонид Иванович",train,1916,Новое время (Санкт-Петербург),https://www.yacpdb.org/#187051
+yacpdb-188012,8/nB3N2/2r1N1pB/P5P1/1p1Pk3/1P4PK/3PP3/8 w - - 0 1,e6c7,e6c7,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Современное слово (Санкт-Петербург),https://www.yacpdb.org/#188012
+yacpdb-588398,2K5/8/2N2Q2/6p1/5ppb/1p4P1/bp1P2P1/kn2R3 w - - 0 1,c6d4,c6d4,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Schweizerische Schachzeitung,https://www.yacpdb.org/#588398
+yacpdb-92721,1B4n1/3B4/p2Pp1K1/R2bk1P1/5R2/4r1Q1/3PN1p1/b2n1r2 w - - 0 1,d7b5,d7b5,2,"Куббель, Карл Артур Леонид Иванович",train,1925,64,https://www.yacpdb.org/#92721
+yacpdb-218268,4n3/B3K2n/P5R1/2Nk4/p4P2/R1p4p/2B5/8 w - - 0 1,c5e6,c5e6,3,"Dawson, Thomas Rayner",val,1909,The Chess Amateur,https://www.yacpdb.org/#218268
+yacpdb-122254,2bn4/Q4p1K/p1PNp1pp/r3k1P1/1pR2N2/6B1/4r3/bq6 w - - 0 1,c4c2,c4c2,3,"Куббель, Карл Артур Леонид Иванович",train,1923,Шахматный листок,https://www.yacpdb.org/#122254
+yacpdb-199428,b1B5/Pn4B1/3P1r2/1N1k1p2/N7/5K2/4Q3/8 w - - 0 1,e2c2,e2c2,2,"Dawson, Thomas Rayner",val,1908,The Chess Amateur,https://www.yacpdb.org/#199428
+yacpdb-93699,2b5/2p5/3R4/3pkp2/Q1P2p2/B4K2/8/8 w - - 0 1,a4b5,a4b5,3,"Lasker, Emanuel",train,1903,Checkmate,https://www.yacpdb.org/#93699
+yacpdb-122244,1q3b1n/3N2p1/3p4/1rp2p2/1p2pk1p/8/3RB2K/6Q1 w - - 0 1,d2d5,d2d5,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Münchener Zeitung,https://www.yacpdb.org/#122244
+yacpdb-182593,K3k3/4p3/1PP1p1PP/p1pppppP/P6r/1P6/8/8 w - - 0 1,b3b4,b3b4,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Zlatá Praha,https://www.yacpdb.org/#182593
+yacpdb-13633,2N5/K7/p3pnRB/2P1k3/r3P2r/4Q1n1/3P4/1b2N2q w - - 0 1,c8e7,c8e7,2,"Куббель, Карл Артур Леонид Иванович",train,1909,The Pittsburgh Leader,https://www.yacpdb.org/#13633
+yacpdb-544634,1N3K2/Q7/n2p2N1/3k1P2/6b1/3Pn3/4PbP1/8 w - - 0 1,g2g3,g2g3,3,"Куббель, Карл Артур Леонид Иванович",train,1906,Rigasche Rundschau,https://www.yacpdb.org/#544634
+yacpdb-667651,k7/PR1NKb2/p3p1p1/4P3/Pp6/2p1pp2/3n2P1/Q7 w - - 0 1,a1f1,a1f1,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Bohemia,https://www.yacpdb.org/#667651
+yacpdb-92878,Q1n5/p7/p1P5/k3P3/8/K7/8/1R6 w - - 0 1,b1b7,b1b7,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Deutsches Wochenschach,https://www.yacpdb.org/#92878
+yacpdb-488168,8/8/Q5N1/2k1P3/8/2K5/8/8 w - - 0 1,g6h4,g6h4,3,"Horwitz, Bernhard",train,1846,The Illustrated London News,https://www.yacpdb.org/#488168
+yacpdb-512695,8/4B3/4Kp2/8/5k2/2R5/4PN2/8 w - - 0 1,e6f7,e6f7,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Süddeutsche Schachblätter,https://www.yacpdb.org/#512695
+yacpdb-127598,8/2K5/8/7k/8/1N6/8/6Q1 w - - 0 1,b3c5,b3c5,3,"Dawson, Thomas Rayner",val,1924,The Chess Amateur,https://www.yacpdb.org/#127598
+yacpdb-266728,5k1K/1pp1p2p/1p5p/1RB1p2Q/1rR2p2/b1P5/8/8 w - - 0 1,c5d6,c5d6,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Indonesisches Turnier,https://www.yacpdb.org/#266728
+yacpdb-52393,8/b7/4p3/4P2P/5BN1/3B1kP1/5N1p/7K w - - 0 1,f2e4,f2e4,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Schweizerische Schachzeitung,https://www.yacpdb.org/#52393
+yacpdb-126169,3K4/8/8/kp6/6Q1/8/1B6/8 w - - 0 1,g4f3,g4f3,3,"Куббель, Карл Артур Леонид Иванович",train,1911,Palkoska-Turnier,https://www.yacpdb.org/#126169
+yacpdb-171190,1n2r3/QK1p1Bn1/3NP3/1p1k4/1pN5/2b2P2/2P5/8 w - - 0 1,d6f5,d6f5,2,"Куббель, Карл Артур Леонид Иванович",train,1907,Düna-Zeitung,https://www.yacpdb.org/#171190
+yacpdb-126208,8/3K4/8/2k5/8/1Q6/8/B7 w - - 0 1,b3a4,b3a4,3,"Dawson, Thomas Rayner",val,1921,The Pittsburgh Sun,https://www.yacpdb.org/#126208
+yacpdb-5067,1nBQ4/3n4/N4p2/1r3r2/5p2/1P1kpP1N/1B4R1/7K w - - 0 1,d8e8,d8e8,2,"Dawson, Thomas Rayner",val,1922,Magyar Sakkvilág,https://www.yacpdb.org/#5067
+yacpdb-409317,3B4/8/2pp4/1PkP1R2/8/2PB4/5K2/8 w - - 0 1,d8a5,d8a5,3,"Куббель, Карл Артур Леонид Иванович",train,1911,Národní listy,https://www.yacpdb.org/#409317
+yacpdb-212928,rk3K2/p3pb1Q/8/N1R2P2/p2p3P/P1B5/8/3R4 w - - 0 1,h7g6,h7g6,2,"Dawson, Thomas Rayner",val,1911,The Belfast Northern Whig,https://www.yacpdb.org/#212928
+yacpdb-204116,q7/4p1n1/3p4/6P1/R2N1k2/2p2N2/5PQ1/2K5 w - - 0 1,f3h4,f3h4,2,"Lasker, Emanuel",train,1906,Lasker's Chess Magazine,https://www.yacpdb.org/#204116
+yacpdb-114715,3n1NQn/5P1P/3B1k1p/1P5p/2p5/r2p2N1/4P2K/8 w - - 0 1,d6b4,d6b4,3,"Куббель, Карл Артур Леонид Иванович",train,1924,Schek Glonev,https://www.yacpdb.org/#114715
+yacpdb-128698,6k1/8/6K1/8/8/8/8/6R1 w - - 0 1,g1f1,g1f1,2,"Dawson, Thomas Rayner",val,1927,Asymmetry,https://www.yacpdb.org/#128698
+yacpdb-660865,1K3N2/4p3/3k4/1P1p1p2/3Q4/4p1p1/P6b/7b w - - 0 1,a2a4,a2a4,3,"Куббель, Карл Артур Леонид Иванович",train,1906,St. Petersburger Zeitung,https://www.yacpdb.org/#660865
+yacpdb-607266,8/k7/B6p/Q2b2pr/2p4p/8/5K2/4B3 w - - 0 1,e1c3,e1c3,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Münchner Neueste Nachrichten,https://www.yacpdb.org/#607266
+yacpdb-92747,7K/7B/8/5Rp1/4k3/8/1BP2P2/8 w - - 0 1,b2a3,b2a3,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Deutsche Schachzeitung,https://www.yacpdb.org/#92747
+yacpdb-177550,8/4N1K1/8/B3Pp2/3k1P2/3P2p1/1P1RQ3/2q5 w - - 0 1,e2f1,e2f1,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Národní listy,https://www.yacpdb.org/#177550
+yacpdb-87204,3K4/p7/1N6/1k1P4/1b2P3/1R6/P2P4/6Q1 w - - 0 1,b6c8,b6c8,3,"Dawson, Thomas Rayner",val,1927,British Chess Problem Society,https://www.yacpdb.org/#87204
+yacpdb-667731,2N5/bK2NR1p/2R1pP2/1p2k3/1P3p1P/1Pn2P2/3PPp2/2r2q2 w - - 0 1,c6c4,c6c4,3,"Куббель, Карл Артур Леонид Иванович",train,1926,Шахматный вестник,https://www.yacpdb.org/#667731
+yacpdb-430104,4nRn1/2p5/2Pp1P1p/3Pk2P/4p2K/4P3/3Q4/8 w - - 0 1,f6f7,f6f7,3,"Куббель, Карл Артур Леонид Иванович",train,1922,Шахматы,https://www.yacpdb.org/#430104
+yacpdb-621723,7k/4NR2/6p1/5PP1/8/8/5Pp1/6Kb w - - 0 1,f2f3,f2f3,3,"Dawson, Thomas Rayner",val,1914,Eskilstuna-Kuriren,https://www.yacpdb.org/#621723
+yacpdb-266700,4KQ2/2p2N1p/2P2p1P/3P4/P1pkP2P/2p5/2B1R2p/6br w - - 0 1,f7e5,f7e5,3,"Куббель, Карл Артур Леонид Иванович",train,1916,Tidskrift för Schack,https://www.yacpdb.org/#266700
+yacpdb-175472,6B1/8/4p3/QP5P/3pk3/6B1/5K2/N7 w - - 0 1,a5c7,a5c7,2,"Dawson, Thomas Rayner",val,1907,Yorkshire Weekly Post,https://www.yacpdb.org/#175472
+yacpdb-464184,1K2b3/p3Bp1r/1pp4p/r1P2p2/P2k1N2/3P4/3P4/3n3Q w - - 0 1,h1e1,h1e1,3,"Куббель, Карл Артур Леонид Иванович",train,1913,Новое время,https://www.yacpdb.org/#464184
+yacpdb-53514,8/6N1/6K1/b1P5/3P4/5N1k/8/6R1 w - - 0 1,g6f5,g6f5,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Národní politika,https://www.yacpdb.org/#53514
+yacpdb-621879,5b1r/p2r3b/K2p4/8/1N2p3/4R3/2B1P3/BNk5 w - - 0 1,e3g3,e3g3,3,"Куббель, Карл Артур Леонид Иванович",train,1911,Deutsche Schachzeitung,https://www.yacpdb.org/#621879
+yacpdb-185837,3B4/3R3n/2p1NPpp/1b2k2r/2pN3p/1rQ2P2/2p2PP1/2b2K2 w - - 0 1,e6c5,e6c5,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Schweizerische Schachzeitung,https://www.yacpdb.org/#185837
+yacpdb-244922,5b2/3N4/R2PbB2/3k4/1P3n2/1K2Qq2/2N2r2/1B6 w - - 0 1,b4b5,b4b5,2,"Куббель, Карл Артур Леонид Иванович",train,1930,Neue Leipziger Zeitung,https://www.yacpdb.org/#244922
+yacpdb-677418,r2B4/8/pQ4K1/2p5/k5p1/6r1/P1P5/4b3 w - - 0 1,c2c3,c2c3,2,"Куббель, Карл Артур Леонид Иванович",train,1910,Rigaer Tageblatt,https://www.yacpdb.org/#677418
+yacpdb-198717,3K4/4P1B1/n3rR2/1p1BRr2/1P1k1p2/3p1P2/3P4/bbQ5 w - - 0 1,d5b3,d5b3,2,"Dawson, Thomas Rayner",val,1907,The Chess Amateur,https://www.yacpdb.org/#198717
+yacpdb-490786,8/2B1pr2/2P1k1P1/R1b3K1/5pPp/1PNp4/4r1n1/1B2Rb1Q w - - 0 1,b3b4,b3b4,2,"Dawson, Thomas Rayner",val,1921,Western Daily News,https://www.yacpdb.org/#490786
+yacpdb-185768,8/4p3/PQ6/2R3p1/3kp3/p7/P3B1pP/6K1 w - - 0 1,e2g4,e2g4,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Deutsche Schachzeitung,https://www.yacpdb.org/#185768
+yacpdb-92864,6N1/6n1/1pK1p2N/4k2P/3p1pp1/3P4/3B1PPP/1n6 w - - 0 1,h2h4,h2h4,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Deutsche Schachzeitung,https://www.yacpdb.org/#92864
+yacpdb-483880,2r4q/4P3/1Nn1Rb2/1p3rp1/B7/3kpP2/pR2N2P/1b1KB3 w - - 0 1,e1d2,e1d2,2,"Dawson, Thomas Rayner",val,1912,The Western Daily Mercury,https://www.yacpdb.org/#483880
+yacpdb-87215,k7/2K5/8/7P/1P1P3R/3p4/6p1/7n w - - 0 1,h4g4,h4g4,3,"Dawson, Thomas Rayner",val,1911,More White Rooks,https://www.yacpdb.org/#87215
+yacpdb-36169,6K1/3N1Q2/8/1N6/1Pp1k3/1q3p2/2nPPP2/8 w - - 0 1,d2d4,d2d4,2,"Куббель, Карл Артур Леонид Иванович",train,1917,Tidskrift för Schack,https://www.yacpdb.org/#36169
+yacpdb-106072,8/4pp2/Q4B2/8/4Bk1K/8/8/8 w - - 0 1,a6d3,a6d3,3,"Horwitz, Bernhard",train,1849,777 Chess miniatures in three,https://www.yacpdb.org/#106072
+yacpdb-125872,3Q4/K7/1R6/8/2n5/k7/p2R4/8 w - - 0 1,d8d4,d8d4,2,"Куббель, Карл Артур Леонид Иванович",train,1908,St. Petersburger Zeitung,https://www.yacpdb.org/#125872
+yacpdb-607808,7K/4B3/Q7/p1NpR3/3k4/1b2p3/2p1B3/6b1 w - - 0 1,a6d3,a6d3,3,"Réti, Richard",train,1915,Münchner Neueste Nachrichten,https://www.yacpdb.org/#607808
+yacpdb-92785,5b1Q/1p2pP2/1p2n1N1/pP1kP3/8/1P2PPB1/N4nBK/2R5 w - - 0 1,h8h3,h8h3,2,"Куббель, Карл Артур Леонид Иванович",train,1928,Western Morning News,https://www.yacpdb.org/#92785
+yacpdb-13641,8/6p1/3PQ1P1/P1Pr1p2/2pkbK1R/N1R1N3/1P6/r1b3B1 w - - 0 1,f4g5,f4g5,2,"Куббель, Карл Артур Леонид Иванович",train,1929,Die Schwalbe,https://www.yacpdb.org/#13641
+yacpdb-92787,BnN2B2/1Ppp3K/2kn2Q1/b6R/1p1p4/1p6/1Pb5/2R5 w - - 0 1,g6d3,g6d3,2,"Куббель, Карл Артур Леонид Иванович",train,1929,Словарь шахматиста,https://www.yacpdb.org/#92787
+yacpdb-667674,8/5p1B/1B6/4k2K/8/1Q6/P4P2/8 w - - 0 1,b6c5,b6c5,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Bohemia,https://www.yacpdb.org/#667674
+yacpdb-92822,8/4p3/4p3/2p1B3/5RN1/1P1k2p1/3p2Pp/3B3K w - - 0 1,f4a4,f4a4,3,"Куббель, Карл Артур Леонид Иванович",train,1929,The Problemist,https://www.yacpdb.org/#92822
+yacpdb-56784,KN6/b2P3R/1P1r4/3krp2/PpR2Q2/1P4P1/1P3P2/8 w - - 0 1,g3g4,g3g4,3,"Réti, Richard",train,1908,Neues Wiener Tagblatt,https://www.yacpdb.org/#56784
+yacpdb-36177,1R6/8/1b3BpK/3pq3/5N2/pr1B1p2/bk1P1R2/N3Q3 w - - 0 1,d3e4,d3e4,2,"Куббель, Карл Артур Леонид Иванович",train,1929,Świat Szachowy,https://www.yacpdb.org/#36177
+yacpdb-563439,8/3K4/8/3N2PR/7p/2P2kP1/7Q/8 w - - 0 1,g3g4,g3g4,3,"Réti, Richard",train,1927,Westdeutsche Landeszeitung,https://www.yacpdb.org/#563439
+yacpdb-548714,8/6p1/2R3P1/1N1K1kp1/1R5n/1pBp2pr/4N2n/2bB2Q1 w - - 0 1,g1c5,g1c5,2,"Куббель, Карл Артур Леонид Иванович",train,1928,Grantham Journal,https://www.yacpdb.org/#548714
+yacpdb-199387,8/2p5/2K5/N1PNkbR1/3q1p2/4p3/p3P2b/B6Q w - - 0 1,a5b7,a5b7,3,"Dawson, Thomas Rayner",val,1908,The Chess Amateur,https://www.yacpdb.org/#199387
+yacpdb-213952,1nB1n3/K5p1/2k1NpP1/1p2bN2/1P1pPp2/3p1P2/3R4/8 w - - 0 1,d2a2,d2a2,2,"Dawson, Thomas Rayner",val,1910,Manchester Guardian,https://www.yacpdb.org/#213952
+yacpdb-320787,k7/1RpP4/p1N1P1K1/3N4/P7/8/1r3b2/8 w - - 0 1,a4a5,a4a5,3,"Куббель, Карл Артур Леонид Иванович",train,1912,Vasárnapi Újság,https://www.yacpdb.org/#320787
+yacpdb-92773,3R4/K3Q2p/4B3/2PN4/1p1k4/2p5/2p1p2r/8 w - - 0 1,e7g5,e7g5,2,"Куббель, Карл Артур Леонид Иванович",train,1915,Good Companions,https://www.yacpdb.org/#92773
+yacpdb-121049,8/K2p4/8/1Pk1B3/b3Q3/1p6/1P6/8 w - - 0 1,e5c3,e5c3,2,"Куббель, Карл Артур Леонид Иванович",train,1909,Deutsche Arbeiter-Schachzeitung,https://www.yacpdb.org/#121049
+yacpdb-488108,1Q4B1/8/8/8/3Nk3/8/8/5K2 w - - 0 1,f1e2,f1e2,3,"Horwitz, Bernhard",train,1848,The Illustrated London News,https://www.yacpdb.org/#488108
+yacpdb-621851,8/6B1/5pNp/K1Np4/3k1rb1/2RP1prq/1p1Q4/n2n4 w - - 0 1,c3c2,c3c2,2,"Dawson, Thomas Rayner",val,1915,Deutsches Wochenschach,https://www.yacpdb.org/#621851
+yacpdb-607345,8/1n6/2N5/p4p2/2P2k1P/5Pp1/KRNPP1p1/6bb w - - 0 1,b2b6,b2b6,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Münchner Neueste Nachrichten,https://www.yacpdb.org/#607345
+yacpdb-244942,5K2/8/8/5p2/1Q5p/R4qkP/R7/7r w - - 0 1,b4d2,b4d2,2,"Куббель, Карл Артур Леонид Иванович",train,1909,Deutsche Schachzeitung,https://www.yacpdb.org/#244942
+yacpdb-13632,8/6Pr/R3NkPP/8/8/8/8/1Q2K3 w - - 0 1,b1b5,b1b5,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Deutsche Schachzeitung,https://www.yacpdb.org/#13632
+yacpdb-13647,6B1/1p6/1p6/3R4/1k6/8/Q2K4/8 w - - 0 1,a2a7,a2a7,2,"Куббель, Карл Артур Леонид Иванович",train,1926,Шахматный листок,https://www.yacpdb.org/#13647
+yacpdb-182987,8/4B3/1p5R/r2pk3/1p3p2/pK2p3/2Q1p3/3n3n w - - 0 1,c2h7,c2h7,3,"Куббель, Карл Артур Леонид Иванович",train,1911,Deutsche Schachzeitung,https://www.yacpdb.org/#182987
+yacpdb-182731,8/8/1p6/1P1k1N2/p2P1p2/5P2/P3Q3/1KB1b3 w - - 0 1,c1d2,c1d2,3,"Куббель, Карл Артур Леонид Иванович",train,1915,Hampshire Telegraph and Post,https://www.yacpdb.org/#182731
+yacpdb-13643,r7/2QP2R1/4Nk1p/3P4/6P1/3nK3/8/8 w - - 0 1,e6f4,e6f4,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Tägliche Rundschau,https://www.yacpdb.org/#13643
+yacpdb-125868,8/8/3R4/8/3R1K2/2k5/1N1N4/8 w - - 0 1,d6b6,d6b6,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Речь (Санкт-Петербург),https://www.yacpdb.org/#125868
+yacpdb-244926,2N1n3/2nB4/1N2p3/p1kpQb1R/pr3p1K/B4p1p/8/2r5 w - - 0 1,e5f4,e5f4,2,"Куббель, Карл Артур Леонид Иванович",train,1929,Magyar Sakkvilág,https://www.yacpdb.org/#244926
+yacpdb-120369,8/2n5/6K1/2p1p3/3kP1R1/1Q6/1n6/8 w - - 0 1,g4g3,g4g3,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Schweizerische Schachzeitung,https://www.yacpdb.org/#120369
+yacpdb-120080,1N6/k1P5/2nP4/2p4b/K3Q3/b4B2/8/8 w - - 0 1,e4c4,e4c4,2,"Куббель, Карл Артур Леонид Иванович",train,1912,Schweizerische Schachzeitung,https://www.yacpdb.org/#120080
+yacpdb-588094,3K1Q2/8/B3kN1p/2p3p1/8/2n1p1pb/7N/8 w - - 0 1,f6e4,f6e4,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Schweizerische Schachzeitung,https://www.yacpdb.org/#588094
+yacpdb-92858,8/bNn1Q3/n7/3p4/3k4/8/2PN4/1K6 w - - 0 1,e7e1,e7e1,3,"Куббель, Карл Артур Леонид Иванович",train,1906,Одесские новости,https://www.yacpdb.org/#92858
+yacpdb-36191,1r1N4/pp4KQ/1k1P1p2/2R5/1bBB4/3p2p1/1q6/1R1b4 w - - 0 1,g7h6,g7h6,2,"Куббель, Карл Артур Леонид Иванович",train,1928,L'Italia Scacchistica,https://www.yacpdb.org/#36191
+yacpdb-372768,8/1p1P4/pP6/2p5/kp6/pN6/2P1Q3/3K4 w - - 0 1,c2c4,c2c4,2,"Куббель, Карл Артур Леонид Иванович",train,1907,Rigasche Rundschau,https://www.yacpdb.org/#372768
+yacpdb-607330,K3N3/p5p1/2BPk1Pb/2Rp2p1/1ppP4/3p2N1/2q1P2r/8 w - - 0 1,c6b5,c6b5,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Münchner Neueste Nachrichten,https://www.yacpdb.org/#607330
+yacpdb-588369,8/1b1B1N2/8/Q1p5/4kpP1/2P5/2KP1nrP/8 w - - 0 1,a5a6,a5a6,2,"Куббель, Карл Артур Леонид Иванович",train,1908,Schweizerische Schachzeitung,https://www.yacpdb.org/#588369
+yacpdb-634060,8/2p5/8/6B1/3p4/3B4/2PPQ3/2kN2K1 w - - 0 1,e2g4,e2g4,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Вечерняя Москва,https://www.yacpdb.org/#634060
+yacpdb-562470,1r6/b1p5/BP1rn3/1Pk5/p1Np4/K2p4/1N6/7Q w - - 0 1,b6b7,b6b7,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Hvar 8 Dag,https://www.yacpdb.org/#562470
+yacpdb-179988,b7/r1p3BK/1P6/p2p4/Bk6/1P6/p2P4/1nQ5 w - - 0 1,c1c6,c1c6,2,"Куббель, Карл Артур Леонид Иванович",train,1911,Mecklenburger Tagesblatt,https://www.yacpdb.org/#179988
+yacpdb-120981,Q1B1k1r1/3NP1p1/3Pb1P1/3N2K1/2r3n1/8/8/8 w - - 0 1,d7b6,d7b6,2,"Куббель, Карл Артур Леонид Иванович",train,1909,Шахматное обозрение,https://www.yacpdb.org/#120981
+yacpdb-244928,N1R5/1p2p3/P1PP1P2/q2k1B1N/3P4/1P2nK2/1Q1R3B/8 w - - 0 1,b2c3,b2c3,2,"Куббель, Карл Артур Леонид Иванович",train,1927,64. Шахматы и шашки в рабочем клубе,https://www.yacpdb.org/#244928
+yacpdb-636472,4K3/4R3/5Pk1/3pP1pN/3P2p1/3P2P1/8/8 w - - 0 1,f6f7,f6f7,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Речь (Санкт-Петербург),https://www.yacpdb.org/#636472
+yacpdb-637553,8/1pN2pKp/P6n/4pk1p/1R6/3p1Pn1/1Q2P1PP/8 w - - 0 1,b2d2,b2d2,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Dělnická besídka,https://www.yacpdb.org/#637553
+yacpdb-92857,8/8/4R3/8/5b2/8/1R6/5K1k w - - 0 1,e6g6,e6g6,3,"Куббель, Карл Артур Леонид Иванович",train,1906,St. Petersburger Herold,https://www.yacpdb.org/#92857
+yacpdb-183365,8/1K3B2/5Q2/R2ppp2/1n2k1pP/4P2b/n2pPP1b/8 w - - 0 1,a5a6,a5a6,3,"Куббель, Карл Артур Леонид Иванович",train,1913,Новое время (Санкт-Петербург),https://www.yacpdb.org/#183365
+yacpdb-125870,8/3p4/8/N1p5/2R5/k7/P7/1K6 w - - 0 1,a5c6,a5c6,3,"Куббель, Карл Артур Леонид Иванович",train,1908,St. Petersburger Herold,https://www.yacpdb.org/#125870
+yacpdb-588273,2K3N1/8/3P2p1/3Pk2n/1p2P3/7P/2P3N1/4Q2b w - - 0 1,g8h6,g8h6,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Schweizerische Schachzeitung,https://www.yacpdb.org/#588273
+yacpdb-544608,1R2K3/1Bp1P1N1/2PP4/3k2b1/r2P2r1/1P3P2/2PQP3/8 w - - 0 1,b8d8,b8d8,2,"Куббель, Карл Артур Леонид Иванович",train,1906,Rigasche Rundschau,https://www.yacpdb.org/#544608
+yacpdb-175132,4KN2/4Q3/b1N5/r4k2/r3R2n/5P1n/2B1q3/4bR2 w - - 0 1,e7g7,e7g7,2,"Куббель, Карл Артур Леонид Иванович",train,1929,The Cincinnati Enquirer,https://www.yacpdb.org/#175132
+yacpdb-184156,4N1br/2K1p3/6Bk/5P2/5n2/5N1p/3Bp2b/6R1 w - - 0 1,g1g5,g1g5,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Deutsche Schachzeitung,https://www.yacpdb.org/#184156
+yacpdb-580701,8/K7/3p1P2/3k1bp1/Q1NP4/3pP1b1/1P1P1pr1/8 w - - 0 1,a4b3,a4b3,3,"Куббель, Карл Артур Леонид Иванович",train,1912,Schweizerische Schachzeitung,https://www.yacpdb.org/#580701
+yacpdb-136013,2Q5/8/8/8/4k3/8/4N3/R3K2R w KQ - 0 1,c8e6,c8e6,2,"Lasker, Emanuel",train,1900,Schweizerische Schachzeitung,https://www.yacpdb.org/#136013
+yacpdb-409565,B2Qn3/2p1r3/3p4/1P6/8/k7/4p1P1/1K2B3 w - - 0 1,a8e4,a8e4,3,"Куббель, Карл Артур Леонид Иванович",train,1912,Magyar Sakkujság,https://www.yacpdb.org/#409565
+yacpdb-104943,2R5/8/p1p5/5p1Q/N1k5/P7/P7/1K4n1 w - - 0 1,h5e8,h5e8,3,"Куббель, Карл Артур Леонид Иванович",train,1928,Neue Leipziger Zeitung,https://www.yacpdb.org/#104943
+yacpdb-464446,1rkN4/p1p1K3/p7/P7/3N4/7P/8/7Q w - - 0 1,h1a8,h1a8,3,"Куббель, Карл Артур Леонид Иванович",train,1918,La Stratégie,https://www.yacpdb.org/#464446
+yacpdb-125115,6K1/5R2/4N3/3k4/2N5/1R6/B7/8 w - - 0 1,b3b5,b3b5,2,"Dawson, Thomas Rayner",val,1901,British Chess Magazine,https://www.yacpdb.org/#125115
+yacpdb-553125,8/2N5/p2pB2K/P7/1Bpkp3/6P1/1P2PP2/8 w - - 0 1,e6d5,e6d5,3,"Куббель, Карл Артур Леонид Иванович",train,1927,Ленинские искры,https://www.yacpdb.org/#553125
+yacpdb-92867,7Q/8/2pN2p1/6k1/2p3nR/2K5/5P2/8 w - - 0 1,h4h3,h4h3,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Rigaer Tageblatt,https://www.yacpdb.org/#92867
+yacpdb-121026,4k2r/3p4/3p2Pb/1K1N4/8/7p/6nq/5Q2 w k - 0 1,f1a1,f1a1,2,"Куббель, Карл Артур Леонид Иванович",train,1907,Deutsches Wochenschach,https://www.yacpdb.org/#121026
+yacpdb-607294,5N2/2n2p1K/3N4/7k/5p2/4rp1B/b1p2P1R/8 w - - 0 1,h7h8,h7h8,3,"Куббель, Карл Артур Леонид Иванович",train,1910,Münchner Neueste Nachrichten,https://www.yacpdb.org/#607294
+yacpdb-92860,8/8/5P2/pN1pk3/P3N1K1/8/5P2/1Q6 w - - 0 1,b5c3,b5c3,3,"Куббель, Карл Артур Леонид Иванович",train,1906,Deutsche Schachzeitung,https://www.yacpdb.org/#92860
+yacpdb-538740,n7/Q2p4/3P2K1/Bk6/1N4N1/1P1P4/4B3/1b6 w - - 0 1,a7f2,a7f2,2,"Куббель, Карл Артур Леонид Иванович",train,1909,Unknown,https://www.yacpdb.org/#538740
+yacpdb-60374,n4B2/r1P5/1np2kBN/2N4K/2P3p1/1Q1p2P1/2rP2p1/3q1b2 w - - 0 1,b3a4,b3a4,3,"Куббель, Карл Артур Леонид Иванович",train,1924,Skakbladet,https://www.yacpdb.org/#60374
+yacpdb-429663,8/2K1p3/4P3/5p2/kP3R2/8/PP6/1B6 w - - 0 1,b1e4,b1e4,3,"Куббель, Карл Артур Леонид Иванович",train,1929,Шахматный листок,https://www.yacpdb.org/#429663
+yacpdb-618039,8/3Q4/1K1N3p/5p1r/bP1kBP2/N5P1/1P1pr3/1n6 w - - 0 1,b6a5,b6a5,2,"Куббель, Карл Артур Леонид Иванович",train,1907,Deutsches Wochenschach,https://www.yacpdb.org/#618039
+yacpdb-417878,8/1n6/QP6/b7/kB1p4/2pN4/2K5/8 w - - 0 1,a6c4,a6c4,2,"Dawson, Thomas Rayner",val,1923,Magyar Sakkvilág,https://www.yacpdb.org/#417878
+yacpdb-122256,b1Q5/5N1K/R1nP4/1p1k4/1P6/5P2/6p1/B7 w - - 0 1,c8g8,c8g8,3,"Куббель, Карл Артур Леонид Иванович",train,1924,Шахматный листок,https://www.yacpdb.org/#122256
+yacpdb-125970,1k6/1p3R2/1p6/1P3K2/7B/8/8/8 w - - 0 1,h4d8,h4d8,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Deutsches Wochenschach,https://www.yacpdb.org/#125970
+yacpdb-125927,2Nk2B1/3p4/KN1B4/8/8/8/8/8 w - - 0 1,b6d5,b6d5,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Bohemia,https://www.yacpdb.org/#125927
+yacpdb-181537,5Q2/8/P2B2P1/p2k1Pr1/P3p3/4P1p1/K7/8 w - - 0 1,f8d8,f8d8,3,"Куббель, Карл Артур Леонид Иванович",train,1911,Vers u. Blon,https://www.yacpdb.org/#181537
+yacpdb-122255,2N2B2/8/5k2/1P1PN1p1/KP2p1P1/P1p3P1/1P3P2/6Q1 w - - 0 1,g1a1,g1a1,3,"Куббель, Карл Артур Леонид Иванович",train,1923,Шахматный листок,https://www.yacpdb.org/#122255
+yacpdb-5046,1r2k2r/3pbp2/1p5p/4Q3/8/4N3/4K3/8 w k - 0 1,e3f5,e3f5,2,"Dawson, Thomas Rayner",val,1915,Falkirk Herald,https://www.yacpdb.org/#5046
+yacpdb-126422,8/8/8/1K6/5R1p/kP2R1p1/8/8 w - - 0 1,f4f3,f4f3,3,"Dawson, Thomas Rayner",val,1913,The Four-Leaved Shamrock,https://www.yacpdb.org/#126422
+yacpdb-36162,2b1K3/1r1p3p/1p3k1p/2PP3P/4PB1P/2pP1p2/5r1p/6Q1 w - - 0 1,f4d2,f4d2,2,"Куббель, Карл Артур Леонид Иванович",train,1907,Rigaer Tageblatt,https://www.yacpdb.org/#36162
+yacpdb-223763,8/2R5/2p1P1p1/K2k2p1/4p3/1N6/2P3PB/5B2 w - - 0 1,g2g4,g2g4,3,"Dawson, Thomas Rayner",val,1910,The Chess Amateur,https://www.yacpdb.org/#223763
+yacpdb-544673,6Q1/3Pp1B1/3pN2K/rB1k1b2/qb6/p1p2P2/3n4/8 w - - 0 1,g8c8,g8c8,2,"Куббель, Карл Артур Леонид Иванович",train,1906,Rigasche Rundschau,https://www.yacpdb.org/#544673
+yacpdb-92880,7R/4p1p1/4Pk2/3P4/4K3/5p2/5P2/7R w - - 0 1,h8g8,h8g8,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Rigasche Zeitung,https://www.yacpdb.org/#92880
+yacpdb-264235,K3N3/1N1p1B2/2k5/B7/1pP4P/5b2/2n3n1/4b2Q w - - 0 1,e8c7,e8c7,3,"Dawson, Thomas Rayner",val,1922,Good Companions,https://www.yacpdb.org/#264235
+yacpdb-114710,7K/1p1Q1P2/p2N1p2/1p1kP1pn/3BNp2/8/6B1/1n6 w - - 0 1,g2f1,g2f1,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Časopis českých šachistů,https://www.yacpdb.org/#114710
+yacpdb-223205,6BB/4R2p/3p1Kp1/1pp2Pp1/3k2r1/3N2p1/1PR1P1P1/n2n2bQ w - - 0 1,d3c5,d3c5,2,"Dawson, Thomas Rayner",val,1910,The Chess Amateur,https://www.yacpdb.org/#223205
+yacpdb-502012,7K/8/3P2Q1/2n5/3N4/3np3/4PpPp/2R2Nqk w - - 0 1,d4e6,d4e6,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Rigasche Rundschau,https://www.yacpdb.org/#502012
+yacpdb-588271,1K6/3p2p1/4N1p1/4k1P1/2Q1N3/8/6P1/8 w - - 0 1,g2g4,g2g4,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Schweizerische Schachzeitung,https://www.yacpdb.org/#588271
+yacpdb-478564,7Q/3N4/8/5p2/B1k2p2/P4K2/3B1b2/8 w - - 0 1,d2b4,d2b4,3,"Куббель, Карл Артур Леонид Иванович",train,1919,British Chess Magazine,https://www.yacpdb.org/#478564
+yacpdb-319857,8/5rq1/7p/1Q4p1/3kp1N1/8/4rP2/1N4BK w - - 0 1,g4e3,g4e3,2,"Куббель, Карл Артур Леонид Иванович",train,1909,Deutsches Wochenschach,https://www.yacpdb.org/#319857
+yacpdb-636483,B1k2B2/5PP1/N2Pn3/8/8/4K3/8/8 w - - 0 1,f8e7,f8e7,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Речь (Санкт-Петербург),https://www.yacpdb.org/#636483
+yacpdb-633705,6R1/3pkp2/3r3R/1Nr2P2/5N2/1Q6/2PP4/1K6 w - - 0 1,b3b4,b3b4,2,"Куббель, Карл Артур Леонид Иванович",train,1927,Бакинский рабочий,https://www.yacpdb.org/#633705
+yacpdb-587798,3Q4/2N5/1R3Kn1/2p5/2k1p3/r3pNR1/P7/5bb1 w - - 0 1,d8d2,d8d2,3,"Куббель, Карл Артур Леонид Иванович",train,1905,Schweizerische Schachzeitung,https://www.yacpdb.org/#587798
+yacpdb-419220,8/8/8/3p1Q2/1P1kN3/7K/1NP1p3/n7 w - - 0 1,f5f4,f5f4,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Schweizerische Schachzeitung,https://www.yacpdb.org/#419220
+yacpdb-463341,7n/3Q3P/4Bppk/6p1/6P1/6K1/4b3/8 w - - 0 1,d7e7,d7e7,3,"Куббель, Карл Артур Леонид Иванович",train,1911,Magyar Sakkvilág,https://www.yacpdb.org/#463341
+yacpdb-588203,8/1K5P/1p2N2p/5P1P/1p1Pk1P1/2P1P3/4Q3/4n3 w - - 0 1,e6c7,e6c7,3,"Куббель, Карл Артур Леонид Иванович",train,1907,Schweizerische Schachzeitung,https://www.yacpdb.org/#588203
+yacpdb-661386,b7/B7/5R2/8/1K2k3/p7/2P2P2/1B6 w - - 0 1,a7d4,a7d4,3,"Куббель, Карл Артур Леонид Иванович",train,1908,Deutsche Schachzeitung,https://www.yacpdb.org/#661386
+yacpdb-601800,8/1B1p4/7B/1K2k3/8/7Q/4P3/8 w - - 0 1,h6g5,h6g5,3,"Куббель, Карл Артур Леонид Иванович",train,1909,Unknown,https://www.yacpdb.org/#601800

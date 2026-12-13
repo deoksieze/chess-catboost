@@ -1,0 +1,6 @@
+puzzle_id,case_type,rating,fen,tags,predicted_uci,target_uci,predicted_san,target_san,runner_up_uci,s1_top,base_top,s1_chosen_rank,base_chosen_rank,base_target_rank,s1_target_rank,s2_target_rank,first_accepted,full_line
+4R9vF,solved_mate_in_two,1076,7k/1R4r1/3p1Npp/p2Pp3/P2q4/7P/5PPK/8 w - - 0 32,arabianMate endgame master mate mateIn2 short,b7b8,b7b8,Rb8+,Rb8+,b7g7,b7b8,b7b8,1,1,1,1,1,1,1
+FIhzg,fork_recovered_by_reranker,1902,6nr/pp1rk1pp/1bn1bp2/1Q6/2N1PR2/2P5/PP4PP/2KR4 b - - 8 18,advantage defensiveMove fork middlegame veryLong,e6c4,e6c4,Bxc4,Bxc4,d7d1,d7d1,d7d1,2,3,3,2,1,1,1
+FIhsX,correct_top1_lost_by_reranker,1925,7k/8/4N1Rp/5pn1/3K4/5rP1/8/8 w - - 1 49,attraction crushing endgame exposedKing fork veryLong,e6g5,g6h6,Nxg5,Rxh6+,g6h6,g6h6,g6h6,2,3,1,1,2,0,0
+8TBSP,target_outside_top5,2247,8/8/Bp6/8/3k4/4pp2/8/4K3 b - - 1 65,advancedPawn bishopEndgame crushing defensiveMove endgame exposedKing long,e3e2,d4c5,e2,Kc5,f3f2,e3e2,f3f2,1,2,6,7,7,0,0
+owK9Z,later_line_failure,2132,8/8/1r2k1p1/7p/2p1P3/2R1KPP1/8/8 b - - 1 53,crushing defensiveMove endgame long pin rookEndgame,b6b3,b6b3,Rb3,Rb3,b6b4,b6b3,b6b3,1,1,1,1,1,1,0

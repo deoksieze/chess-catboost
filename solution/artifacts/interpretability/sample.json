@@ -1,0 +1,20 @@
+{
+  "global_population": 2499,
+  "global_positions": 256,
+  "global_shortlist_rows": 1263,
+  "global_legal_rows": 7996,
+  "background_positions": 256,
+  "background_legal_rows": 8062,
+  "background_shortlist_rows": 1259,
+  "local_positions": [
+    "4R9vF",
+    "FIhzg",
+    "FIhsX",
+    "8TBSP",
+    "owK9Z"
+  ],
+  "global_seed": "global-chess-xai-1",
+  "background_seed": "background-chess-xai-1",
+  "local_rule": "Closest to median rating within each prespecified case category; puzzle ID breaks ties.",
+  "model_sha256": "c3f2c827e0d733232b327250e462f7286058bde0fb7f915810975d28ed6b3832"
+}

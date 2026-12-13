@@ -1,0 +1,27 @@
+{
+  "n": 2499,
+  "first_hits": 2277,
+  "line_hits": 2086,
+  "n_errors": 413,
+  "error_counts": {
+    "later_rerank": 160,
+    "root_rerank": 184,
+    "later_shortlist": 31,
+    "root_shortlist": 38
+  },
+  "first_failure_solver_move": {
+    "2": 140,
+    "1": 222,
+    "3": 41,
+    "4": 9,
+    "5": 1
+  },
+  "inputs_sha256": {
+    "data/board_tuning/fresh.csv": "a179a54c3c36ea4244373054eb2e530299fedd2bdcdf33275f039b8c6a50c314",
+    "data/board_tuning/source-46172596-fresh-25x100.csv.gz": "2d47d6aefe7182bcaa74fc069311c54ad3c56b4718199424fde9209c82a2ec3d",
+    "artifacts/board_tuning/eval_continuation/fresh_first.csv": "848393c5adb1aa5caa55fda8a40f2027b2a00c62e841df37e51722c89c18ec12",
+    "artifacts/board_tuning/eval_continuation/fresh_lines_outcomes.csv": "07a428354b19d03f38b66486837560ce7d9c4559cb10894557937dce8d3f6124",
+    "artifacts/board_tuning/fresh_ablation/predictions.csv": "1c803afe6086b82b2e5c707b5c8b8de15bba44f496bfb3b221de3d205f95f3c7",
+    "artifacts/board_tuning/course_model.joblib": "c3f2c827e0d733232b327250e462f7286058bde0fb7f915810975d28ed6b3832"
+  }
+}

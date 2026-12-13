@@ -1,0 +1,92 @@
+{
+  "positions": 2499,
+  "features": {
+    "base": 37,
+    "s1": 51,
+    "s2": 99
+  },
+  "baseline_training": {
+    "train": 20996,
+    "aux_train": 579
+  },
+  "baseline_training_candidates": 171250,
+  "base": {
+    "first": 1701,
+    "line": 1229,
+    "exact_first": 1694,
+    "exact_top5": 2362
+  },
+  "s1": {
+    "first": 2175,
+    "line": 1926,
+    "exact_first": 2166,
+    "exact_top5": 2461
+  },
+  "s2": {
+    "first": 2277,
+    "line": 2086,
+    "exact_first": 2268,
+    "exact_top5": 2461
+  },
+  "interval": "paired percentile bootstrap over 25 source blocks; 20000 draws; seed 21763",
+  "s2_minus_base": {
+    "first": {
+      "gained": 619,
+      "lost": 43,
+      "difference_pp": 23.04921968787515,
+      "ci95_pp": [
+        20.928371348539414,
+        25.130052020808325
+      ]
+    },
+    "line": {
+      "gained": 890,
+      "lost": 33,
+      "difference_pp": 34.293717486994794,
+      "ci95_pp": [
+        32.038446135362435,
+        36.64
+      ]
+    }
+  },
+  "s1_minus_base": {
+    "first": {
+      "gained": 535,
+      "lost": 61,
+      "difference_pp": 18.967587034813928,
+      "ci95_pp": [
+        17.0,
+        20.928371348539414
+      ]
+    },
+    "line": {
+      "gained": 740,
+      "lost": 43,
+      "difference_pp": 27.89115646258503,
+      "ci95_pp": [
+        25.871045254305166,
+        29.92
+      ]
+    }
+  },
+  "s2_minus_s1": {
+    "first": {
+      "gained": 141,
+      "lost": 39,
+      "difference_pp": 4.081632653061225,
+      "ci95_pp": [
+        3.08,
+        5.084067253803043
+      ]
+    },
+    "line": {
+      "gained": 200,
+      "lost": 40,
+      "difference_pp": 6.402561024409764,
+      "ci95_pp": [
+        5.36,
+        7.56
+      ]
+    }
+  }
+}

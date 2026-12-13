@@ -1,0 +1,4 @@
+model,cases,common_total,possible_total,common_same_sign_total,common_sign_agreement_pooled,real_pairs_agree,real_pairs_compared,real_lime_ties,mean_overlap_at_5,mean_jaccard,mean_neighborhood_holdout_r2,mean_repeat_overlap_at_5,mean_abs_point_error
+base,5,10,25,10,1.0,16,20,0,0.4,0.25793650793650796,0.4315414650539126,0.8400000000000001,1.3279597144531745
+s1,5,10,25,9,0.9,18,20,0,0.4,0.25793650793650796,0.6289817799223437,0.8,2.2334002044195516
+s2,5,15,25,15,1.0,20,20,0,0.6000000000000001,0.4523809523809524,0.533354016320554,0.8800000000000001,0.9765520638365544

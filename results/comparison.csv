@@ -1,0 +1,4 @@
+model,fresh_n,first_correct,lines_solved,mate_n,all_defenses_solved
+flat,2499,2209,1971,120,102
+tree,2499,2278,2092,120,18
+continuation,2499,2277,2086,120,115
